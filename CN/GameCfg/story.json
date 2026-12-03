@@ -1003026,13 +1003026,13 @@
     "8218": null,
     "8219": null,
     "8220": null,
-    "8221": null,
-    "8222": null,
-    "8223": null,
-    "8224": null,
-    "8225": null,
-    "8226": null,
-    "8227": null,
+    "8221": "BEILAOSENLIN1",
+    "8222": "BEILAOSENLIN2",
+    "8223": "BEILAOSENLIN3",
+    "8224": "BEILAOSENLIN4",
+    "8225": "BEILAOSENLIN5",
+    "8226": "BEILAOSENLIN6",
+    "8227": "BEILAOSENLIN7",
     "8228": null,
     "8229": null,
     "8230": null,
@@ -2897633,7 +2897633,7 @@
         "bgName": "bg_2.5ds_cg1",
         "hidePaintObj": true,
         "dir": 1,
-        "actorName": "美莉艾拉 天使空降队/理理沙",
+        "actorName": "莉莉艾露 天使空降队/理理沙",
         "nameColor": "#A9F548FF",
         "say": "美花莉……能在这个充满奇迹的地方，和这群温暖的同伴们一起闪耀……",
         "typewriter": {
@@ -2904862,7 +2904862,7 @@
             1
           ],
           [
-            "<size=45>「「即使在身陷迷茫之时，也能从回忆中汲取向前的动力」</size>",
+            "<size=45>「即使在身陷迷茫之时，也能从回忆中汲取向前的动力」</size>",
             2
           ],
           [
@@ -2912975,6 +2912975,3510 @@
         "NextIcon": 1,
         "side": 2,
         "say": "抓紧我的手，我们先离开这里！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin1": {
+    "id": "BEILAOSENLIN1",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "照护者的休息日\n\n<size=45>一 入梦的检查者</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "清晨的阳光穿过百叶窗缝隙，在诊疗桌上切出金色的横线。",
+        "bgm": "story-richang-10",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "港区·检查室",
+          3
+        ]
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "指挥官，手腕放平，我帮你把袖口卷起来。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "在舒缓的音乐中，贝劳森林从抽屉里取出检查表，开始了今天的健康检查。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "一段时间以后……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "今天的检查好像比之前更久一些。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "最近你最近终于肯按时休息了，很多健康数据都有不小的改善，我才会检查得更细致些。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "嗯……心率和血压都在正常范围……精神状态也很稳定。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "现在，应该已经没再出现头痛、眼酸，或者容易注意力涣散的情况了吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "没有，感觉确实轻松多了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "恭喜指挥官，你现在的身体相当健康。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "之后也请继续保持下去吧。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "她拿起笔，在身体健康状况那一栏写下“良好”。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "嗯，感觉现在就算通宵加班几天也能撑得住。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……嘁，才刚恢复到良好水平，就开始计划把它毁掉了吗？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "检查暂时先到这里吧。十分钟后还需要补充水分，杯子在你的右手边。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "我看向右侧，忽然发现桌子上只有体温计、棉签和一叠空白便签。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "有杯子么……？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "贝劳森林像是没听到我的疑惑，还在继续说着后续的建议。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "水温不要太低，早上空腹喝咖啡容易刺激肠胃，最好先吃早餐。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "贝劳森林？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "我伸手在她眼前轻轻晃了晃。她睁开的眼睛像是没看到一样，继续试图在检查表旁边写下新的内容。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "早餐后可以散步到指挥室……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "突然，她的笔尖忽然向下一沉，在表格上划出一道长长的墨迹。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "贝劳森林肩膀轻微地一颤，像是突然惊醒一样。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "短暂的沉默后，她低头看向手中的记录板，上面写着几行歪歪扭扭的字。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "我没有睡。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "我还没说你睡着……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "不过，累了的话就在检查室床上睡一会吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "不，我后面还有很多工作要处理。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "先不谈工作，贝劳森林，你最近真的有好好休息么？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "有休息，只是时间不长。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "具体是多久？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……三小时四十分钟。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "贝劳森林移开视线看向窗户，像是忽然对百叶窗产生了兴趣。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "也就是说，你最近为了照顾我一直都没有好好睡觉？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "睡眠并非唯一的恢复方式。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "听音乐，闭目养神，还有工作间隙的小憩都能起到恢复精力的效果……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "我一边听她辩解，一边从她手里取过检查表并翻到新的一页，在最上方的姓名栏填上了“贝劳森林”。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "那现在，该轮到你接受检查了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin2": {
+    "id": "BEILAOSENLIN2",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "照护者的休息日\n\n<size=45>二 休息的贝劳森林</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "虽说要给贝劳森林做健康检查，但真正拿起检查表，看着上面密密麻麻的项目和备注，我才知道处理起来有多麻烦。",
+        "bgm": "story-richang-10",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "嗯……我们先从量体温开始吧。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "如果只是想确认我的睡眠状态，不用安排得这么复杂。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "初次检查还是需要细致一些，对吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "贝劳森林看了看我手中的检查表，最后还是轻轻叹了口气，伸手接过了温度计。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……明白了，我会好好配合的。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "说是配合，结果等待读数的时候，她的视线很快又落到了桌边的文件上。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "我把它们稍微往远处推了推，贝劳森林的目光也跟着文件移动了一小段。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "量体温的时候，就不要再看旁边的文件了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……它们摆放得不是很整齐。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "今天不需要你来担心这个。等你把身体调理好，处理工作会更有效率的。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "欸……行吧，真难想象有一天能听指挥官说出这种话。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "之后的基础检查进行得还算顺利。贝劳森林的视线虽然不时飘向文件，但还是遵从我的指示，规矩地完成了所有检查。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "体温略高于正常范围，血压也偏高，只有心率还维持在正常水平。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "只是暂时的身体波动，不影响……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "我会担心你。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "贝劳森林抿了抿嘴唇，脸颊悄然泛红，乖乖地没再继续反驳。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "好了，接下来是反应测试，在灯亮时按下按钮就好。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "第一次，贝劳森林慢了半拍。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "第二次，她提前按下了按钮。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "第三次，她盯着亮起的指示灯看了好几秒，才像突然想起自己正在接受检查一样按下按钮。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……嘁。刚才只是走神了。再来一次的话，绝对不会有问题。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "不用，三次测试结果都已经记录下来了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "贝劳森林看起来还有些不甘心，但她低头看了眼自己刚才按下按钮的手，最后只是轻轻哼了一声。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "接下来是视线追踪。现在，看着我的手指，不要移开视线。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "明白。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "我竖起手指，在她眼前缓慢移动。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "起初，她的视线还稳稳跟随我的指尖，但随着测试时间拉长，她的注意力也明显涣散了。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "贝劳森林？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "……嗯。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "还能看清么？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "看清楚了……只是，视线有些……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "她的话音逐渐变轻，上眼睑明显遮过了瞳孔。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "贝劳森林？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "我在……听……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她身体轻颤了一下，努力地想要靠近我一些。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "检查……还没有结束……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "话还没说完，她已经将额头抵在我的肩侧，原先紧绷着的身体慢慢放松了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "已经结束了。剩下的事情，交给我就好。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "贝劳森林似乎还想睁眼看看，只是睫毛轻轻颤动几下，始终没有成功。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "那就……睡三分钟……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "到时间……记得叫醒我……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "她的声音越来越低，最后彻底安静下来。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "检查室里的音乐还在继续，而她靠在我怀里，呼吸逐渐变得平稳。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "好好休息吧，贝劳森林。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin3": {
+    "id": "BEILAOSENLIN3",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "照护者的休息日\n\n<size=45>三 早起的健康调理</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "say": "根据昨晚定好的调理计划，今天早上七点，我准时来到贝劳森林的房间，叫她起床吃早餐。",
+        "bgm": "story-richang-quiet",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "港区·贝劳森林的房间",
+          3
+        ]
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "推开卧室门时却发现床品已经叠放整齐，房间的主人正趴在书桌上酣睡，手里仍握着笔。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "贝劳森林？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她没有反应，笔尖却在纸上轻轻动了一下，嘴里传出一些含糊不清的声音。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "仓库里的物资……确认……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "我将她手中的笔轻轻抽走。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "贝劳森林。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "say": "她突然惊醒，视线短暂失焦后，很快恢复成平时冷静的模样。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……我没睡，只是早起确认工作内容的时候闭目思考了一会儿。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "好，我知道你没睡，不过现在该去洗漱了吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "等等，先让我把剩下的这些工作处理完……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "她说着，又想去拿桌上的文件，我及时伸手将文件扫到了一边。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指挥官？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "今天早上先不处理这些了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "都是些简单的工作……我很快就能完成的。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "至少，让我确认一下有没有紧急事项吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "放心，昨天我已经做过分流了，真正紧急的事项会直接转给我。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "可是……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "我伸手将她粘在脸颊旁的发丝拨到耳后，顺手揉了揉她睡得有些发红的脸颊。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "好了，先去洗漱吧，脸上都睡出红印了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "今天的早餐我来准备。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "不、不用这么麻烦的指挥官，我可以去食堂……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "我知道。只是今天，我想给你做一顿有营养的早餐。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "贝劳森林抬眼看了我一下，似乎没想到我会这么说。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……既然是指挥官特意准备的早餐，那我会认真吃完的。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin4": {
+    "id": "BEILAOSENLIN4",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "照护者的休息日\n\n<size=45>四 被照顾的早餐</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "say": "我按照贝劳森林之前写给我的调理建议，准备了一份简单的早餐。",
+        "bgm": "story-richang-quiet",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "温热的燕麦粥、煎蛋、蔬菜和温牛奶被一一摆上餐桌，贝劳森林故作冷静地投来了期待的眼神。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "食材搭配合理，营养均衡的同时，火候控制得也还可以……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指挥官……居然真的会做早餐？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "当然。而且你之前不是给过我一些健康食谱么，这次正好做给你尝尝。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "贝劳森林坐到餐桌旁，舀了一点燕麦粥放在嘴边吹了吹，随后送进嘴里。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "只见她眼睛一亮，又快速舀了一大勺放进嘴里。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "嗯，味道——呀……烫……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "没事吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "没、没事……刚才吃得有些急了，我慢点就好……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "先喝点牛奶缓缓，粥刚盛出来还很热。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "我接过她手里的勺子，舀起一小口燕麦粥吹了吹，再递到她面前。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "我、我自己会吃的，不会再被烫到了……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "就一口。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "贝劳森林看着眼前那一小口燕麦粥，耳尖渐渐泛红。她有些害羞地垂下眼，慢慢吞下了勺中的粥。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "怎么样？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "温度合适，味道也……不错。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "似乎还不太习惯被照顾的感觉，贝劳森林突然伸手，想把勺子拿回来。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "只是指尖碰到勺柄时，也轻轻碰到了我的指尖，温热的触感让她的手停在了半空中。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "贝劳森林？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "勺子……我拿回去了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她垂下眼，把勺子收回去。只是耳尖的红色比刚才更明显，连握着勺柄的手指都比平时僵硬了一点。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "犹豫片刻后，贝劳森林的视线落到我面前还没动过的早餐上。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指挥官，照顾别人之前，也要好好照顾自己才行。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她拿起勺子，舀上一小勺燕麦粥仔细吹了又吹，直到上面的热气都消散后才递到了我嘴边。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "现在轮到你照顾我了？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "是……所以快张嘴。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "我低头吃下那一口。贝劳森林看着空掉的勺子，似乎找回了一点平时照顾人的感觉。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "嗯，这样才对。照顾是相互的，你不能把自己给忘了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "那接下来，该我喂你了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "如果这能让你好好吃饭的话……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "原本只是为了让她按时吃饭的早餐，不知不觉变成了两个人轮流照顾对方的时间。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin5": {
+    "id": "BEILAOSENLIN5",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "照护者的休息日\n\n<size=45>五 禁止私自加班</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "hideRecordIco": true,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "bgm": "story-richang-sooth",
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "早餐结束后，贝劳森林把餐具收进水槽，又顺手检查了一遍我杯子里的温水。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指挥官，水还没喝完。刚才一直顾着我，你自己也别忘了补充水分。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "嗯，我现在喝。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "我喝完水，她才像完成确认一样点了点头。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "只是走出厨房后，她的视线很快落向了指挥室的方向。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "贝劳森林，上午的计划是散步，路线不经过指挥室。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "我没有打算去办公。不过指挥官离花园也很近，我们完全可以对行程略作修改，顺路过去看下……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "我们约好了的，上午没有工作。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "可如果什么都放到下午去做，等之后再加班补上就更不健康了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她说着，从口袋里摸出终端，我伸手按住屏幕。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "安心，多出来的工作我会处理的，我记得我之前说过，我现在效率很高的。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "欸，我知道了……指挥官，以前我让你休息的时候，你都没有这么配合吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "所以你才更要起到榜样作用呢。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "我顺势牵起她的手，带着她往花园走去。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……指、指指指挥官，单纯的散步应该不需要牵手才对！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "我只是怕你中途溜去工作而已。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "嗯？我答应过的事就会做到，没必要一直牵着我的……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她说完，回握着我的手收紧了一点。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "可是我想牵着你走。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "这可算不上什么理由……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "不过，如果只是走到花园的话……可以。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "say": "花园里刚浇过水，空气里有淡淡的草木气息。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashout": {
+          "black": true,
+          "dur": 0.5,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "flashin": {
+          "delay": 0.5,
+          "dur": 0.5,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指挥官，这里的风比起走廊里的会更柔和一些，空气也更清新。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "这算是认可我的调理计划了？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "嗯，只是这样被指挥官照顾的感觉，我还有点不太习惯。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她停在花坛旁，替我把袖口被风吹乱的地方理平。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "平时大家依赖我，我只要把事情处理好就行。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "现在轮到我被你牵着走，反而会一直想着自己有没有拖慢你的安排。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "今天上午的安排本来就是陪你。走慢一点、停久一点，都没关系。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "那就好，如果对方是指挥官，我好像……可以试着不把所有事都处理好。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她说完，低头看了看仍被牵着的手。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "嗯，偶尔也试着依靠一下我吧，就想我也会去依靠你一样。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin6": {
+    "id": "BEILAOSENLIN6",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "照护者的休息日\n\n<size=45>六 闭眼的理由</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "散步结束后，我带着贝劳森林来到疗养室。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "港区·疗养室",
+          3
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "房间里放着她常听的轻音乐，半合的百叶窗下阳光也不刺眼。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "接下来贝劳森林就在这里午休吧。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "这里的环境确实适合休息。光线、温度和音乐都没什么问题……不过，指挥官，你什么时候准备的？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "早上去找你的路上。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指挥官今天……起得这么早吗？是为了我？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "嗯，只是想准备做得充分一点而已。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……既然指挥官都这么说了，那我就休息二十分钟吧。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "超过这个范围，醒来后可能会有些昏沉，影响下午的工作。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她在躺椅旁坐下，手指搭在膝上，就午睡的姿势而言，有些太过规整了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "你现在看起来还没有准备好休息？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "嗯，就算突然让我休息，脑子里也还是塞满了对工作的担忧，完全没法放下心来。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "那要不要试试头部按摩？据说这样能让人大脑放空些。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "如果能让休息效率提高的话，可以试试。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "我坐到她身旁，指腹轻轻按上她额侧。贝劳森林一开始还挺直肩背，过了一会，呼吸逐渐慢了下来。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……力度还可以。指挥官，你的照护技巧都已经快超过我了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "居然能得到贝劳森林的认可，真是相当荣幸。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "可不要太得意……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "音乐声慢慢铺开。贝劳森林闭着眼，过了一会，主动把手放到了我的手腕旁边。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指挥官，作为交换，你也闭眼休息一会吧。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "我们说好要互相照顾的。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "好。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "我侧身将她抱在怀里。贝劳森林轻轻呼出一口气，原本紧绷着的手慢慢松开。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……这种姿势，和正常午休不太一样。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指挥官…… ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "say": "她的声音几乎融进音乐里。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "感觉……很安心呢~",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "不知从什么时候开始，我也靠着她闭上了眼。疗养室里只剩下轻音乐和安稳的呼吸声，陪着我们睡过了整个午后。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin7": {
+    "id": "BEILAOSENLIN7",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "照护者的休息日\n\n<size=45>七 是照护也是陪伴</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "港区·疗养室",
+        "bgm": "story-richang-light",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "再次醒来时，窗外的阳光已经变成了偏暖的橘色。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "贝劳森林坐在旁边，手里拿着终端，刚睡醒的发丝还有些凌乱。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指挥官，现在已经下午四点了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "原本说好只休息二十分钟，结果一下子睡到了这个时间……我居然完全没有醒。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她迅速打开终端，动作急了一点，差点碰倒桌边的水杯。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "先喝口水。刚睡醒就看终端，容易头痛。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……这明明是我会提醒你的话。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "虽然这么说，她还是接过杯子喝了几口，又把杯子递到我这边。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指挥官你也喝一点。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "在我喝水时，贝劳森林惊讶地发现，终端屏幕上没有任何紧急事项，也没有连续跳出的未读消息。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "嗯？指挥官……你不会在我睡着时自己把工作处理完了吧？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "没有。但别忘了，我们从来不是孤军奋战。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "你平时把工作流整理得很清楚，其他同伴接手起来并不困难。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "剩下的几条需要明天再复核的内容，我也帮你留好了备注。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "也就是说……我需要做很久的工作，在我睡着的时候已经全部完成了？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "不是在梦里完成的……而是在大家的努力下……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她低头看着终端，指尖停在屏幕边缘，很久没有滑动。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……啊——平时总觉得工作怎么又变多了，可真的看到别人接过去，又感觉有点少了什么。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "这样自己的努力不就显得很没用了么……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "当然不是，能做到这种事，也是你平时努力的结果。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……这样听起来，好像我今天睡过头也不是完全没有意义。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "她又看了一眼终端，确认没有新的提醒后，终于把屏幕按灭。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "既然已经这样了，今天剩下的时间就继续休息吧。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指挥官也是，今天为了我起得那么早，也要好好休息一会了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "那就像刚才那样，一起休息？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "既然已经睡到了现在，那么再多休息一会也没关系了。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "那我可以靠近一点么？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "嗯，如果是指挥官的话……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "舒缓的音乐再次响起时，贝劳森林安静地坐到我身边，把肩膀轻轻靠了过来。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指挥官，健康调理需要长久坚持。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "之后我会好好休息，努力习惯被你照顾的感觉。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "所以……你也要一直陪在我身边，好吗？",
         "typewriter": {
           "speed": 0.05,
           "speedUp": 0.01

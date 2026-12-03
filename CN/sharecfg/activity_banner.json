@@ -6,12 +6,13 @@
       []
     ],
     "pic": "temp1",
+    "platform": "",
     "time": [
       [
         [
           2026,
-          11,
-          24
+          12,
+          3
         ],
         [
           0,
@@ -22,8 +23,8 @@
       [
         [
           2026,
-          11,
-          29
+          12,
+          9
         ],
         [
           23,
@@ -44,49 +45,23 @@
       }
     ],
     "pic": "temp2",
-    "time": [
-      [
-        [
-          2026,
-          11,
-          24
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
-      [
-        [
-          2026,
-          12,
-          10
-        ],
-        [
-          12,
-          0,
-          0
-        ]
-      ]
-    ],
+    "platform": "",
+    "time": "stop",
     "type": 2
   },
   "3": {
     "id": 3,
-    "param": [
-      "scene charge",
-      {
-        "wrap": 4
-      }
-    ],
+    "param": "https://game.bilibili.com/blhx/2026ndfyyjqx?source=yybn",
     "pic": "temp3",
+    "platform": [
+      11
+    ],
     "time": [
       [
         [
           2026,
-          11,
-          24
+          12,
+          3
         ],
         [
           0,
@@ -98,16 +73,16 @@
         [
           2026,
           12,
-          10
+          11
         ],
         [
-          12,
+          19,
           0,
           0
         ]
       ]
     ],
-    "type": 2
+    "type": 1
   },
   "4": {
     "id": 4,
@@ -118,32 +93,8 @@
       }
     ],
     "pic": "temp4",
-    "time": [
-      [
-        [
-          2026,
-          11,
-          24
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
-      [
-        [
-          2026,
-          12,
-          10
-        ],
-        [
-          12,
-          0,
-          0
-        ]
-      ]
-    ],
+    "platform": "",
+    "time": "stop",
     "type": 2
   },
   "5": {
@@ -155,12 +106,13 @@
       }
     ],
     "pic": "temp5",
+    "platform": "",
     "time": [
       [
         [
           2026,
-          11,
-          24
+          12,
+          3
         ],
         [
           0,
@@ -186,15 +138,20 @@
   "6": {
     "id": 6,
     "param": [
-      "scene court yard"
+      "scene equip",
+      {
+        "designPage": 2,
+        "warp": "WARP_TO_DESIGN"
+      }
     ],
     "pic": "temp6",
+    "platform": "",
     "time": [
       [
         [
           2026,
-          11,
-          24
+          12,
+          3
         ],
         [
           0,
@@ -206,12 +163,12 @@
         [
           2026,
           12,
-          9
+          10
         ],
         [
-          23,
-          59,
-          59
+          12,
+          0,
+          0
         ]
       ]
     ],
@@ -220,18 +177,16 @@
   "7": {
     "id": 7,
     "param": [
-      "scene shop",
-      {
-        "warp": "shopstreet"
-      }
+      "scene dailylevel"
     ],
     "pic": "temp7",
+    "platform": "",
     "time": [
       [
         [
           2026,
-          11,
-          24
+          12,
+          3
         ],
         [
           0,
@@ -260,6 +215,7 @@
       "crusing"
     ],
     "pic": "temp8",
+    "platform": "",
     "time": [
       [
         [
@@ -293,17 +249,18 @@
     "param": [
       "scene level",
       {
-        "isEX": true,
+        "isSP": true,
         "open_remaster": true
       }
     ],
     "pic": "temp9",
+    "platform": "",
     "time": [
       [
         [
           2026,
-          11,
-          19
+          12,
+          3
         ],
         [
           0,
@@ -314,8 +271,8 @@
       [
         [
           2026,
-          11,
-          24
+          12,
+          10
         ],
         [
           12,
@@ -330,6 +287,7 @@
     "id": 90,
     "param": "",
     "pic": "temp99",
+    "platform": "",
     "time": "stop",
     "type": 9
   },
@@ -337,6 +295,7 @@
     "id": 91,
     "param": "",
     "pic": "temp98",
+    "platform": "",
     "time": "stop",
     "type": 9
   },
@@ -344,6 +303,7 @@
     "id": 95,
     "param": "",
     "pic": "temp100",
+    "platform": "",
     "time": "stop",
     "type": 11
   },
@@ -351,6 +311,7 @@
     "id": 99,
     "param": "",
     "pic": "limit_skin",
+    "platform": "",
     "time": "stop",
     "type": 12
   },
@@ -358,6 +319,7 @@
     "id": 100,
     "param": "饺子|广受欢迎的传统特色食物！<color=#6dd329>（提高经验加成5%，持续60分钟）</color>",
     "pic": "dumpling",
+    "platform": "",
     "time": "stop",
     "type": 10
   },
@@ -365,6 +327,7 @@
     "id": 101,
     "param": "桂花糕|用相传从月宫里摘下来的桂花制成的糕点，香甜可口！<color=#6dd329>（提高经验加成5%，持续60分钟）</color>",
     "pic": "guihuagao",
+    "platform": "",
     "time": [
       [
         [
@@ -397,6 +360,7 @@
     "id": 102,
     "param": "拐杖糖|据说最原始的拐杖糖是白色的呢。<color=#6dd329>（提高经验加成5%，持续60分钟）</color>",
     "pic": "christmas",
+    "platform": "",
     "time": "stop",
     "type": 10
   },
@@ -404,6 +368,7 @@
     "id": 200,
     "param": "",
     "pic": "autumn",
+    "platform": "",
     "time": "always",
     "type": 13
   },
@@ -411,6 +376,7 @@
     "id": 201,
     "param": "",
     "pic": "spring",
+    "platform": "",
     "time": "stop",
     "type": 13
   },
@@ -418,6 +384,7 @@
     "id": 202,
     "param": "",
     "pic": "winter",
+    "platform": "",
     "time": "stop",
     "type": 13
   },
@@ -431,6 +398,7 @@
       }
     ],
     "pic": "temp1001",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -443,6 +411,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -455,6 +424,7 @@
       }
     ],
     "pic": "temp1002",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -467,6 +437,7 @@
       }
     ],
     "pic": "temp1003",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -480,6 +451,7 @@
       }
     ],
     "pic": "temp1011",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -492,6 +464,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -504,6 +477,7 @@
       }
     ],
     "pic": "temp1012",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -516,6 +490,7 @@
       }
     ],
     "pic": "temp1013",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -529,6 +504,7 @@
       }
     ],
     "pic": "temp1021",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -541,6 +517,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -553,6 +530,7 @@
       }
     ],
     "pic": "temp1022",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -565,6 +543,7 @@
       }
     ],
     "pic": "temp1023",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -578,6 +557,7 @@
       }
     ],
     "pic": "temp1031",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -590,6 +570,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -602,6 +583,7 @@
       }
     ],
     "pic": "temp1032",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -614,6 +596,7 @@
       }
     ],
     "pic": "temp1033",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -627,6 +610,7 @@
       }
     ],
     "pic": "temp1041",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -639,6 +623,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -651,6 +636,7 @@
       }
     ],
     "pic": "temp1042",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -663,6 +649,7 @@
       }
     ],
     "pic": "temp1043",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -676,6 +663,7 @@
       }
     ],
     "pic": "temp1051",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -688,6 +676,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -700,6 +689,7 @@
       }
     ],
     "pic": "temp1052",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -712,6 +702,7 @@
       }
     ],
     "pic": "temp1053",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -725,6 +716,7 @@
       }
     ],
     "pic": "temp1061",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -737,6 +729,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -749,6 +742,7 @@
       }
     ],
     "pic": "temp1062",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -761,6 +755,7 @@
       }
     ],
     "pic": "temp1063",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -774,6 +769,7 @@
       }
     ],
     "pic": "temp1065",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -786,6 +782,7 @@
       }
     ],
     "pic": "temp998",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -794,10 +791,11 @@
     "param": [
       "scene core activity",
       {
-        "coreName": "TianYuTianYuanCoreActivityReUI"
+        "coreName": "ActivityRemasterCoreActivityAdaptUI"
       }
     ],
     "pic": "temp1066",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -810,6 +808,7 @@
       }
     ],
     "pic": "temp1067",
+    "platform": "",
     "time": "stop",
     "type": 2
   },
@@ -867,10 +866,12 @@
     1068
   ],
   "get_id_list_by_type": {
+    "1": [
+      3
+    ],
     "2": [
       1,
       2,
-      3,
       4,
       5,
       6,
