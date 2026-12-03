@@ -220068,6 +220068,195 @@
     "type": 3,
     "velocity": 4
   },
+  "171058": {
+    "DMG_font": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        0.8
+      ],
+      [
+        3,
+        1.3
+      ]
+    ],
+    "acceleration": [],
+    "alert_fx": "TorAlert",
+    "ammo_type": 4,
+    "antisub_enhancement": 0,
+    "attach_buff": [],
+    "cld_box": [
+      3,
+      3,
+      3
+    ],
+    "cld_offset": [
+      0,
+      0,
+      0
+    ],
+    "damage_type": [
+      1,
+      1,
+      1.3
+    ],
+    "effect_type": 1,
+    "extra_param": {
+      "diveFilter": [
+        2
+      ],
+      "tag": [
+        "U522MINE"
+      ]
+    },
+    "hit_fx": "TorpedoHit3",
+    "hit_sfx": "battle/torpedo-hit",
+    "hit_type": {
+      "range": 3,
+      "time": -1
+    },
+    "id": 171058,
+    "miss_fx": "",
+    "miss_sfx": "",
+    "modle_ID": "shuilei01",
+    "out_bound": 0,
+    "pierce_count": 0,
+    "random_damage_rate": 0,
+    "range": 120,
+    "range_offset": 20,
+    "type": 3,
+    "velocity": 0
+  },
+  "171059": {
+    "DMG_font": [
+      [
+        3,
+        0.8
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1.3
+      ]
+    ],
+    "acceleration": [],
+    "alert_fx": "TorAlert",
+    "ammo_type": 4,
+    "antisub_enhancement": 0,
+    "attach_buff": [
+      {
+        "buff_id": 1090527,
+        "group_level": 1,
+        "rant": 3000
+      }
+    ],
+    "cld_box": [
+      1.8,
+      1,
+      1
+    ],
+    "cld_offset": [
+      0,
+      0,
+      0
+    ],
+    "damage_type": [
+      0.8,
+      1,
+      1.3
+    ],
+    "effect_type": 1,
+    "extra_param": {
+      "diveFilter": [
+        2
+      ]
+    },
+    "hit_fx": "TorpedoHit3",
+    "hit_sfx": "battle/torpedo-hit",
+    "hit_type": {
+      "range": 3,
+      "time": -1
+    },
+    "id": 171059,
+    "miss_fx": "",
+    "miss_sfx": "",
+    "modle_ID": "Torpedo01",
+    "out_bound": 0,
+    "pierce_count": 0,
+    "random_damage_rate": 0,
+    "range": 100,
+    "range_offset": 20,
+    "type": 3,
+    "velocity": 6
+  },
+  "171060": {
+    "DMG_font": [
+      [
+        4,
+        0.9
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "acceleration": [],
+    "alert_fx": "AlertArea",
+    "ammo_type": 1,
+    "antisub_enhancement": 0,
+    "attach_buff": [],
+    "cld_box": [
+      5,
+      2,
+      2
+    ],
+    "cld_offset": [
+      0,
+      0,
+      0
+    ],
+    "damage_type": [
+      0.7,
+      1,
+      0.9
+    ],
+    "effect_type": 1,
+    "extra_param": {
+      "diveFilter": [
+        2
+      ],
+      "gravity": -0.05,
+      "randomOffsetX": 20,
+      "randomOffsetZ": 20
+    },
+    "hit_fx": "ShellHit",
+    "hit_sfx": "battle/hit",
+    "hit_type": {
+      "range": 16,
+      "time": -1
+    },
+    "id": 171060,
+    "miss_fx": "ShellMissBig",
+    "miss_sfx": "battle/sink",
+    "modle_ID": "kuashetuowei",
+    "out_bound": 0,
+    "pierce_count": 0,
+    "random_damage_rate": 0,
+    "range": 130,
+    "range_offset": 15,
+    "type": 2,
+    "velocity": 15
+  },
   "171161": {
     "DMG_font": [
       [
@@ -221761,6 +221950,58 @@
     "range_offset": 10,
     "type": 1,
     "velocity": 1.5
+  },
+  "183956": {
+    "DMG_font": [
+      [
+        3,
+        1.2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        0.7
+      ]
+    ],
+    "acceleration": [],
+    "alert_fx": "",
+    "ammo_type": 3,
+    "antisub_enhancement": 0,
+    "attach_buff": [],
+    "cld_box": [
+      5,
+      2,
+      2
+    ],
+    "cld_offset": [
+      0,
+      0,
+      0
+    ],
+    "damage_type": [
+      1.35,
+      0.95,
+      0.7
+    ],
+    "effect_type": 1,
+    "extra_param": [],
+    "hit_fx": "CAHit",
+    "hit_sfx": "battle/hit",
+    "hit_type": [],
+    "id": 183956,
+    "miss_fx": "ShellMissBig",
+    "miss_sfx": "battle/sink",
+    "modle_ID": "kuasheHE",
+    "out_bound": 0,
+    "pierce_count": 0,
+    "random_damage_rate": 0,
+    "range": 80,
+    "range_offset": 10,
+    "type": 1,
+    "velocity": 18
   },
   "184011": {
     "DMG_font": [
@@ -949580,6 +949821,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true,
       "lastTime": 0.01,
       "shrapnel": {
@@ -949656,6 +949898,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true,
       "lastTime": 0.01,
       "shrapnel": {
@@ -949669,6 +949912,7 @@
           "barrage_ID": 3345206,
           "bullet_ID": 3345206,
           "emitterType": "BattleBulletEmitter",
+          "ignoreB": true,
           "inheritAngle": 1
         },
         "3": {
@@ -949732,6 +949976,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true,
       "lastTime": 0.01,
       "shrapnel": {
@@ -949808,6 +950053,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true,
       "lastTime": 0.01,
       "shrapnel": {
@@ -950079,6 +950325,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -950133,6 +950380,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -950187,6 +950435,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -950558,6 +950807,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -950826,6 +951076,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951328,6 +951579,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951382,6 +951634,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951436,6 +951689,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951490,6 +951744,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951544,6 +951799,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951598,6 +951854,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951652,6 +951909,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951706,6 +951964,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951760,6 +952019,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951814,6 +952074,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -951868,6 +952129,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952016,6 +952278,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952077,6 +952340,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952132,6 +952396,7 @@
     "effect_type": 1,
     "extra_param": {
       "fragile": 1,
+      "ignoreB": true,
       "ignoreShield": true,
       "lastTime": 0.01,
       "shrapnel": {
@@ -952197,6 +952462,7 @@
     "effect_type": 1,
     "extra_param": {
       "fragile": 1,
+      "ignoreB": true,
       "ignoreShield": true,
       "lastTime": 0.01,
       "shrapnel": {
@@ -952261,6 +952527,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952315,6 +952582,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952731,6 +952999,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952785,6 +953054,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952839,6 +953109,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952893,6 +953164,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -952947,6 +953219,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953001,6 +953274,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953055,6 +953329,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953109,6 +953384,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953163,6 +953439,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953330,6 +953607,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953384,6 +953662,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953438,6 +953717,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953492,6 +953772,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953546,6 +953827,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953600,6 +953882,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953654,6 +953937,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953708,6 +953992,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -953762,6 +954047,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954166,6 +954452,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954239,6 +954526,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954424,6 +954712,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954478,6 +954767,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954532,6 +954822,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954586,6 +954877,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954640,6 +954932,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954694,6 +954987,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954748,6 +955042,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954802,6 +955097,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954856,6 +955152,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954910,6 +955207,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -954964,6 +955262,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955018,6 +955317,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955239,6 +955539,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955318,6 +955619,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955397,6 +955699,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955553,6 +955856,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955632,6 +955936,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955711,6 +956016,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955790,6 +956096,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -955869,6 +956176,7 @@
     ],
     "effect_type": 1,
     "extra_param": {
+      "ignoreB": true,
       "ignoreShield": true
     },
     "hit_fx": "None",
@@ -1339939,6 +1340247,9 @@
     "171055",
     "171056",
     "171057",
+    "171058",
+    "171059",
+    "171060",
     "171161",
     "171201",
     "180016",
@@ -1339967,6 +1340278,7 @@
     "183953",
     "183954",
     "183955",
+    "183956",
     "184011",
     "184021",
     "184301",

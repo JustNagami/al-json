@@ -45,7 +45,7 @@
     "text_pic": "text_event_map",
     "time": [
       "default",
-      51402
+      51601
     ],
     "type": 0
   },
@@ -336,16 +336,16 @@
     "type": 16
   },
   "110": {
-    "group_id": 2,
+    "group_id": 1,
     "id": 110,
     "name": "event_core_2",
-    "order": 2,
-    "param": "RapidSeasideCoreActivityUI",
+    "order": 1,
+    "param": "HurricaneTreasureCoreActivityUI",
     "pic": "event_core3",
     "text_pic": "text_event_core3",
     "time": [
       "default",
-      51090
+      51616
     ],
     "type": 16
   },
@@ -439,7 +439,7 @@
     "name": "event_map",
     "order": 2,
     "param": "",
-    "pic": "event_map2",
+    "pic": "event_map",
     "text_pic": "text_event_map",
     "time": [
       "default",
@@ -489,6 +489,20 @@
     ],
     "type": 16
   },
+  "135": {
+    "group_id": 3,
+    "id": 135,
+    "name": "event_map_sub",
+    "order": 1,
+    "param": "0",
+    "pic": "event_map_sub",
+    "text_pic": "text_event_map_sub",
+    "time": [
+      "default",
+      51402
+    ],
+    "type": 0
+  },
   "all": [
     1,
     2,
@@ -524,7 +538,8 @@
     121,
     122,
     125,
-    129
+    129,
+    135
   ],
   "get_id_list_by_name": {
     "event_Atelier": [
@@ -582,7 +597,8 @@
       111
     ],
     "event_map_sub": [
-      11
+      11,
+      135
     ],
     "event_medal": [
       100

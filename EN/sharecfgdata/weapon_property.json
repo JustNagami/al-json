@@ -327695,6 +327695,112 @@
     "damage": 100,
     "id": 184960
   },
+  "184961": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 120,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      184061,
+      184062
+    ],
+    "bullet_ID": [
+      183956,
+      183956
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 18,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CAFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 184961,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 80,
+    "recover_time": 0.5,
+    "reload_max": 412,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "184962": {
+    "base": 184961,
+    "damage": 21,
+    "id": 184962
+  },
+  "184963": {
+    "base": 184961,
+    "damage": 24,
+    "id": 184963
+  },
+  "184964": {
+    "base": 184961,
+    "damage": 27,
+    "id": 184964
+  },
+  "184965": {
+    "base": 184961,
+    "damage": 30,
+    "id": 184965
+  },
+  "184966": {
+    "base": 184961,
+    "damage": 33,
+    "id": 184966
+  },
+  "184967": {
+    "barrage_ID": [
+      184063,
+      184064
+    ],
+    "base": 184961,
+    "damage": 36,
+    "id": 184967
+  },
+  "184968": {
+    "barrage_ID": [
+      184063,
+      184064
+    ],
+    "base": 184961,
+    "damage": 39,
+    "id": 184968
+  },
+  "184969": {
+    "barrage_ID": [
+      184063,
+      184064
+    ],
+    "base": 184961,
+    "damage": 42,
+    "id": 184969
+  },
+  "184970": {
+    "barrage_ID": [
+      184063,
+      184064
+    ],
+    "base": 184961,
+    "damage": 45,
+    "id": 184970
+  },
   "184971": {
     "action_index": "attack",
     "aim_type": 1,
@@ -327880,6 +327986,184 @@
     "damage": 55,
     "id": 184990
   },
+  "184991": {
+    "action_index": "",
+    "aim_type": 0,
+    "angle": 60,
+    "attack_attribute": 2,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      184065
+    ],
+    "bullet_ID": [
+      171058
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 75,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 184991,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 120,
+    "recover_time": 0,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "torpedo",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 3
+  },
+  "184992": {
+    "base": 184991,
+    "damage": 80,
+    "id": 184992
+  },
+  "184993": {
+    "base": 184991,
+    "damage": 85,
+    "id": 184993
+  },
+  "184994": {
+    "base": 184991,
+    "damage": 90,
+    "id": 184994
+  },
+  "184995": {
+    "base": 184991,
+    "damage": 95,
+    "id": 184995
+  },
+  "184996": {
+    "base": 184991,
+    "damage": 100,
+    "id": 184996
+  },
+  "184997": {
+    "base": 184991,
+    "damage": 105,
+    "id": 184997
+  },
+  "184998": {
+    "base": 184991,
+    "damage": 110,
+    "id": 184998
+  },
+  "184999": {
+    "base": 184991,
+    "damage": 115,
+    "id": 184999
+  },
+  "185000": {
+    "base": 184991,
+    "damage": 120,
+    "id": 185000
+  },
+  "185001": {
+    "action_index": "",
+    "aim_type": 0,
+    "angle": 120,
+    "attack_attribute": 2,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      184066,
+      184067
+    ],
+    "bullet_ID": [
+      171059,
+      171059
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 33,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185001,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 120,
+    "recover_time": 0,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "torpedo",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 3
+  },
+  "185002": {
+    "base": 185001,
+    "damage": 36,
+    "id": 185002
+  },
+  "185003": {
+    "base": 185001,
+    "damage": 39,
+    "id": 185003
+  },
+  "185004": {
+    "base": 185001,
+    "damage": 42,
+    "id": 185004
+  },
+  "185005": {
+    "base": 185001,
+    "damage": 45,
+    "id": 185005
+  },
+  "185006": {
+    "base": 185001,
+    "damage": 48,
+    "id": 185006
+  },
+  "185007": {
+    "base": 185001,
+    "damage": 51,
+    "id": 185007
+  },
+  "185008": {
+    "base": 185001,
+    "damage": 54,
+    "id": 185008
+  },
+  "185009": {
+    "base": 185001,
+    "damage": 57,
+    "id": 185009
+  },
+  "185010": {
+    "base": 185001,
+    "damage": 60,
+    "id": 185010
+  },
   "185011": {
     "action_index": "attack",
     "aim_type": 0,
@@ -328059,6 +328343,96 @@
     "base": 185021,
     "damage": 55,
     "id": 185030
+  },
+  "185031": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 120,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      184068,
+      184069
+    ],
+    "bullet_ID": [
+      171060,
+      171060
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 55,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CAFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-main",
+    "id": 185031,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 120,
+    "recover_time": 0,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "185032": {
+    "base": 185031,
+    "damage": 60,
+    "id": 185032
+  },
+  "185033": {
+    "base": 185031,
+    "damage": 65,
+    "id": 185033
+  },
+  "185034": {
+    "base": 185031,
+    "damage": 70,
+    "id": 185034
+  },
+  "185035": {
+    "base": 185031,
+    "damage": 75,
+    "id": 185035
+  },
+  "185036": {
+    "base": 185031,
+    "damage": 80,
+    "id": 185036
+  },
+  "185037": {
+    "base": 185031,
+    "damage": 85,
+    "id": 185037
+  },
+  "185038": {
+    "base": 185031,
+    "damage": 90,
+    "id": 185038
+  },
+  "185039": {
+    "base": 185031,
+    "damage": 95,
+    "id": 185039
+  },
+  "185040": {
+    "base": 185031,
+    "damage": 100,
+    "id": 185040
   },
   "190000": {
     "action_index": "",
@@ -1248550,6 +1248924,16 @@
     "184958",
     "184959",
     "184960",
+    "184961",
+    "184962",
+    "184963",
+    "184964",
+    "184965",
+    "184966",
+    "184967",
+    "184968",
+    "184969",
+    "184970",
     "184971",
     "184972",
     "184973",
@@ -1248570,6 +1248954,26 @@
     "184988",
     "184989",
     "184990",
+    "184991",
+    "184992",
+    "184993",
+    "184994",
+    "184995",
+    "184996",
+    "184997",
+    "184998",
+    "184999",
+    "185000",
+    "185001",
+    "185002",
+    "185003",
+    "185004",
+    "185005",
+    "185006",
+    "185007",
+    "185008",
+    "185009",
+    "185010",
     "185011",
     "185012",
     "185013",
@@ -1248590,6 +1248994,16 @@
     "185028",
     "185029",
     "185030",
+    "185031",
+    "185032",
+    "185033",
+    "185034",
+    "185035",
+    "185036",
+    "185037",
+    "185038",
+    "185039",
+    "185040",
     "190000",
     "190001",
     "190002",
