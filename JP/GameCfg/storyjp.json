@@ -1001099,13 +1001099,13 @@
     "8218": null,
     "8219": null,
     "8220": null,
-    "8221": null,
-    "8222": null,
-    "8223": null,
-    "8224": null,
-    "8225": null,
-    "8226": null,
-    "8227": null,
+    "8221": "BEILAOSENLIN1",
+    "8222": "BEILAOSENLIN2",
+    "8223": "BEILAOSENLIN3",
+    "8224": "BEILAOSENLIN4",
+    "8225": "BEILAOSENLIN5",
+    "8226": "BEILAOSENLIN6",
+    "8227": "BEILAOSENLIN7",
     "8228": null,
     "8229": null,
     "8230": null,
@@ -2920620,11 +2920620,11 @@
         ],
         "sequence": [
           [
-            "転校生であるあなたは、謎多き魔導教育機構「真理学園」へと足を踏み入れた",
+            "<size=45>転校生であるあなたは、謎多き魔導教育機構「真理学園」へと足を踏み入れた</size>",
             0
           ],
           [
-            "あなたはそこで運命の少女たちと出会い、愛と戦いが交錯する物語の果てに選択を下すこととなる",
+            "<size=45>あなたはそこで運命の少女たちと出会い、愛と戦いが交錯する物語の果てに選択を下すこととなる</size>",
             1
           ],
           [
@@ -2932070,6 +2932070,3510 @@
         "NextIcon": 1,
         "side": 2,
         "say": "しっかり掴まって。まずはここを出るわよ！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin1": {
+    "id": "BEILAOSENLIN1",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "世話焼きの非番日\n\n<size=45>1 夢郷に旅立つ検査者</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "朝の陽射しがブラインドの隙間から差し込み、診察机に金色の影を落とした。",
+        "bgm": "story-richang-10",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "母港・検査室",
+          3
+        ]
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "指揮官、手をここに置いて。袖は私がまくってあげるから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "穏やかな音楽が流れる検査室の中で、ボア・ベローは引き出しから検査シートを取り出し、今日の健康診断を始めた。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "しばらくして……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――今日はなんだかいつもよりちょっと長くない？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "指揮官は最近やっと時間どおりに休むようになったからか、色んな数値がだいぶ改善してるわ。でも、その分細かく見る必要があるけど",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "ん……心拍も血圧も正常範囲……心の調子もいつも通りみたい",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "頭痛や目の疲れ、集中力が続かないといった症状も、もう出てないわよね？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――うん、結構楽になったよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "おめでとう、指揮官。今のあなたは健康よ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "これからもこの調子を保って",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "ボア・ベローはペンを取り、健康状態の欄に「良好」と書き込んだ。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――何日か徹夜で残業しても持ちそうな気分だ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "チッ……せっかく問題なくなったばかりなのに、もう台無しにする気？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "検査はここまでよ。十分後には水分補給もしてもらうわ。コップはあなたの右手側よ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "右を見ると、体温計と綿棒、何も書かれていない便箋の束しか見当たらなかった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――コップはどこ……？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "こちらの戸惑いにも気づかないまま、ボア・ベローは喋り続けた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "水を飲むときはあまり冷たくしすぎないように。あと、朝の空腹時にコーヒーを飲むと胃腸を刺激するから、先に朝食をとってからにして",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベロー？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "目の前で軽く手を振ってみた。しかし彼女は全く反応せず、ひたすらに喋り続けながら、検査シートの余白に何かを書いていた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "朝食のあとは、執務室まで散歩するのも……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "そのときペンが滑り、表の上に長いインクの線が走った。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……っ！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ボア・ベローの肩が小さく跳ね、はっと目が覚めた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "短い沈黙のあと、彼女は手元の検査シートに目を落とした。いびつな筆跡が数行続いた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "寝てないわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――まだ何も言ってないけど……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――疲れてるなら、検査室のベッドで少し仮眠したら？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "いいえ、まだ聖務がたくさん残ってるから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――仕事の話は今はやめよう。それよりもボア・ベローは最近ちゃんと休めてる？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "休んではいるわ。…短い時間だけど",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――具体的には？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……3時間40分ほど",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "急にブラインドに興味が湧いたかのように、ボア・ベローは窓のほうへ視線をそらした。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――つまり、こっちの世話にかかりきりで、ずっとろくに寝てなかったってこと？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "睡眠だけが休みじゃないわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "音楽を聴いたり、目を閉じて瞑想したり、聖務の合間に仮眠をとる……どれも疲労回復に効果があるわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "言い訳をするボア・ベローから検査シートを没収し、新たに「ボア・ベロー」の分の検査シートを作ることにした。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――今度はボア・ベローの健康診断の番だ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin2": {
+    "id": "BEILAOSENLIN2",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "世話焼きの非番日\n\n<size=45>2 休憩中のボア・ベロー</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "健康診断をするとは言ったものの、いざ検査シートを手に取ると、びっしり並んだ項目と備考に思わず目が眩んだ。",
+        "bgm": "story-richang-10",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――うーん……まずは検温からやろうか",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "睡眠状態を確認したいだけなら、そんな細かくやらなくてもいいんじゃない？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――初回の検査は丁寧にやらないと。でしょ？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "ボア・ベローは検査シートに目をやり、小さくため息をついて体温計を受け取った。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……分かったわ。ちゃんと付き合うから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "そうは言ったものの、検温結果を待つ間、彼女の視線はすぐ机の端の書類へと戻っていった。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "自分が書類を少し遠くへ押しやると、ボア・ベローの目もそれを追った。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――今は書類を見るのは禁止だ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……並び方がバラバラね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――今日は気にしなくていい。体調が良くなれば仕事の効率だってもっと上がるから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "はあ……まさか指揮官の口からそんな言葉を聞く日が来るなんてね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "検査はおおむね順調に進んだ。ボア・ベローは時々書類のほうへ視線を泳がせながらも自分の指示に従い、すべての検査をきちんと受けてくれた。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――微熱あり、血圧がちょっと高い、と。脈拍は正常",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "一時的な体調の揺らぎよ。影響は……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――心配なんだ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "ボア・ベローは唇をきゅっと結び、頬をほんのり赤らめると、それ以上は言い返さなかった。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――よし、次は反応テストだ。ランプが点いたらボタンを押して",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "1回目、ボア・ベローはワンテンポ遅れた。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "2回目は、点灯より先に押してしまった。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "3回目は、点いたランプを数秒見つめてから、検査中だったことを急に思い出したようにボタンを押した。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……チッ。ちょっとぼんやりしていただけよ。もう一回やれば絶対に問題ないから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――もう大丈夫。3回分の結果は記録したから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "ボア・ベローはさっきボタンを押した自分の手を見て、少し悔しそうに小さく鼻を鳴らした。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――次はアイトラッキングだ。自分の指を目で追って",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "分かったわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "指を立て、彼女の目の前でゆっくりと動かす。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "初めのうちはしっかり指先を追えていたが、テストが長引くにつれ反応が鈍っていった。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベロー？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "……ええ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ちゃんと見えてる？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "見えているわ……ただ、視界が少し……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "声がだんだん小さくなり、まぶたがだんだん瞳の半分以上を覆っていく。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベロー？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "聞いて……いるわ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "体を小さくびくっと震わせ、ボア・ベローはこちらへ身を寄せてきた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "検査は……まだ終わって……ないわ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "こちらの肩に彼女の額が触れた途端、その張りつめていた体からゆっくりと力が抜けていった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――検査ならもう終わったよ。あとは任せて",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "まだ目を開けようと努力しているようだったが、まつげが小さく何度かびくつくだけで、結局開くことはなかった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "じゃあ……三分だけ……寝るわ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "時間になったら……起こして……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "彼女の声はしだいに小さくなり、やがて寝入ってしまった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "音楽が流れる中、腕の中の彼女の呼吸は少しずつ穏やかになっていった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ゆっくりおやすみ。ボア・ベロー",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin3": {
+    "id": "BEILAOSENLIN3",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "世話焼きの非番日\n\n<size=45>3 早起きの健康料理</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "say": "朝7時ちょうど。彼女のために考えておいた健康管理プランを実行するべく、ボア・ベローを起こしに部屋を訪ねた。",
+        "bgm": "story-richang-quiet",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "ボア・ベローの部屋",
+          3
+        ]
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "開けっぱなしの部屋に入ると、ベッドは使われておらず、部屋の主はペンを握ったまま机に突っ伏して熟睡していた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベロー？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "返事はない。近づいて観察すると、彼女はペンをかすかに動かしながら、不明瞭な寝言を言っていた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "倉庫の物資……確認……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "彼女の手に握られているペンをそっと抜き取った。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベロー",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……っ！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "say": "はっと目を覚ましたボア・ベローは一瞬焦点の合わない目をしたものの、すぐにいつもの冷静な表情に戻った。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……寝てないわ。早起きして聖務の内容を確認していたら、少し目を閉じて考えごとをしていただけ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――はいはい、寝てないのはわかったから。とりあえずまずは顔を洗ってきて？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "待って。先にこの残りの聖務を片づけてから……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "ボア・ベローは机の書類にまた手を伸ばそうとしてくるので、すかさず書類を脇へよけた。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指揮官？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――これはあとにしてね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "どれも簡単な聖務よ……すぐに終わるわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "せめて緊急の案件がないかだけでも確認させて…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――安心して。昨日の内に本当に急ぎのものはこっちに直接回ってくるように調整したから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "でも……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "頬に張りついた彼女の髪を耳の後ろに寄せ、少し赤くなったその頬を軽くぼよーんと引っ張った。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ほら、まずは顔を洗っておいで。ほっぺたに寝跡がついてるよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――朝食はこっちで用意するから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "そ、そんな、指揮官の手を煩わせるには……やっぱり食堂で……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――いや、今日はボア・ベローに栄養たっぷり朝食を作ってあげたい",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ボア・ベローはちらりとこちらを見上げた。そんなことを言われるとは思っていなかったらしい。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……指揮官が用意してくれる朝食なら、ちゃんと残さず食べるわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin4": {
+    "id": "BEILAOSENLIN4",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "世話焼きの非番日\n\n<size=45>4 世話されプティデジュネ</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "say": "以前ボア・ベローが書いてくれた食事のアドバイスどおりに、彼女に簡単な朝食を用意してあげた。",
+        "bgm": "story-richang-quiet",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "温かいオートミール、目玉焼き、野菜、ホットミルクを順にテーブルへ並べると、あくまで平静を装いたボア・ベローも、その目に期待の輝きを覗かせた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "合理的な食材の組み合わせね。栄養バランスも取れているし、火加減もまあまあ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指揮官が……本当に朝食を作れるなんて…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――それくらいできるよ。それに前に健康レシピをいくつか教えてもらったし。ちょうどいい機会だし食べてみて",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "ボア・ベローは席に着き、オートミールを少しすくうと、少し冷ましてから口に運んだ。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "すると突然目が輝き、今度は多めにすくってすぐさま口に入れた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "ん、味は――あ……熱っ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――大丈夫？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "だ、大丈夫……ちょっと急いで口に入れちゃっただけ。ゆっくり食べれば平気よ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――まだ熱いから、ゆっくり食べて",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "彼女からスプーンを奪い取り、オートミールを息を吹きかけて冷ますと、ボア・ベローの口元へ差し出した。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "じ、自分で食べられるわ。もうヘマしないから……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――じゃあ、ひと口だけでいいから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "恥ずかしそうに目を伏せたボア・ベローの耳の先が赤く染まる中、彼女は意を決してオートミールを口に入れ、そしてゆっくり飲み込んだ。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――どうだ？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "これなら熱くないわ……悪くない味ね…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "世話される側になるのは慣れないのか、ボア・ベローは不意に手を伸ばして、こちらからスプーンを取り返そうとした。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "そして、柄に伸ばした指先がこちらの指先に触れると、彼女の手が宙で止まった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベロー？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "スプーン……返して",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "赤面のまま、ボア・ベローはこちらからスプーンを取り戻した。スプーンの柄を握る指がわずかに強張っているように見えた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "一瞬戸惑ってから、彼女はこちらの手つかずの朝食に目を落とした。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指揮官、誰かのお世話をする前に、まず自分のことも大切にして",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "彼女はオートミールを少しすくうと、湯気が出なくなるまで丁寧に吹き冷ましてから、こちらの口元へ差し出してきた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――今度はそっちの番かな？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "そうよ……だから、早く口を開けて",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ボア・ベローは空になったスプーンを見つめ、いつも世話してる時の感じを取り戻そうとしているかのようだった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "それでいいわ。お世話はお互いさまだから、自分のことを忘れてはだめよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――じゃあ次は、またこっちが食べさせる番だな",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "それであなたがちゃんと食べてくれるなら……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "時間どおりに彼女に朝食を摂らせるつもりだったのに……いつの間にか、二人で代わる代わる食べさせるだけの時間になっていた。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin5": {
+    "id": "BEILAOSENLIN5",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "世話焼きの非番日\n\n<size=45>5 無断残業禁止</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "hideRecordIco": true,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "bgm": "story-richang-sooth",
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "朝食の後、ボア・ベローは2人分の食器をシンクへ運ぶついでにこちらのコップに目をやった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "……さっきから私のことばかりで、自分の水分補給を疎かにしてない？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ああ、ちゃんと飲むよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "こっちが水を飲み干すのを見届けて、彼女はようやく確認を終えたかのようにうなずいた。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ところがキッチンから出たとたん、その視線はすぐさまあさっての方向へと向いていた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベロー、午前の予定は散歩だ。ルートに執務室は入ってないよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "聖務をするとは誰も言ってないわ。でも執務室は庭園からも近いし、少し予定を変えて……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――午前は仕事なしだって約束したはずよ？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "でも全部午後に回して、結局あとで残業する方がよっぽど不健康では…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "そう言いながらボア・ベローはポケットから端末を取り出す。自分はとっさに画面を手で押さえた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――増えた分はこっちで片づけるから安心して。今調子が良いからそれぐらいなんとかするよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "はあ……その…指揮官、前に私が休むように言ったときは、大人しくしてくれなかったわよね？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――だからこそ、ボア・ベローにはお手本になってもらわないと",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "そのまま彼女の手を取って、庭園の方へ歩きだした。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……し、指揮官…！ただの散歩で手をつなぐ必要は…！",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――途中で仕事をしに抜け出されては困るからね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "や、約束したことはちゃんと守るわ。でもずっと繋ぐ必要は……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "そう言いながらも、握り返してくる彼女の手には少しだけ力がこもった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベローと手をつないで歩きたいんだ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "そんなの、理由になっていないわ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "でも……庭園までなら……いいわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "say": "庭園では水やりされたばかりの植物が淡い緑の匂いを漂わせている。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashout": {
+          "black": true,
+          "dur": 0.5,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "flashin": {
+          "delay": 0.5,
+          "dur": 0.5,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "ここは空気も澄んでいるし、風も廊下に吹くものより優しいわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――こっちの健康管理プランに見所があるってことかな？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "ええ。ただ……こうして指揮官にお世話されるのにはまだ少し慣れないけど",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ボア・ベローは花壇のそばで足を止めると、風でよれた袖口を直してくれた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "普段はみんなに頼られるから、私はただ聖務をきちんと片づければそれでよかったけど",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "でも今、こうやってあなたにいいようにされてると……かえって邪魔になってないかとばかり考えてしまうわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――もともとボア・ベローのために取っておいた予定だ。もっとゆっくり…このまま立ち止まっても平気さ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "ならよかったわ。指揮官がいてくれるなら……全部きちんと片づけようとしなくても、いいのかもしれないわね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "そう言うと、彼女は繋いでいる手に目を落とした。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――うん。こっちがボア・ベローを頼るのと同じように…たまには頼ってほしい",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin6": {
+    "id": "BEILAOSENLIN6",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "世話焼きの非番日\n\n<size=45>6 目を閉じた理由</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "散歩をした後、ボア・ベローをリラクゼーションルームに連れてきた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "リラクゼーションルーム",
+          3
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "部屋には彼女がいつも聴いている穏やかな音楽が流れ、半分閉じたブラインドにちょうどいい日差しが差し込んでいる。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――昼休みはここで過ごそう",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "確かに休むにはいい環境ね。光量も室温も音楽も問題ない……でも指揮官、いつ準備したの？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――朝、ボア・ベローを迎えに行く途中で",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指揮官、今日は……そんなに早起きしたの？私のために？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ああ。準備をしっかりしておきたかった",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……指揮官がそこまで言うなら、20分休むわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "それ以上寝ると、起きたあと頭がぼんやりして午後の聖務に響くかもしれないから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "彼女はリクライニングチェアに腰かけ、両手を膝に添えた――昼寝の姿勢にしては少し行儀がよすぎるように感じた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――まだ休む準備ができてないみたいだね？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "ええ。いきなり休めと言われても、頭の中は仕事のことでいっぱいで……とても落ち着けなくて……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――じゃあ、ヘッドマッサージはどうかな？頭の中を空っぽにできるかもよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "休息の効率が上がるなら…お願い",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "隣に腰掛け、指の腹で彼女のこめかみのあたりをそっと押した。初めは背筋を伸ばしていたボア・ベローだが、マッサージが進むうちに力が抜けていった。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……力加減も悪くないわ。指揮官はもう私に追いつきそうね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――ボア・ベローにお墨付きをもらえるなんて光栄だよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "あまり調子に乗らないで……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ボア・ベローはやがて目を閉じた。しばらくして彼女は手をこちらの手首のすぐそばに置いた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指揮官、あなたも少し目を閉じて休んで",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "お互いに頼るって…約束したから",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――いいよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "横になり、ボア・ベローを腕の中に抱き寄せた。その体が一瞬こわばったものの、やがてリラックスしていくのを感じた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……この体勢、普通の昼寝とはちょっと違うわね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指揮官……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "say": "彼女の声は小さく、流れている音楽に溶け込んでいるように感じた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……すごく、安心する……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "withoutActorName": true,
+        "nameColor": "#A9F548FF",
+        "say": "いつの間にか自分も目を閉じていた。リラクゼーションルームの穏やかな音楽と安らかな寝息に包まれ、彼女と午後のひとときを眠って過ごした。",
+        "hideRecordIco": true,
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin7": {
+    "id": "BEILAOSENLIN7",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "mode": 1,
+        "stopbgm": true,
+        "asideType": 1,
+        "flashout": {
+          "black": true,
+          "dur": 1,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "世話焼きの非番日\n\n<size=45>7 ずっと一緒のお世話</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "リラクゼーションルーム",
+        "bgm": "story-richang-light",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "delay": 0,
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "nameColor": "#A9F548FF",
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "目が覚めると、そろそろ夕暮れ時になろうとしていた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ボア・ベローは端末を手にし、自分の隣に座っている。寝起きだからか髪は少し乱れていた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指揮官、もう午後4時よ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "20分だけ休むはずだったのに、こんな時間まで……私、ぐっすり寝込んでたわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "彼女は急いで端末を開こうとして、勢い余って机の端のコップを倒しかけた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――まずは水でも飲んで一息ついて。起きてすぐ端末を見ると、頭が痛くなりやすいよ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……いつも私があなたに言っているセリフね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ツッコミを入れつつ、彼女はコップの水を少し飲むと、そのままコップを返してきた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指揮官も飲んで",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "こちらが水を飲んでいる間、端末を見ていたボア・ベローは目を丸くしていた。緊急案件はひとつもなく、未読メッセージが立て続けに届くこともない。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "え？指揮官……まさか、私が寝ている間に一人で全部片づけた…？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――自分一人ではないよ。忘れないで、ここでは誰も一人で戦ってるわけじゃない",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――普段からボア・ベローが仕事の流れをきちんと整理してくれてるおかげで、ほかのみんなへの引継ぎも簡単にできた",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――明日確認が必要なものが何件かあるけど、メモを残してある",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "つまり……時間をかけてやるはずだった聖務が、寝ている間に…全部終わっていたってこと？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "夢の中で片づけたんじゃなくて……みんなが頑張ってくれたおかげで……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "画面の端に指先を置いたまま、彼女は長い間端末を見つめていた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……はぁ――いつもは、どうしてまた聖務が増えるのよって思ってたのに、それを誰かに引き受けてもらうと、なんだか物足りない気がするわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "これじゃあ、私の頑張りなんて意味がなかったみたいじゃない……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――そんなことないよ。こうしてみんなが引き継げたの、ボア・ベローが普段から頑張ってきたおかげ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "……そう言われると、今日寝過ごしたのもまったく意味がなかったわけじゃないみたいね",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "もう一度端末に目をやり、新しい通知がないのを確認してから、彼女はようやく画面を消した。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "今日の残りの時間はこのまま休みましょう",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "指揮官も休んで。私のために早起きしたんだから、ちゃんと休憩の埋め合わせをしないと",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――じゃあ、またさっきみたいに一緒に休まない？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "ここまで寝てしまったんだもの。もう少し寝るのも別に気にならないわ",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――もう少し近くに寄ってもいい？",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "ええ……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "ゆったりとした音楽が流れる中、ボア・ベローはそっと肩にもたれかけてきた。",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "指揮官、健康管理は長く続けることが大切よ…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "これからはちゃんと休むわ。あなたにお世話されることにも慣れるように頑張るから…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "actor": 806010,
+        "say": "だから……あなたも、ずっと私のそばにいてくれる？",
         "typewriter": {
           "speed": 0.05,
           "speedUp": 0.01

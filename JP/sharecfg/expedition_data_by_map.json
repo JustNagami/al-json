@@ -13273,7 +13273,7 @@
     "map": 1990001,
     "map_name": "levelscene_mapselect_part1",
     "name": "天穹に響く音謡·前編|| ||CHAPTER EX||E.X.",
-    "on_activity": 50281,
+    "on_activity": 1000143,
     "pos_type": 0,
     "story_id": [
       341,
@@ -13364,7 +13364,7 @@
     "map": 1990002,
     "map_name": "levelscene_mapselect_part2",
     "name": "天穹に響く音謡·後編|| ||CHAPTER EX||E.X.",
-    "on_activity": 50281,
+    "on_activity": 1000143,
     "pos_type": 0,
     "story_id": [
       341,
@@ -13455,7 +13455,7 @@
     "map": 1990011,
     "map_name": "levelscene_mapselect_part1",
     "name": "天穹に響く音謡·前編|| ||CHAPTER EX||E.X.",
-    "on_activity": 50281,
+    "on_activity": 1000143,
     "pos_type": 0,
     "story_id": [
       341,
@@ -13546,7 +13546,7 @@
     "map": 1990012,
     "map_name": "levelscene_mapselect_part2",
     "name": "天穹に響く音謡·後編|| ||CHAPTER EX||E.X.",
-    "on_activity": 50281,
+    "on_activity": 1000143,
     "pos_type": 0,
     "story_id": [
       341,
@@ -13628,7 +13628,7 @@
     "map": 1990025,
     "map_name": "levelscene_mapselect_sp",
     "name": "天穹に響く音謡·SP|| ||CHAPTER EX||E.X.",
-    "on_activity": 50281,
+    "on_activity": 1000143,
     "pos_type": 0,
     "story_id": [
       341,
@@ -13711,7 +13711,7 @@
     "map": 1990026,
     "map_name": "levelscene_mapselect_ex",
     "name": "天穹に響く音謡·EX|| ||CHAPTER EX||E.X.",
-    "on_activity": 50281,
+    "on_activity": 1000143,
     "pos_type": 0,
     "story_id": [
       341,
@@ -25298,6 +25298,67 @@
     "ui_type": 10,
     "uifx": ""
   },
+  "2200200": {
+    "anchor": "",
+    "ani_controller": "",
+    "ani_name": "Map_1840001",
+    "animtor": 1,
+    "bg": "Map_1840001",
+    "bgm": "story-nailuo-theme",
+    "bind_map": 0,
+    "chapterGroups": [
+      [
+        2200201
+      ],
+      [
+        2200202
+      ],
+      [
+        2200203
+      ]
+    ],
+    "cloud_suffix": "",
+    "clouds_pos": [
+      [
+        332,
+        271
+      ],
+      [
+        896,
+        110
+      ],
+      [
+        -280,
+        0
+      ],
+      [
+        990,
+        -90
+      ],
+      [
+        0,
+        -465
+      ]
+    ],
+    "default_background": "",
+    "default_bgm": "",
+    "destory_icon_suffix": "blue",
+    "drop_by_map_display": "",
+    "enter_story": "",
+    "guide_id": "",
+    "level_limit": 1,
+    "map": 2200200,
+    "map_name": "levelscene_mapselect_normal",
+    "name": "徒花咲かす彼岸|| ||CHAPTER EX||E.X.",
+    "on_activity": 0,
+    "pos_type": 0,
+    "story_id": "",
+    "story_inactive_color": "",
+    "title": "EX",
+    "type": 4,
+    "ui_type": 10,
+    "uifx": ""
+  },
   "all": [
     1,
     2,
@@ -25676,7 +25737,8 @@
     2200180,
     2200181,
     2200190,
-    2200191
+    2200191,
+    2200200
   ],
   "get_id_list_by_type": {
     "1": [
@@ -25871,7 +25933,8 @@
       2200180,
       2200181,
       2200190,
-      2200191
+      2200191,
+      2200200
     ],
     "5": [
       1080010,

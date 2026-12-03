@@ -840,6 +840,15 @@
   "Outpost_20260806_rule": {
     "tip": "※任務報酬は順次開放されます"
   },
+  "PopularityVoteAwardMainPage_desc": {
+    "tip": "<color=#5c83ac>活动期间可领取，以人气投票2025投票第一名\n[长风]、[金狮]、[阿尔萨斯]\n为主题制作的<color=#1450d4>特殊外观奖励</color>\n完成活动任务，累积<icon name=pt w=0.4 h=0.4/>还可获得<color=#1450d4>过场图</color>等奖励</color>"
+  },
+  "PopularityVoteAwardMainPage_title": {
+    "tip": "人气投票-心意回礼"
+  },
+  "PopularityVoteAwardMainTaskPanel_pt_progress": {
+    "tip": "当前:"
+  },
   "Pray_activity_tips1": {
     "tip": [
       {
@@ -4308,7 +4317,7 @@
     "tip": "期間限定建造を累計200回行うと「安土」を確定で入手可能！（最大4隻まで）"
   },
   "buildship_special_tip": {
-    "tip": "「雲仙」常設実装！"
+    "tip": "「瑞鳳」常設実装！"
   },
   "buleprint_need_level_tip": {
     "tip": "該当艦がレベル$1で開放"
@@ -4831,6 +4840,9 @@
   },
   "chargetip_monthcard_2": {
     "tip": "貿易許可証のデイリー報酬はメールボックスに送られました"
+  },
+  "chat_frame_prefix": {
+    "tip": "チャットフレーム"
   },
   "chat_level_not_enough": {
     "tip": "指揮官Lv$1以上で発言できるようになります"
@@ -10566,6 +10578,102 @@
   "guardian_sure_limit_tip": {
     "tip": "これ以上加護を装備できません"
   },
+  "guide_activity_link": {
+    "tip": "確認"
+  },
+  "guide_activity_title": {
+    "tip": "イベント一覧"
+  },
+  "guide_build_limit_tips": {
+    "tip": "$1、$2の限定建造確率UP！"
+  },
+  "guide_build_limit_title": {
+    "tip": "限定建造"
+  },
+  "guide_build_tips": {
+    "tip": "キューブと資金を使って、艦隊を拡充しよう"
+  },
+  "guide_build_title": {
+    "tip": "建造"
+  },
+  "guide_cruise_tips": {
+    "tip": "様々な育成素材や「META」艦船、キューブなどを入手可能"
+  },
+  "guide_cruise_title": {
+    "tip": "シーズン任務"
+  },
+  "guide_daily_battle_subtitle": {
+    "tip": "日替わりで開放"
+  },
+  "guide_daily_battle_tips": {
+    "tip": "資金・教科書・装備箱など、様々な育成素材を入手できる"
+  },
+  "guide_daily_battle_title": {
+    "tip": "デイリーチャレンジ"
+  },
+  "guide_equipment_tips": {
+    "tip": "高レアリティの装備を開発できる"
+  },
+  "guide_equipment_title": {
+    "tip": "兵装開発"
+  },
+  "guide_exercise_tips": {
+    "tip": "イベントキャラや資金を入手できる"
+  },
+  "guide_exercise_title": {
+    "tip": "演習"
+  },
+  "guide_limited_activity_title": {
+    "tip": "限定イベント"
+  },
+  "guide_main_tips": {
+    "tip": "キャラや資金、様々な育成素材を入手できる"
+  },
+  "guide_main_title": {
+    "tip": "メイン海域"
+  },
+  "guide_minigame_tips": {
+    "tip": "着せ替えや装備外装を入手できる"
+  },
+  "guide_minigame_title": {
+    "tip": "ゲームロビー"
+  },
+  "guide_naval_academy_tips": {
+    "tip": "キャラのスキルレベルを上げられる"
+  },
+  "guide_naval_academy_title": {
+    "tip": "戦術教室"
+  },
+  "guide_normal_activity_title": {
+    "tip": "常設イベント"
+  },
+  "guide_skin_activity_title": {
+    "tip": "着せ替えログインボーナス"
+  },
+  "guide_skin_shop_tips": {
+    "tip": "期間限定の着せ替えを購入"
+  },
+  "guide_skin_shop_title": {
+    "tip": "着せ替え"
+  },
+  "guide_technology_tips": {
+    "tip": "強化ユニット・装備設計図・資金などを入手できる"
+  },
+  "guide_technology_title": {
+    "tip": "科学研究室"
+  },
+  "guide_trade_tips": {
+    "tip": "購入後すぐにダイヤ×500、さらに30日間毎日資源を入手"
+  },
+  "guide_trade_title": {
+    "tip": "貿易許可証"
+  },
+  "guide_world_tips": {
+    "tip": "キューブや設計図、様々な育成素材を入手できる"
+  },
+  "guide_world_title": {
+    "tip": "セイレーン作戦"
+  },
   "guidl_event_ship_in_event": {
     "tip": "ほかの任務に従事しているため、選択できません"
   },
@@ -14205,6 +14313,9 @@
         "info": "■概要\n「饅頭アイス」とは、注文されたアイスに応じて画面下部の素材をタップしてアイスを作ることで得点を稼ぎ、制限時間内での最高得点を目指すゲームになります。\n「饅頭アイス」はキャンペーン開催中に7日間プレイすると、限定チャットフレームを入手できます。\n\n\n■遊び方\n1　画面上部に出現するお客の艦船たちのフキダシに「アイス」が表示されます。\n\n2　画面下部の素材をタップすることで素材を選択することができ、一定回数タップすると、アイスを作り上げることができます。\n　　アイスを作り上げるとお客に渡され、また新しいアイスを作っていきます。\n\n3　作ったアイスが注文内容と同じかどうかで得られる得点とお客の反応が変わります。アイスの素材・フレーバーがそれぞれ正しく選択されたかどうか、アイス制作の残り時間によっても得られる得点が変わります。\n\n4　残り時間が0になるか、ゲームを終了ボタンで終了すると、ゲームクリアとして扱われます。\n\n\n■特殊効果\n1　お客の注文したアイスを完璧に作り上げると一定確率で発動。次のアイスを制作時、4秒間残り時間のカウントダウンがゆっくりになる。この効果は効果終了後5秒間は再度発動できません。\n\n2　お客の注文したアイスを2回連続で完璧に作り上げると、次のアイス制作時の残り時間が2秒長くなります。\n\n3　同じお客の注文したアイスを2回連続で完璧に作り上げると、次のお客から得られる得点が2倍になります。（同じお客につき1回しか発動できません）"
       }
     ]
+  },
+  "icon_frame_prefix": {
+    "tip": "アイコンフレーム"
   },
   "idle": {
     "tip": "待機"
@@ -20169,6 +20280,9 @@
   "mall_upgrade_title": {
     "tip": "テナントLVが上がりました！"
   },
+  "manuals_dont_remind_today": {
+    "tip": "今日はこれ以上表示しない"
+  },
   "map_event_lighthouse_tip_1": {
     "tip": "灯台を占拠しました。戦闘中，探照灯支援が行われます"
   },
@@ -20908,6 +21022,9 @@
   },
   "monthly_card_tip": {
     "tip": "30日間毎日でGET"
+  },
+  "monthsign_timer": {
+    "tip": "<color=#A9F548>毎日0時以降ログインスタンプ画面遷移時に日数が加算されます</color>"
   },
   "mot_class_t_level_1": {
     "tip": "星を導く者"
@@ -29022,6 +29139,9 @@
   "word_max_page": {
     "tip": "最大"
   },
+  "word_medal": {
+    "tip": "記念章"
+  },
   "word_mediumArmor": {
     "tip": "中装甲"
   },
@@ -29196,6 +29316,9 @@
   },
   "word_reward": {
     "tip": "報酬"
+  },
+  "word_reward_preview": {
+    "tip": "報酬一覧"
   },
   "word_room": {
     "tip": "ROOM$1"
@@ -30626,6 +30749,9 @@
   },
   "world_shop_preview_tip": {
     "tip": "商品ラインナッププレビュー"
+  },
+  "world_shop_purchase_count": {
+    "tip": "交換数"
   },
   "world_stage_help": {
     "tip": {
