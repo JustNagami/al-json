@@ -881,6 +881,69 @@
     "repair": 0,
     "weapon_ids": []
   },
+  "9701151": {
+    "breakout_id": 9701152,
+    "breakout_view": "习得技能【逐光之焰·可怖】/主炮效率提高5%",
+    "gold": 1000,
+    "id": 9701151,
+    "item1": 21068,
+    "item1_num": 1,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 10,
+    "pre_id": 0,
+    "repair": 0,
+    "weapon_ids": [
+      80751
+    ]
+  },
+  "9701152": {
+    "breakout_id": 9701153,
+    "breakout_view": "鱼雷底座+1/鱼雷预装填+1/主炮效率提高10%",
+    "gold": 3000,
+    "id": 9701152,
+    "item1": 21068,
+    "item1_num": 1,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 30,
+    "pre_id": 9701151,
+    "repair": 0,
+    "weapon_ids": [
+      106,
+      106
+    ]
+  },
+  "9701153": {
+    "breakout_id": 9701154,
+    "breakout_view": "【逐光之焰·可怖】升级/全武器效率提高5%",
+    "gold": 10000,
+    "id": 9701153,
+    "item1": 21068,
+    "item1_num": 2,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 70,
+    "pre_id": 9701152,
+    "repair": 0,
+    "weapon_ids": [
+      80752
+    ]
+  },
+  "9701154": {
+    "breakout_id": 0,
+    "breakout_view": "无",
+    "gold": 0,
+    "id": 9701154,
+    "item1": 21068,
+    "item1_num": 0,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 0,
+    "pre_id": 9701153,
+    "repair": 0,
+    "weapon_ids": []
+  },
   "9702011": {
     "breakout_id": 9702012,
     "breakout_view": "习得技能【破敌之炬·海伦娜】/主炮效率提高5%",
@@ -4422,6 +4485,10 @@
     9701142,
     9701143,
     9701144,
+    9701151,
+    9701152,
+    9701153,
+    9701154,
     9702011,
     9702012,
     9702013,

@@ -615088,5 +615088,956 @@
         }
       }
     ]
+  },
+  "skill_201961": {
+    "id": 201961,
+    "name": "2026信标BOSS 可怖meta 高速咏唱消耗印记",
+    "cd": 0,
+    "painting": 0,
+    "effect_list": [
+      {
+        "target_choise": "TargetSelf",
+        "type": "BattleSkillConsumeBuff",
+        "arg_list": {
+          "buff_id": 201963,
+          "consume_count": 1
+        }
+      }
+    ]
+  },
+  "skill_201971": {
+    "id": 201971,
+    "name": "2026信标BOSS 可怖meta 咏唱攻击弹条",
+    "cd": 0,
+    "painting": "kebu_alter",
+    "effect_list": []
+  },
+  "skill_201972": {
+    "id": 201972,
+    "name": "2026信标BOSS 可怖meta 咏唱攻击弹条",
+    "cd": 0,
+    "painting": "kebu_alter",
+    "effect_list": []
+  },
+  "skill_201973": {
+    "id": 201973,
+    "name": "2026信标BOSS 可怖meta 咏唱攻击弹条",
+    "cd": 0,
+    "painting": "kebu_alter",
+    "effect_list": []
+  },
+  "skill_201974": {
+    "id": 201974,
+    "name": "2026信标BOSS 可怖meta 咏唱攻击弹条",
+    "cd": 0,
+    "painting": "kebu_alter",
+    "effect_list": []
+  },
+  "skill_201976": {
+    "id": 201976,
+    "name": "2026信标BOSS 可怖meta 终幕审判",
+    "cd": 0,
+    "painting": 0,
+    "effect_list": [
+      {
+        "target_choise": "TargetSelf",
+        "type": "BattleSkillDamage",
+        "arg_list": {
+          "rate": 0.1,
+          "ignoreInvincible": true
+        }
+      }
+    ]
+  },
+  "skill_295031": {
+    "id": 295031,
+    "name": "2026信标BOSS 可怖meta 跳转阶段",
+    "cd": 0,
+    "painting": 0,
+    "effect_list": [
+      {
+        "type": "BattleSkillPhaseJump",
+        "arg_list": {
+          "index": 11
+        }
+      }
+    ]
+  },
+  "skill_295032": {
+    "id": 295032,
+    "name": "2026信标BOSS 可怖meta 跳转阶段",
+    "cd": 0,
+    "painting": 0,
+    "effect_list": [
+      {
+        "type": "BattleSkillPhaseJump",
+        "arg_list": {
+          "index": 21
+        }
+      }
+    ]
+  },
+  "skill_802443": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "type": "BattleSkillFire",
+        "casterAniEffect": "",
+        "target_choise": "TargetNil",
+        "targetAniEffect": "",
+        "arg_list": {
+          "weapon_id": 185041
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185041
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185042
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185043
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185044
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185045
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185046
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185047
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185048
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185049
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185050
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "painting": 1,
+    "id": 802443,
+    "picture": "0",
+    "castCV": "skill",
+    "desc": ""
+  },
+  "skill_802444": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "type": "BattleSkillEditTag",
+        "casterAniEffect": "",
+        "target_choise": "TargetSelf",
+        "targetAniEffect": "",
+        "arg_list": {
+          "tag": "LTMCombo",
+          "operation": -1
+        }
+      },
+      {
+        "type": "BattleSkillWeaponFire",
+        "casterAniEffect": "",
+        "target_choise": "TargetNil",
+        "targetAniEffect": "",
+        "arg_list": {
+          "delay": 1,
+          "weaponType": "TorpedoWeapon"
+        }
+      },
+      {
+        "type": "BattleSkillFire",
+        "casterAniEffect": "",
+        "target_choise": "TargetNil",
+        "targetAniEffect": "",
+        "arg_list": {
+          "weapon_id": 185041
+        }
+      },
+      {
+        "type": "BattleSkillConsumeBuff",
+        "casterAniEffect": "",
+        "target_choise": "TargetAllFoe",
+        "targetAniEffect": "",
+        "arg_list": {
+          "buff_id": 802442,
+          "consume_count": 15
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185041
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185042
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185043
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185044
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185045
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185046
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185047
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185048
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185049
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleSkillEditTag",
+          "casterAniEffect": "",
+          "target_choise": "TargetSelf",
+          "targetAniEffect": "",
+          "arg_list": {
+            "tag": "LTMCombo",
+            "operation": -1
+          }
+        },
+        {
+          "type": "BattleSkillWeaponFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "delay": 1,
+            "weaponType": "TorpedoWeapon"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 185050
+          }
+        },
+        {
+          "type": "BattleSkillConsumeBuff",
+          "casterAniEffect": "",
+          "target_choise": "TargetAllFoe",
+          "targetAniEffect": "",
+          "arg_list": {
+            "buff_id": 802442,
+            "consume_count": 15
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "painting": 1,
+    "id": 802444,
+    "picture": "0",
+    "castCV": "skill",
+    "desc": ""
+  },
+  "skill_802445": {
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "id": 802445,
+    "desc": "",
+    "effect_list": [
+      {
+        "type": "BattleSkillEditTag",
+        "casterAniEffect": "",
+        "targetAniEffect": "",
+        "target_choise": [
+          "TargetAllHarm",
+          "TargetShipTag"
+        ],
+        "arg_list": {
+          "tag": "LTMCombo",
+          "operation": 1,
+          "ship_tag_list": [
+            "LeTerribleMETA"
+          ]
+        }
+      }
+    ]
+  },
+  "skill_802471": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "type": "BattleSkillFire",
+        "casterAniEffect": "",
+        "target_choise": "TargetNil",
+        "targetAniEffect": "",
+        "arg_list": {
+          "weapon_id": 171221,
+          "emitter": "BattleBulletEmitter"
+        }
+      },
+      {
+        "type": "BattleSkillFire",
+        "casterAniEffect": "",
+        "target_choise": "TargetNil",
+        "targetAniEffect": "",
+        "arg_list": {
+          "weapon_id": 171223,
+          "emitter": "BattleBulletEmitter"
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 171221,
+            "emitter": "BattleBulletEmitter"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 171223,
+            "emitter": "BattleBulletEmitter"
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "painting": 1,
+    "id": 802471,
+    "picture": "0",
+    "castCV": "skill",
+    "desc": ""
+  },
+  "skill_802472": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "type": "BattleSkillFire",
+        "casterAniEffect": "",
+        "target_choise": "TargetNil",
+        "targetAniEffect": "",
+        "arg_list": {
+          "weapon_id": 171222,
+          "emitter": "BattleBulletEmitter"
+        }
+      },
+      {
+        "type": "BattleSkillFire",
+        "casterAniEffect": "",
+        "target_choise": "TargetNil",
+        "targetAniEffect": "",
+        "arg_list": {
+          "weapon_id": 171224,
+          "emitter": "BattleBulletEmitter"
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 171222,
+            "emitter": "BattleBulletEmitter"
+          }
+        },
+        {
+          "type": "BattleSkillFire",
+          "casterAniEffect": "",
+          "target_choise": "TargetNil",
+          "targetAniEffect": "",
+          "arg_list": {
+            "weapon_id": 171224,
+            "emitter": "BattleBulletEmitter"
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "painting": 1,
+    "id": 802472,
+    "picture": "0",
+    "castCV": "skill",
+    "desc": ""
+  },
+  "skill_802475": {
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "painting": 1,
+    "id": 802475,
+    "picture": "0",
+    "castCV": "skill",
+    "desc": "",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "type": "BattleSkillAddBuff",
+        "casterAniEffect": "",
+        "targetAniEffect": "",
+        "target_choise": [
+          "TargetSelf"
+        ],
+        "arg_list": {
+          "buff_id": 802476
+        }
+      }
+    ]
+  },
+  "skill_802477": {
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "painting": 1,
+    "id": 802477,
+    "picture": "0",
+    "castCV": "skill",
+    "desc": "",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "type": "BattleSkillAddBuff",
+        "casterAniEffect": "",
+        "targetAniEffect": "",
+        "target_choise": [
+          "TargetSelf"
+        ],
+        "arg_list": {
+          "buff_id": 802478
+        }
+      }
+    ]
   }
 }

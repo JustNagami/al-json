@@ -131675,6 +131675,57 @@
       171182
     ]
   },
+  "80751": {
+    "ammo": 10,
+    "ammo_icon": [],
+    "ammo_info": [],
+    "descrip": "技能弹幕",
+    "equip_info": [],
+    "equip_parameters": [],
+    "hidden_skill_id": [],
+    "icon": "1",
+    "id": 80751,
+    "label": [],
+    "name": "专属弹幕-可怖META I",
+    "nationality": 0,
+    "part_main": [
+      1,
+      19,
+      20,
+      21
+    ],
+    "part_sub": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      13,
+      18
+    ],
+    "property_rate": [],
+    "rarity": 1,
+    "skill_id": [],
+    "speciality": "<[NA]>",
+    "tech": 1,
+    "torpedo_ammo": 0,
+    "type": 2,
+    "value_1": "0",
+    "value_2": 0,
+    "value_3": 0,
+    "weapon_id": [
+      61891
+    ]
+  },
+  "80752": {
+    "base": 80751,
+    "hidden_skill_id": [],
+    "id": 80752,
+    "name": "专属弹幕-可怖META II",
+    "weapon_id": [
+      61892
+    ]
+  },
   "85000": {
     "ammo": 3,
     "ammo_icon": [
@@ -182059,6 +182110,8 @@
     80712,
     80721,
     80722,
+    80751,
+    80752,
     85000,
     85001,
     85002,
