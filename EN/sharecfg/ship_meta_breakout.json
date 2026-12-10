@@ -881,6 +881,69 @@
     "repair": 0,
     "weapon_ids": []
   },
+  "9701151": {
+    "breakout_id": 9701152,
+    "breakout_view": "Unlock Cinders of Hope - Le Terrible/Main gun efficiency +5%",
+    "gold": 1000,
+    "id": 9701151,
+    "item1": 21068,
+    "item1_num": 1,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 10,
+    "pre_id": 0,
+    "repair": 0,
+    "weapon_ids": [
+      80751
+    ]
+  },
+  "9701152": {
+    "breakout_id": 9701153,
+    "breakout_view": "Torpedo base +1/Torpedo preload +1/Main gun efficiency +10%",
+    "gold": 3000,
+    "id": 9701152,
+    "item1": 21068,
+    "item1_num": 1,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 30,
+    "pre_id": 9701151,
+    "repair": 0,
+    "weapon_ids": [
+      106,
+      106
+    ]
+  },
+  "9701153": {
+    "breakout_id": 9701154,
+    "breakout_view": "Improve Cinders of Hope - Le Terrible/All weapons' efficiency +5%",
+    "gold": 10000,
+    "id": 9701153,
+    "item1": 21068,
+    "item1_num": 2,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 70,
+    "pre_id": 9701152,
+    "repair": 0,
+    "weapon_ids": [
+      80752
+    ]
+  },
+  "9701154": {
+    "breakout_id": 0,
+    "breakout_view": "None",
+    "gold": 0,
+    "id": 9701154,
+    "item1": 21068,
+    "item1_num": 0,
+    "item2": 21068,
+    "item2_num": 0,
+    "level": 0,
+    "pre_id": 9701153,
+    "repair": 0,
+    "weapon_ids": []
+  },
   "9702011": {
     "breakout_id": 9702012,
     "breakout_view": "Unlock Ashen Might – Helena/Main gun efficiency +5%",
@@ -4422,6 +4485,10 @@
     9701142,
     9701143,
     9701144,
+    9701151,
+    9701152,
+    9701153,
+    9701154,
     9702011,
     9702012,
     9702013,

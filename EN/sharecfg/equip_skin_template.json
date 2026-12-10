@@ -52225,6 +52225,128 @@
       101
     ]
   },
+  "3101": {
+    "bullet_name": "",
+    "derivate_boom": "",
+    "derivate_bullet": "",
+    "derivate_torpedo": "",
+    "desc": "Is it imbued with the power of \"judgment,\" or... is it merely a pretty ornament?",
+    "double_char_bone": [
+      1,
+      0,
+      1
+    ],
+    "equip_type": [
+      10
+    ],
+    "fire_fx_name": "",
+    "hit_fx_name": "",
+    "hit_sfx": "",
+    "icon": "99221",
+    "id": 3101,
+    "mirror": 0,
+    "miss_sfx": "",
+    "name": "Orb of the Black Sun",
+    "orbit_combat": "shebei_heirifaqiu",
+    "orbit_combat_anima_change": "",
+    "orbit_combat_bound": [
+      "face",
+      [
+        0.7,
+        -1.63,
+        -0.91
+      ]
+    ],
+    "orbit_hidden_action": [
+      "sleep",
+      "wash"
+    ],
+    "orbit_rotate": false,
+    "orbit_rotate_ui": "",
+    "orbit_slg": "",
+    "orbit_slg_bound": "",
+    "orbit_ui": "shebei_heirifaqiuui",
+    "orbit_ui_back": 0,
+    "orbit_ui_bound": [
+      "face",
+      [
+        74.7,
+        38
+      ]
+    ],
+    "plane_group": 0,
+    "preview_hit_distance": 0,
+    "rarity": 4,
+    "ship_config_id": 100011,
+    "ship_skin_id": 0,
+    "themeid": 199,
+    "type": 1,
+    "weapon_ids": [
+      101,
+      101
+    ]
+  },
+  "3103": {
+    "bullet_name": "",
+    "derivate_boom": "",
+    "derivate_bullet": "",
+    "derivate_torpedo": "",
+    "desc": "Follow me on a dreamy voyage through the stars, my Hero~!",
+    "double_char_bone": [
+      1,
+      0,
+      1
+    ],
+    "equip_type": [
+      10
+    ],
+    "fire_fx_name": "",
+    "hit_fx_name": "",
+    "hit_sfx": "",
+    "icon": "99223",
+    "id": 3103,
+    "mirror": 0,
+    "miss_sfx": "",
+    "name": "Romantic Starscape",
+    "orbit_combat": "shebei_menghuanweimu",
+    "orbit_combat_anima_change": "",
+    "orbit_combat_bound": [
+      "face",
+      [
+        -0.11,
+        -1.83,
+        -0.91
+      ]
+    ],
+    "orbit_hidden_action": [
+      "sleep",
+      "wash"
+    ],
+    "orbit_rotate": false,
+    "orbit_rotate_ui": "",
+    "orbit_slg": "",
+    "orbit_slg_bound": "",
+    "orbit_ui": "shebei_menghuanweimuui",
+    "orbit_ui_back": 1,
+    "orbit_ui_bound": [
+      "face",
+      [
+        -19.91,
+        52.3
+      ]
+    ],
+    "plane_group": 0,
+    "preview_hit_distance": 0,
+    "rarity": 4,
+    "ship_config_id": 100011,
+    "ship_skin_id": 0,
+    "themeid": 199,
+    "type": 1,
+    "weapon_ids": [
+      101,
+      101
+    ]
+  },
   "4001": {
     "bullet_name": "zidan_jimu",
     "derivate_boom": "",
@@ -74630,6 +74752,8 @@
     3092,
     3093,
     3094,
-    3095
+    3095,
+    3101,
+    3103
   ]
 }

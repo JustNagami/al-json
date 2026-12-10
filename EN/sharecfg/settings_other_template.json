@@ -4,16 +4,16 @@
     "default": 0,
     "desc": "When toggled ON, displays the custom names that other commanders have given their ships.",
     "id": 1,
-    "name": "",
+    "name": "setting_ship_name",
     "title": "Custom Ship Names",
-    "type": 2
+    "type": 0
   },
   "2": {
     "alignment": 0,
     "default": 0,
     "desc": "When toggled ON, your device will vibrate after completing a battle in Auto mode.",
     "id": 2,
-    "name": "AUTO_BATTLE_LABEL",
+    "name": "autoBattle",
     "title": "Combat End Notification",
     "type": 0
   },
@@ -22,7 +22,7 @@
     "default": 1,
     "desc": "When toggled ON, your device will vibrate when obtaining a ship of SR rarity or higher.",
     "id": 3,
-    "name": "RARE_SHIP_VIBRATE",
+    "name": "rare_ship_vibrate",
     "title": "New Ship Notification",
     "type": 0
   },
@@ -31,7 +31,7 @@
     "default": 1,
     "desc": "When this setting is OFF, the acquisition animation will be skipped for ships obtained as stage drops if they are of Elite rarity or lower and are already registered in your collection.",
     "id": 4,
-    "name": "DISPLAY_SHIP_GET_EFFECT",
+    "name": "display_ship_get_effect",
     "title": "Duplicate Ship Display",
     "type": 0
   },
@@ -40,7 +40,7 @@
     "default": 1,
     "desc": "When toggled ON, displays a sparkle effect when you tap on the screen.",
     "id": 5,
-    "name": "SHOW_TOUCH_EFFECT",
+    "name": "show_touch_effect",
     "title": "Display Tap Marker",
     "type": 0
   },
@@ -49,7 +49,7 @@
     "default": 0,
     "desc": "When toggled ON, your device's aspect ratio will be automatically applied to the display of loading screens.",
     "id": 6,
-    "name": "BG_FIT_MODE",
+    "name": "bgFitMode",
     "title": "Auto-Adjust Load Screen Aspect Ratio",
     "type": 0
   },
@@ -58,7 +58,7 @@
     "default": 1,
     "desc": "When toggled ON, hides the background art of skins during combat.",
     "id": 7,
-    "name": "BATTLE_HIDE_BG",
+    "name": "battleHideBg",
     "title": "Hide Skin Backgrounds",
     "type": 0
   },
@@ -67,7 +67,7 @@
     "default": 0,
     "desc": "Display Carrier Detection Line\n\n- About Carrier Detection:\nThe carriers in your Main Fleet can be in one of two states: Hidden, and Detected.\nYour carriers start the battle in the Hidden state, but once their Detection Gauge fills up, they will enter and remain in the Detected state until the gauge falls back down below a certain threshold.\n\nWhile Hidden, your carriers will not be targeted by most enemy skills and attacks.\nAdditionally, your carriers will also deal increased damage.\n\nAbout the Detection Gauge:\nThe Detection Gauge represents how close the enemy is to detecting the presence of your carriers. The biggest factor that affects this gauge is the enemy's proximity to your Main Fleet, which is decided by their distance from the Detection Line.\n\nHowever, other factors affect this gauge as well. The Detection Gauge increases:\n- When an enemy crosses the Detection Line\n- When an enemy ship or aircraft reaches the left-hand side of the screen\n- When a friendly carrier launches an Airstrike\n- When the skills of certain friendly carriers activate\n- When a friendly carrier catches fire (when this happens, the Detection Gauge will not go below a certain threshold until the fire is put out)\n\nThe Detection Gauge will decrease as long as there are no enemies past the Detection Line.\nEach carrier has a separate Detection Gauge, and the higher their EVA stat, the longer it will take for them to be Detected.\n\nThe Detection Gauge During Exercises:\nThe Detection Gauge will not decrease in Exercise Battles. Additionally, once the opponent's fleet gets near enough to your Main Fleet, all of your carriers will enter the Detected state.\n",
     "id": 8,
-    "name": "BATTLE_EXPOSE_LINE",
+    "name": "battleExposeLine",
     "title": "Display CV Detection Line",
     "type": 0
   },
@@ -94,7 +94,7 @@
     "default": 1,
     "desc": "When toggled ON, your friends will be able to visit your Dorm.",
     "id": 11,
-    "name": "ALLOW_FIREND_VISIT_BACKYARD_FLAG",
+    "name": "1000003",
     "title": "Allow Dorm Visitors",
     "type": 1
   },
@@ -103,7 +103,7 @@
     "default": 0,
     "desc": "When toggled ON, displays the secretary of friends visiting your Dorm.",
     "id": 12,
-    "name": "SHOW_FIREND_BACKYARD_SHIP_FLAG",
+    "name": "1000004",
     "title": "Display Visitor Secretary",
     "type": 1
   },
@@ -112,7 +112,7 @@
     "default": 0,
     "desc": "When toggled ON, your friends will be able to see your secretary ship after you visit their Dorm.",
     "id": 13,
-    "name": "SHOW_MY_BACKYARD_SHIP_FLAG",
+    "name": "1000005",
     "title": "Display Secretary when Visiting",
     "type": 1
   },
@@ -166,7 +166,7 @@
     "default": 1,
     "desc": "When toggled ON, the main menu will use the new user interface.",
     "id": 19,
-    "name": "USAGE_NEW_MAINUI",
+    "name": "USAGE_NEW_MAINUI_V2",
     "title": "Use New Main Menu UI",
     "type": 0
   },
@@ -193,7 +193,7 @@
     "default": 0,
     "desc": "When enabled, shipgirls who are newly-acquired for the first time will automatically be locked.",
     "id": 22,
-    "name": "LOCK_NEW_SHIP",
+    "name": "1000011",
     "title": "Automatically Lock New Characters",
     "type": 1
   },
@@ -211,7 +211,7 @@
     "default": 0,
     "desc": "When toggled ON, this can reduce some bugs where the screen turns black under certain circumstances.",
     "id": 24,
-    "name": "GRAPHI_API_SWITCH_OPTION",
+    "name": "",
     "title": "Rendering Compatibility Mode",
     "type": 3
   },

@@ -2506,12 +2506,38 @@
     "world_id": ""
   },
   "98": {
+    "bgm": "story-whiterichard-chasing",
+    "chapter": 5,
+    "column": 62,
+    "description": "Three, two, one... Zero! Countdown's over. Whether you're ready or not... the game's about to start!",
+    "icon": "InterludeOne_5",
+    "id": 98,
+    "link_event": [
+      99
+    ],
+    "memory_id": [
+      1,
+      387
+    ],
+    "memory_lock": 0,
+    "name": "Prelude of the Entombed",
+    "row": 0,
+    "shipnation": [
+      97,
+      2,
+      1,
+      4
+    ],
+    "sort": 1,
+    "world_id": ""
+  },
+  "99": {
     "bgm": "",
     "chapter": 0,
-    "column": 62,
+    "column": 63,
     "description": "Stay Tuned",
     "icon": "",
-    "id": 98,
+    "id": 99,
     "link_event": "",
     "memory_id": "",
     "memory_lock": 1,
@@ -2619,6 +2645,7 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ]
 }
