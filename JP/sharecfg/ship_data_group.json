@@ -37753,6 +37753,41 @@
     "trans_type": 0,
     "type": 1
   },
+  "30068": {
+    "code": 30068,
+    "description": [
+      [
+        "イベント：メタラボ-情報解析",
+        [
+          "METACHARACTER",
+          {
+            "autoOpenShipConfigID": 9701151
+          }
+        ],
+        0
+      ]
+    ],
+    "group_type": 970115,
+    "handbook_type": 3,
+    "hide": 0,
+    "index_id": 30068,
+    "nationality": 97,
+    "property_hexagon": [
+      "A",
+      "C",
+      "E",
+      "A",
+      "D",
+      "D"
+    ],
+    "redirect_id": 101,
+    "share_group_id": [],
+    "trans_radar_chart": [],
+    "trans_skill": [],
+    "trans_skin": 0,
+    "trans_type": 0,
+    "type": 1
+  },
   "all": [
     1,
     2,
@@ -38659,7 +38694,8 @@
     30064,
     30065,
     30066,
-    30067
+    30067,
+    30068
   ],
   "get_id_list_by_group_type": {
     "10000": [
@@ -40942,6 +40978,9 @@
     "970114": [
       30067
     ],
+    "970115": [
+      30068
+    ],
     "970201": [
       30003
     ],
@@ -42294,7 +42333,8 @@
       30064,
       30065,
       30066,
-      30067
+      30067,
+      30068
     ]
   }
 }

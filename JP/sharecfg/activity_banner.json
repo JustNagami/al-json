@@ -1,5 +1,6 @@
 {
   "1": {
+    "channel": "",
     "id": 1,
     "param": [
       "scene skinshop",
@@ -7,35 +8,11 @@
     ],
     "pic": "temp1",
     "platform": "",
-    "time": [
-      [
-        [
-          2026,
-          11,
-          24
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
-      [
-        [
-          2026,
-          12,
-          9
-        ],
-        [
-          23,
-          59,
-          59
-        ]
-      ]
-    ],
+    "time": "stop",
     "type": 2
   },
   "2": {
+    "channel": "",
     "id": 2,
     "param": [
       "scene get boat",
@@ -50,95 +27,38 @@
     "type": 2
   },
   "3": {
+    "channel": "",
     "id": 3,
-    "param": "https://game.bilibili.com/blhx/2026ndfyyjqx?source=yybn",
+    "param": "7307",
     "pic": "temp3",
-    "platform": [
-      11
-    ],
+    "platform": "",
     "time": "stop",
-    "type": 1
+    "type": 3
   },
   "4": {
+    "channel": "",
     "id": 4,
-    "param": [
-      "scene core activity",
-      {
-        "coreName": "VeritasAcademyCoreActivityUI"
-      }
-    ],
+    "param": "51695",
     "pic": "temp4",
     "platform": "",
-    "time": "stop",
-    "type": 2
-  },
-  "5": {
-    "id": 5,
-    "param": [
-      "scene charge",
-      {
-        "wrap": 2
-      }
-    ],
-    "pic": "temp5",
-    "platform": "",
     "time": [
-      [
-        [
-          2026,
-          12,
-          3
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
-      [
-        [
-          2026,
-          12,
-          9
-        ],
-        [
-          23,
-          59,
-          59
-        ]
-      ]
-    ],
-    "type": 2
-  },
-  "6": {
-    "id": 6,
-    "param": [
-      "scene equip",
-      {
-        "designPage": 2,
-        "warp": "WARP_TO_DESIGN"
-      }
-    ],
-    "pic": "temp6",
-    "platform": "",
-    "time": [
-      [
-        [
-          2026,
-          12,
-          3
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
       [
         [
           2026,
           12,
           10
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2026,
+          12,
+          16
         ],
         [
           16,
@@ -147,12 +67,81 @@
         ]
       ]
     ],
-    "type": 2
+    "type": 3
+  },
+  "5": {
+    "channel": "",
+    "id": 5,
+    "param": "51698",
+    "pic": "temp5",
+    "platform": "",
+    "time": [
+      [
+        [
+          2026,
+          12,
+          10
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          16,
+          0,
+          0
+        ]
+      ]
+    ],
+    "type": 3
+  },
+  "6": {
+    "channel": "",
+    "id": 6,
+    "param": "51702",
+    "pic": "temp6",
+    "platform": "",
+    "time": [
+      [
+        [
+          2026,
+          12,
+          10
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          16,
+          0,
+          0
+        ]
+      ]
+    ],
+    "type": 3
   },
   "7": {
+    "channel": "",
     "id": 7,
     "param": [
-      "scene dailylevel"
+      "metacharacter"
     ],
     "pic": "temp7",
     "platform": "",
@@ -161,54 +150,19 @@
         [
           2026,
           12,
-          3
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
-      [
-        [
-          2026,
-          12,
-          9
-        ],
-        [
-          23,
-          59,
-          59
-        ]
-      ]
-    ],
-    "type": 2
-  },
-  "8": {
-    "id": 8,
-    "param": [
-      "crusing"
-    ],
-    "pic": "temp8",
-    "platform": "",
-    "time": [
-      [
-        [
-          2026,
-          12,
-          1
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
-      [
-        [
-          2026,
-          12,
           10
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2026,
+          12,
+          16
         ],
         [
           16,
@@ -217,9 +171,23 @@
         ]
       ]
     ],
-    "type": 2
+    "type": 3
+  },
+  "8": {
+    "channel": [
+      0
+    ],
+    "id": 8,
+    "param": "https://game.bilibili.com/blhx/2026ndfyyjqx?source=yybn",
+    "pic": "temp8",
+    "platform": [
+      11
+    ],
+    "time": "stop",
+    "type": 1
   },
   "9": {
+    "channel": "",
     "id": 9,
     "param": [
       "scene level",
@@ -230,35 +198,11 @@
     ],
     "pic": "temp9",
     "platform": "",
-    "time": [
-      [
-        [
-          2026,
-          12,
-          3
-        ],
-        [
-          0,
-          0,
-          0
-        ]
-      ],
-      [
-        [
-          2026,
-          12,
-          10
-        ],
-        [
-          16,
-          0,
-          0
-        ]
-      ]
-    ],
+    "time": "stop",
     "type": 2
   },
   "90": {
+    "channel": "",
     "id": 90,
     "param": "",
     "pic": "temp99",
@@ -267,6 +211,7 @@
     "type": 9
   },
   "91": {
+    "channel": "",
     "id": 91,
     "param": "",
     "pic": "temp98",
@@ -275,6 +220,7 @@
     "type": 9
   },
   "95": {
+    "channel": "",
     "id": 95,
     "param": "",
     "pic": "temp100",
@@ -283,6 +229,7 @@
     "type": 11
   },
   "99": {
+    "channel": "",
     "id": 99,
     "param": "",
     "pic": "limit_skin",
@@ -316,6 +263,7 @@
     "type": 12
   },
   "100": {
+    "channel": "",
     "id": 100,
     "param": "水餃子|東煌で有名な食べ物<color=#92fc63>（60分間寮舎経験値効率が5%アップ）</color>",
     "pic": "dumpling",
@@ -324,6 +272,7 @@
     "type": 10
   },
   "101": {
+    "channel": "",
     "id": 101,
     "param": "桂花糯|「桂花糯…もぐもぐ～中秋節、良い祝日！」<<color=#92fc63>（60分間寮舎経験値効率が5%アップ）</color>",
     "pic": "guihuagao",
@@ -357,6 +306,7 @@
     "type": 10
   },
   "102": {
+    "channel": "",
     "id": 102,
     "param": "キャンディケイン|美味しくて面白い形をしたクリスマスキャンディ<<color=#92fc63>（60分間寮舎経験値効率が5%アップ）</color>",
     "pic": "christmas",
@@ -365,6 +315,7 @@
     "type": 10
   },
   "200": {
+    "channel": "",
     "id": 200,
     "param": "",
     "pic": "autumn",
@@ -373,6 +324,7 @@
     "type": 13
   },
   "201": {
+    "channel": "",
     "id": 201,
     "param": "",
     "pic": "spring",
@@ -381,6 +333,7 @@
     "type": 13
   },
   "202": {
+    "channel": "",
     "id": 202,
     "param": "",
     "pic": "winter",
@@ -388,7 +341,26 @@
     "time": "stop",
     "type": 13
   },
+  "301": {
+    "channel": "",
+    "id": 301,
+    "param": "50680",
+    "pic": "temp301",
+    "platform": "",
+    "time": "stop",
+    "type": 3
+  },
+  "302": {
+    "channel": "",
+    "id": 302,
+    "param": "51694",
+    "pic": "temp1",
+    "platform": "",
+    "time": "stop",
+    "type": 3
+  },
   "1001": {
+    "channel": "",
     "id": 1001,
     "param": [
       "scene get boat",
@@ -403,6 +375,7 @@
     "type": 2
   },
   "1002": {
+    "channel": "",
     "id": 1002,
     "param": [
       "scene charge",
@@ -416,6 +389,7 @@
     "type": 2
   },
   "1003": {
+    "channel": "",
     "id": 1003,
     "param": [
       "scene core activity",
@@ -429,6 +403,7 @@
     "type": 2
   },
   "1004": {
+    "channel": "",
     "id": 1004,
     "param": [
       "scene shop",
@@ -442,6 +417,7 @@
     "type": 2
   },
   "1011": {
+    "channel": "",
     "id": 1011,
     "param": [
       "scene get boat",
@@ -456,6 +432,7 @@
     "type": 2
   },
   "1012": {
+    "channel": "",
     "id": 1012,
     "param": [
       "scene charge",
@@ -469,6 +446,7 @@
     "type": 2
   },
   "1013": {
+    "channel": "",
     "id": 1013,
     "param": [
       "scene core activity",
@@ -482,6 +460,7 @@
     "type": 2
   },
   "1014": {
+    "channel": "",
     "id": 1014,
     "param": [
       "scene shop",
@@ -495,6 +474,7 @@
     "type": 2
   },
   "1021": {
+    "channel": "",
     "id": 1021,
     "param": [
       "scene get boat",
@@ -509,6 +489,7 @@
     "type": 2
   },
   "1022": {
+    "channel": "",
     "id": 1022,
     "param": [
       "scene charge",
@@ -522,6 +503,7 @@
     "type": 2
   },
   "1023": {
+    "channel": "",
     "id": 1023,
     "param": [
       "scene core activity",
@@ -535,6 +517,7 @@
     "type": 2
   },
   "1024": {
+    "channel": "",
     "id": 1024,
     "param": [
       "scene shop",
@@ -548,6 +531,7 @@
     "type": 2
   },
   "1031": {
+    "channel": "",
     "id": 1031,
     "param": [
       "scene get boat",
@@ -562,6 +546,7 @@
     "type": 2
   },
   "1032": {
+    "channel": "",
     "id": 1032,
     "param": [
       "scene charge",
@@ -575,6 +560,7 @@
     "type": 2
   },
   "1033": {
+    "channel": "",
     "id": 1033,
     "param": [
       "scene core activity",
@@ -588,6 +574,7 @@
     "type": 2
   },
   "1034": {
+    "channel": "",
     "id": 1034,
     "param": [
       "scene shop",
@@ -601,6 +588,7 @@
     "type": 2
   },
   "1041": {
+    "channel": "",
     "id": 1041,
     "param": [
       "scene get boat",
@@ -615,6 +603,7 @@
     "type": 2
   },
   "1042": {
+    "channel": "",
     "id": 1042,
     "param": [
       "scene charge",
@@ -628,6 +617,7 @@
     "type": 2
   },
   "1043": {
+    "channel": "",
     "id": 1043,
     "param": [
       "scene core activity",
@@ -641,6 +631,7 @@
     "type": 2
   },
   "1044": {
+    "channel": "",
     "id": 1044,
     "param": [
       "scene shop",
@@ -654,6 +645,7 @@
     "type": 2
   },
   "1051": {
+    "channel": "",
     "id": 1051,
     "param": [
       "scene get boat",
@@ -668,6 +660,7 @@
     "type": 2
   },
   "1052": {
+    "channel": "",
     "id": 1052,
     "param": [
       "scene charge",
@@ -681,6 +674,7 @@
     "type": 2
   },
   "1053": {
+    "channel": "",
     "id": 1053,
     "param": [
       "scene core activity",
@@ -694,6 +688,7 @@
     "type": 2
   },
   "1054": {
+    "channel": "",
     "id": 1054,
     "param": [
       "scene shop",
@@ -707,6 +702,7 @@
     "type": 2
   },
   "1061": {
+    "channel": "",
     "id": 1061,
     "param": [
       "scene get boat",
@@ -721,6 +717,7 @@
     "type": 2
   },
   "1062": {
+    "channel": "",
     "id": 1062,
     "param": [
       "scene charge",
@@ -734,6 +731,7 @@
     "type": 2
   },
   "1063": {
+    "channel": "",
     "id": 1063,
     "param": [
       "scene core activity",
@@ -747,6 +745,7 @@
     "type": 2
   },
   "1064": {
+    "channel": "",
     "id": 1064,
     "param": [
       "scene shop",
@@ -760,6 +759,7 @@
     "type": 2
   },
   "1065": {
+    "channel": "",
     "id": 1065,
     "param": [
       "scene get boat",
@@ -774,6 +774,7 @@
     "type": 2
   },
   "1066": {
+    "channel": "",
     "id": 1066,
     "param": [
       "scene charge",
@@ -787,6 +788,7 @@
     "type": 2
   },
   "1067": {
+    "channel": "",
     "id": 1067,
     "param": [
       "scene core activity",
@@ -800,6 +802,7 @@
     "type": 2
   },
   "1068": {
+    "channel": "",
     "id": 1068,
     "param": [
       "scene shop",
@@ -832,6 +835,8 @@
     200,
     201,
     202,
+    301,
+    302,
     1001,
     1002,
     1003,
@@ -867,16 +872,11 @@
   ],
   "get_id_list_by_type": {
     "1": [
-      3
+      8
     ],
     "2": [
       1,
       2,
-      4,
-      5,
-      6,
-      7,
-      8,
       9,
       1001,
       1002,
@@ -910,6 +910,15 @@
       1066,
       1067,
       1068
+    ],
+    "3": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      301,
+      302
     ],
     "9": [
       90,

@@ -53328,6 +53328,67 @@
       101
     ]
   },
+  "3101": {
+    "bullet_name": "",
+    "derivate_boom": "",
+    "derivate_bullet": "",
+    "derivate_torpedo": "",
+    "desc": "「審判」の力が込められているかもしれない。あるいは…ただの装飾品？",
+    "double_char_bone": [
+      1,
+      0,
+      1
+    ],
+    "equip_type": [
+      10
+    ],
+    "fire_fx_name": "",
+    "hit_fx_name": "",
+    "hit_sfx": "",
+    "icon": "99221",
+    "id": 3101,
+    "mirror": 0,
+    "miss_sfx": "",
+    "name": "黒陽の法球",
+    "orbit_combat": "shebei_heirifaqiu",
+    "orbit_combat_anima_change": "",
+    "orbit_combat_bound": [
+      "face",
+      [
+        0.7,
+        -1.63,
+        -0.91
+      ]
+    ],
+    "orbit_hidden_action": [
+      "sleep",
+      "wash"
+    ],
+    "orbit_rotate": false,
+    "orbit_rotate_ui": "",
+    "orbit_slg": "",
+    "orbit_slg_bound": "",
+    "orbit_ui": "shebei_heirifaqiuui",
+    "orbit_ui_back": 0,
+    "orbit_ui_bound": [
+      "face",
+      [
+        74.7,
+        38
+      ]
+    ],
+    "plane_group": 0,
+    "preview_hit_distance": 0,
+    "rarity": 4,
+    "ship_config_id": 100011,
+    "ship_skin_id": 0,
+    "themeid": 199,
+    "type": 1,
+    "weapon_ids": [
+      101,
+      101
+    ]
+  },
   "4001": {
     "bullet_name": "zidan_jimu",
     "derivate_boom": "",
@@ -75759,6 +75820,7 @@
     3088,
     3089,
     3090,
-    3091
+    3091,
+    3101
   ]
 }

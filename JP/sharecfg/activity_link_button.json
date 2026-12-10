@@ -326,12 +326,12 @@
     "id": 109,
     "name": "event_core",
     "order": 1,
-    "param": "TwoPointFiveCoreActivityUI",
+    "param": "BlackSunCoreActivityUI",
     "pic": "event_core",
     "text_pic": "text_event_core",
     "time": [
       "default",
-      51301
+      51695
     ],
     "type": 16
   },
@@ -485,7 +485,7 @@
     "text_pic": "text_event_core2",
     "time": [
       "default",
-      51402
+      51404
     ],
     "type": 16
   },
@@ -500,6 +500,20 @@
     "time": [
       "default",
       50662
+    ],
+    "type": 16
+  },
+  "130": {
+    "group_id": 2,
+    "id": 130,
+    "name": "event_core_3",
+    "order": 1,
+    "param": "BlackSunBCoreActivityUI",
+    "pic": "event_blackfriday2026",
+    "text_pic": "text_event_core2",
+    "time": [
+      "default",
+      50680
     ],
     "type": 16
   },
@@ -554,6 +568,7 @@
     123,
     125,
     129,
+    130,
     135
   ],
   "get_id_list_by_name": {
@@ -592,6 +607,9 @@
       113,
       115,
       125
+    ],
+    "event_core_3": [
+      130
     ],
     "event_dreamland": [
       103
