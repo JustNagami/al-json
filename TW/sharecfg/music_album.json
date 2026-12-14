@@ -1,0 +1,51 @@
+{
+  "1": {
+    "album_name": "鐵血、音符&誓言",
+    "cover": "MusicCover1",
+    "order": 5
+  },
+  "2": {
+    "album_name": "神聖的悲喜劇",
+    "cover": "MusicCover2",
+    "order": 4
+  },
+  "3": {
+    "album_name": "空相交會點",
+    "cover": "MusicCover3",
+    "order": 3
+  },
+  "4": {
+    "album_name": "海風與夏日的無人島",
+    "cover": "MusicCover4",
+    "order": 2
+  },
+  "5": {
+    "album_name": "啟航之時",
+    "cover": "MusicCover5",
+    "order": 1
+  },
+  "all": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "get_id_list_by_album_name": {
+    "啟航之時": [
+      5
+    ],
+    "海風與夏日的無人島": [
+      4
+    ],
+    "神聖的悲喜劇": [
+      2
+    ],
+    "空相交會點": [
+      3
+    ],
+    "鐵血、音符&誓言": [
+      1
+    ]
+  }
+}
