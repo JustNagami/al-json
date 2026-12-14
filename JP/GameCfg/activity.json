@@ -233,8 +233,8 @@
       1
     ],
     "1": {
-      "Image": "doa_virtual_buff",
       "IsVirtualIcon": true,
+      "Image": "doa_virtual_buff",
       "CheckExist": "function()\n\t\t\tlocal var_1_0 = getProxy(ActivityProxy):getActivityById(ActivityConst.DOA_PT_ID)\n\n\t\t\tif not var_1_0 then\n\t\t\t\treturn false\n\t\t\tend\n\n\t\t\tlocal var_1_1 = ActivityPtData.New(var_1_0)\n\n\t\t\tif not var_1_0:isEnd() and var_1_1:isInBuffTime() then\n\t\t\t\treturn true\n\t\t\tend\n\n\t\t\treturn false\n\t\tend"
     }
   }

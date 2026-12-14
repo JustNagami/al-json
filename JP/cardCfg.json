@@ -5,8 +5,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillMoveTo",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillMoveTo",
           "arg_list": {
             "point": "input"
           }
@@ -21,8 +21,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillFire",
           "arg_list": {
             "weapon_id": 9999957
           }
@@ -32,8 +32,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -46,8 +46,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillFire",
           "arg_list": {
             "weapon_id": 3512040
           }
@@ -61,8 +61,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "FlagShip",
+          "type": "BattleCardPuzzleSkillFire",
           "arg_list": {
             "weapon_id": 9999950
           }
@@ -72,8 +72,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -87,8 +87,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillAddBuff",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillAddBuff",
           "target_choise": [
             "TargetSelf"
           ],
@@ -106,8 +106,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillAddBuff",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillAddBuff",
           "target_choise": [
             "TargetSelf"
           ],
@@ -125,8 +125,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillAddBuff",
           "caster": "FlagShip",
+          "type": "BattleCardPuzzleSkillAddBuff",
           "target_choise": [
             "TargetSelf"
           ],
@@ -144,8 +144,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "FlagShip",
+          "type": "BattleCardPuzzleSkillFire",
           "target_choise": [
             "TargetHarmRandomByWeight"
           ],
@@ -158,8 +158,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -173,8 +173,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillFire",
           "target_choise": [
             "TargetHarmNearest"
           ],
@@ -187,8 +187,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -201,8 +201,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "FlagShip",
+          "type": "BattleCardPuzzleSkillFire",
           "target_choise": [
             "TargetHarmRandomByWeight"
           ],
@@ -215,8 +215,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -229,8 +229,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillAddBuff",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillAddBuff",
           "target_choise": [
             "TargetFleetIndex"
           ],
@@ -244,8 +244,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 0,
+            "move_to": 1,
             "move_op": "Bottom"
           }
         }
@@ -258,8 +258,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillAddBuff",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillAddBuff",
           "target_choise": [
             "TargetFleetIndex"
           ],
@@ -277,8 +277,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "FlagShip",
+          "type": "BattleCardPuzzleSkillFire",
           "target_choise": [
             "TargetHarmRandomByWeight"
           ],
@@ -291,8 +291,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -306,8 +306,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillFire",
           "target_choise": [
             "TargetHarmNearest"
           ],
@@ -320,8 +320,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -335,8 +335,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillAddBuff",
           "caster": "Leader",
+          "type": "BattleCardPuzzleSkillAddBuff",
           "target_choise": [
             "TargetFleetIndex"
           ],
@@ -350,8 +350,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
@@ -364,8 +364,8 @@
     "effect_list": [
       [
         {
-          "type": "BattleCardPuzzleSkillFire",
           "caster": "FlagShip",
+          "type": "BattleCardPuzzleSkillFire",
           "target_choise": [
             "TargetHarmRandomByWeight"
           ],
@@ -378,8 +378,8 @@
         {
           "type": "BattleCardPuzzleSkillMoveCard",
           "arg_list": {
-            "move_to": 1,
             "shuffle": 1,
+            "move_to": 1,
             "move_op": "Add"
           }
         }
