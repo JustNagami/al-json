@@ -22521,6 +22521,130 @@
     "voice_actor_2": -1,
     "voice_lang": ""
   },
+  "102139": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.77,
+          2.16,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.28,
+          1.24,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.05,
+          0.13,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          0.99,
+          0.88,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "ふぅ……この何もかも掌の上にあるような満足感、癖になりそうね。指揮官くん、今の私はもう幸運が巡ってくるのを待つだけの存在じゃない――これからはこの手で、すべての勝利をつかみ取ってみせるわ♪",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 9,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 102139,
+    "illustrator": 30,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "セントルイス改",
+    "painting": "shengluyisi_g",
+    "part_scale": "",
+    "prefab": "shengluyisi_g",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 10213,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 9997,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 2,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.62,
+              2.28,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": 114,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
   "102140": {
     "bg": "",
     "bg_sp": "",
@@ -29461,10 +29585,10 @@
     "shop_dynamic_hx": 0,
     "shop_id": 0,
     "shop_offset": [
-      -72.3,
-      -272.62,
+      -18,
+      185,
       0,
-      0.45
+      0.78
     ],
     "shop_type_id": 14,
     "show_skin": "stand",
@@ -36274,9 +36398,9 @@
     "spine_action_offset": false,
     "spine_offset": [
       231,
-      -699,
+      -689.5,
       0,
-      0.4
+      0.33
     ],
     "spine_offset_profile": "",
     "spine_use_live2d": 0,
@@ -49704,6 +49828,172 @@
     "spine_use_live2d": 0,
     "tag": [
       8,
+      6,
+      2
+    ],
+    "time": "",
+    "voice_actor": 42,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "107104": {
+    "bg": "663",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.661,
+          2.288,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          1.17,
+          0.94,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "ふかふかな寝床、美しい夢、暖かい抱擁……望む全てが取り揃っているわ。力を抜いて、安心して私に体を預けて…♪",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          -1240.8,
+          -483,
+          2,
+          0,
+          135,
+          1.6
+        ],
+        [
+          -757.4,
+          437,
+          2,
+          189,
+          0,
+          2
+        ],
+        [
+          54.1,
+          -201.52,
+          2,
+          0,
+          -222,
+          2.5
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 4,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 107104,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "眠りは穏やか、夢は安らか",
+    "painting": "yuekechengII_5",
+    "part_scale": "",
+    "prefab": "yuekechengII_5",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 10710,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": [
+      30,
+      70,
+      0,
+      0.45
+    ],
+    "shop_type_id": 20,
+    "show_skin": "stand",
+    "skeleton_default_skin": "3",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.827,
+              2.397,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": [
+      "lihui_yuekechengII_2",
+      [
+        1585,
+        -99,
+        0
+      ],
+      [
+        1.3
+      ]
+    ],
+    "spine_action_offset": false,
+    "spine_offset": [
+      -142,
+      -24,
+      0,
+      0.45
+    ],
+    "spine_offset_profile": [
+      -7,
+      -90,
+      0,
+      0.5
+    ],
+    "spine_use_live2d": 0,
+    "tag": [
       6,
       2
     ],
@@ -103942,6 +104232,285 @@
     "spine_use_live2d": 0,
     "tag": [
       6,
+      2
+    ],
+    "time": "",
+    "voice_actor": 344,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "206074": {
+    "bg": "607",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.65,
+          2.27,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.27,
+          1.04,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          1.283,
+          1.014,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.24,
+          1.02,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "これは……「気分転換」のための衣装…なんですか？うん、指揮官とのデートですし、精いっぱい慣れるように頑張ります……！",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          -400,
+          1282,
+          2,
+          168,
+          0,
+          2
+        ],
+        [
+          745,
+          277,
+          2,
+          0,
+          -168,
+          2
+        ],
+        [
+          717,
+          -428,
+          2,
+          -113,
+          0,
+          2
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 4,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 206074,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": [
+      "idle",
+      "main_1",
+      "main_2",
+      "main_3",
+      "mission",
+      "mission_complete",
+      "complete",
+      "login",
+      "home",
+      "mail",
+      "touch_body",
+      "touch_special",
+      "touch_head"
+    ],
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": {
+      "ParamEyeBallX": [
+        -0.1,
+        0.1
+      ],
+      "ParamEyeBallY": [
+        -0.1,
+        0.1
+      ]
+    },
+    "l2d_se": "",
+    "l2d_voice_calibrate": {
+      "use_event": true
+    },
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      -36,
+      -86,
+      0,
+      45
+    ],
+    "live2d_offset_profile": [
+      54,
+      -73,
+      0,
+      40
+    ],
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "ネオンまとう妖精遊戯",
+    "painting": "aerbien_5",
+    "part_scale": "",
+    "prefab": "aerbien_5",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 20607,
+    "ship_l2d_id": [
+      20607401,
+      20607402,
+      20607403,
+      20607404,
+      20607405,
+      20607406,
+      20607407,
+      20607408,
+      20607409,
+      20607410,
+      20607411,
+      20607412,
+      20607413,
+      20607414,
+      20607415,
+      20607416,
+      20607417,
+      20607418,
+      20607419,
+      20607420,
+      20607421,
+      20607422,
+      20607423,
+      20607424,
+      20607425,
+      20607426,
+      20607427,
+      20607428,
+      20607429,
+      20607430,
+      20607431,
+      20607432,
+      20607433,
+      20607434,
+      20607435,
+      20607436,
+      20607437,
+      20607438,
+      20607439,
+      20607440,
+      20607441,
+      20607442,
+      20607443,
+      20607444,
+      20607445,
+      20607446,
+      20607447,
+      20607448,
+      20607449,
+      20607450,
+      20607451,
+      20607452,
+      20607453,
+      20607454,
+      20607455,
+      20607456,
+      20607457,
+      20607458,
+      20607459,
+      20607460,
+      20607461,
+      20607462,
+      20607463,
+      20607464,
+      20607465,
+      20607466,
+      20607467,
+      20607468,
+      20607469,
+      20607470,
+      20607471,
+      20607472,
+      20607473,
+      20607474,
+      20607475,
+      20607476,
+      20607477,
+      20607478,
+      20607479,
+      20607480
+    ],
+    "shop_dynamic_hx": 0,
+    "shop_id": 71433,
+    "shop_offset": [
+      21,
+      -37,
+      0,
+      32.5
+    ],
+    "shop_type_id": 16,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.52,
+              2.21,
+              -0.55
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [
+      9,
       2
     ],
     "time": "",
@@ -199748,7 +200317,12 @@
     "ship_l2d_id": "",
     "shop_dynamic_hx": 0,
     "shop_id": 71082,
-    "shop_offset": "",
+    "shop_offset": [
+      33.75,
+      -76.33,
+      0,
+      0.65
+    ],
     "shop_type_id": 16,
     "show_skin": "stand",
     "skeleton_default_skin": "",
@@ -199774,9 +200348,14 @@
       33.75,
       -76.33,
       0,
-      0.49
+      0.8
     ],
-    "spine_offset_profile": "",
+    "spine_offset_profile": [
+      33.75,
+      -76.33,
+      0,
+      0.5
+    ],
     "spine_use_live2d": 0,
     "tag": [
       6,
@@ -270691,6 +271270,567 @@
     "voice_actor_2": -1,
     "voice_lang": ""
   },
+  "801100": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.69,
+          2.4,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.4,
+          1.22,
+          0
+        ]
+      ],
+      "remote": [
+        -50,
+        0,
+        0
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.28,
+          0.77,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "ル・ファンタスク級駆逐艦-ル・ファンタスク",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 801100,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "ル・ファンタスク",
+    "painting": "kongxiang",
+    "part_scale": "",
+    "prefab": "kongxiang",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80110,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.68,
+              2.29,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": [
+      123,
+      -125,
+      0,
+      0.5
+    ],
+    "spine_offset_profile": [
+      -73,
+      -102.1,
+      0,
+      0.5
+    ],
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": 269,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "801101": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.77,
+          2.27,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.03,
+          1.22,
+          0
+        ]
+      ],
+      "remote": [
+        -50,
+        0,
+        0
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.36,
+          0.9,
+          0
+        ]
+      ]
+    },
+    "change_skin": {
+      "action": "changeBlack",
+      "group": 80110,
+      "index": 2,
+      "next": 801102,
+      "state": 4
+    },
+    "desc": "今日のル・ファンタスクは違う人生を体験中！昼は灰かぶりのメイドさんの少女で、夜に運命の……って主人公くん！なんで登場を前倒しするの？はぅ、私の考えた最高にロマンの出会いよりも……///",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 1,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 801101,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": [
+      "idle",
+      "main_1",
+      "main_2",
+      "main_3",
+      "mission",
+      "mission_complete",
+      "complete",
+      "login",
+      "home",
+      "mail",
+      "touch_body",
+      "touch_head"
+    ],
+    "l2d_drag_rate": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": {
+      "use_event": true
+    },
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      -60,
+      -103,
+      0,
+      59.5
+    ],
+    "live2d_offset_profile": [
+      -54.6,
+      0,
+      0,
+      42.4
+    ],
+    "lover_hand": "hand_2_02",
+    "lover_kiss": "lip02",
+    "main_UI_FX": "",
+    "name": "空想のシンデレラ",
+    "painting": "kongxiang_2",
+    "part_scale": "",
+    "prefab": "kongxiang_2",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80110,
+    "ship_l2d_id": [
+      80110101,
+      80110102,
+      80110103,
+      80110104,
+      80110105,
+      80110106,
+      80110107,
+      80110108,
+      80110109,
+      80110110,
+      80110111,
+      80110112,
+      80110113,
+      80110114,
+      80110115,
+      80110116,
+      80110117,
+      80110118,
+      80110119,
+      80110120,
+      80110121,
+      80110122,
+      80110123,
+      80110124,
+      80110125,
+      80110126,
+      80110127,
+      80110128,
+      80110129,
+      80110130,
+      80110131,
+      80110132,
+      80110133,
+      80110134,
+      80110135,
+      80110136,
+      80110137,
+      80110138,
+      80110139,
+      80110140,
+      80110141,
+      80110142,
+      80110143,
+      80110144,
+      80110145,
+      80110146,
+      80110147,
+      80110148,
+      80110149,
+      80110150,
+      80110151,
+      80110152,
+      80110153,
+      80110154,
+      80110155,
+      80110156,
+      80110157,
+      80110158,
+      80110159,
+      80110160,
+      80110161,
+      80110162
+    ],
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 17,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.54,
+              2.446,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [
+      8,
+      1
+    ],
+    "time": "",
+    "voice_actor": 269,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "801102": {
+    "bg": "145",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.77,
+          2.27,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.03,
+          1.22,
+          0
+        ]
+      ],
+      "remote": [
+        -50,
+        0,
+        0
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.36,
+          0.9,
+          0
+        ]
+      ]
+    },
+    "change_skin": {
+      "action": "changeBlack",
+      "group": 80110,
+      "index": 1,
+      "next": 801101,
+      "state": 4
+    },
+    "desc": "物語はいつも「二人は幸せに暮らしました」って感じで終わっちゃうけど……私ね、その先の「これから」の方が書き甲斐があると思うんだ♪主人公くん、これからもよろしくね！",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          847,
+          99,
+          2,
+          0,
+          131,
+          2
+        ],
+        [
+          -708,
+          397,
+          2,
+          -161,
+          0,
+          2
+        ],
+        [
+          -483,
+          -402,
+          2,
+          0,
+          -147,
+          2
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 2,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 801102,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": [
+      "idle",
+      "main_1",
+      "main_2",
+      "main_3",
+      "mission",
+      "mission_complete",
+      "complete",
+      "login",
+      "home",
+      "mail",
+      "touch_body",
+      "touch_special",
+      "touch_head"
+    ],
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_2_02",
+    "lover_kiss": "lip02",
+    "main_UI_FX": "",
+    "name": "空想のシンデレラ",
+    "painting": "kongxiang_3",
+    "part_scale": "",
+    "prefab": "kongxiang_3",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80110,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 71431,
+    "shop_offset": [
+      -143,
+      0,
+      0,
+      0.3
+    ],
+    "shop_type_id": 17,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.54,
+              2.446,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": [
+      -1.5,
+      25,
+      0,
+      0.35
+    ],
+    "spine_offset_profile": [
+      -80,
+      0,
+      0,
+      0.3
+    ],
+    "spine_use_live2d": 0,
+    "tag": [
+      8,
+      6,
+      2
+    ],
+    "time": "",
+    "voice_actor": 269,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
   "802010": {
     "bg": "",
     "bg_sp": "",
@@ -271864,6 +273004,176 @@
     "voice_actor_2": -1,
     "voice_lang": ""
   },
+  "802023": {
+    "bg": "663",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.684,
+          2.23,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.43,
+          1.21,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.17,
+          0.83,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "ギシャンが言うには、この「パフォーマンス」は私たちを強く結びつける大掛かりな「マホウ」にして、そこから「愛」が生まれる……コホン！す、すみません、少し喋りすぎましたね。引き続き練習に励みましょう！",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          -606,
+          734,
+          2,
+          -120,
+          0,
+          2
+        ],
+        [
+          -1078,
+          256,
+          2,
+          0,
+          -153,
+          2
+        ],
+        [
+          -746,
+          -478,
+          2,
+          183,
+          0,
+          2
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 3,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 802023,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_2_02",
+    "lover_kiss": "lip02",
+    "main_UI_FX": "",
+    "name": "秘蹟マホウ「ぱふぉーまんす」",
+    "painting": "shengnvzhende_4",
+    "part_scale": "",
+    "prefab": "shengnvzhende_4",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80202,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 71435,
+    "shop_offset": [
+      -47,
+      34,
+      0,
+      0.48
+    ],
+    "shop_type_id": 16,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.72,
+              2.51,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": [
+      140,
+      -15,
+      0,
+      0.6
+    ],
+    "spine_offset_profile": [
+      -47,
+      34,
+      0,
+      0.48
+    ],
+    "spine_use_live2d": 0,
+    "tag": [
+      7,
+      2
+    ],
+    "time": "",
+    "voice_actor": 146,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
   "802030": {
     "bg": "",
     "bg_sp": "",
@@ -272764,6 +274074,300 @@
     ],
     "time": "",
     "voice_actor": 471,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "802050": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.75,
+          2.23,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.28,
+          0.94,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.28,
+          0.78,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "ラ・ガリソニエール級軽巡洋艦-ジョルジュ・レイグ",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 802050,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "ジョルジュ・レイグ",
+    "painting": "qiaozhilaige",
+    "part_scale": "",
+    "prefab": "qiaozhilaige",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80205,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.6,
+              2.26,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": 535,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "802051": {
+    "bg": "663",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.684,
+          2.184,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.484,
+          0.919,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.401,
+          1.277,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "自分の感情に素直になって、バニーガール衣装に着替えてみましたけど……こういうのは初めてだからか、変な感情が時々生えてきて……やっぱり一度剪っておいた方が…？",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          722,
+          227,
+          2,
+          0,
+          100,
+          2
+        ],
+        [
+          -519,
+          676,
+          2,
+          -148,
+          0,
+          2
+        ],
+        [
+          -915,
+          -198,
+          2,
+          0,
+          -120,
+          2
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 1,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 802051,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "ギリギリ庭師バニー",
+    "painting": "qiaozhilaige_2",
+    "part_scale": "",
+    "prefab": "qiaozhilaige_2",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80205,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 71434,
+    "shop_offset": [
+      -151,
+      100,
+      0,
+      0.45
+    ],
+    "shop_type_id": 17,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.8,
+              2.35,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": [
+      148,
+      -2,
+      0,
+      0.6
+    ],
+    "spine_offset_profile": [
+      -78,
+      98,
+      0,
+      0.45
+    ],
+    "spine_use_live2d": 0,
+    "tag": [
+      6,
+      2
+    ],
+    "time": "",
+    "voice_actor": 535,
     "voice_actor_2": -1,
     "voice_lang": ""
   },
@@ -275402,6 +277006,403 @@
     ],
     "time": "",
     "voice_actor": 405,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "805040": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.58,
+          3.51,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.79,
+          2.03,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          -0.02,
+          0.62,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.45,
+          1.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "アルザス級戦艦-ノルマンディー",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 805040,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "ノルマンディー",
+    "painting": "nuomandi",
+    "part_scale": "",
+    "prefab": "nuomandi",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80504,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.56,
+              2.43,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": [
+      -47,
+      -2180,
+      0,
+      0.65
+    ],
+    "spine_offset_profile": [
+      -47,
+      -2180,
+      0,
+      0.65
+    ],
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": 534,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "805041": {
+    "bg": "607",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.69,
+          3.47,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.82,
+          2.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          -0.09,
+          0.67,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.43,
+          1.54,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "指揮官、夜の「conquérante」から挨拶申し上げるわ。今はウェイトレスという肩書だけど、こうして席に座った以上、支配者としての事実は確立されたも同然……ククク♪",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          -907,
+          -201,
+          2,
+          0,
+          145,
+          2
+        ],
+        [
+          -174,
+          399,
+          2,
+          127,
+          0,
+          2
+        ],
+        [
+          323,
+          -391,
+          3,
+          0,
+          -176,
+          2
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 1,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 805041,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": [
+      "idle",
+      "main_1",
+      "main_2",
+      "main_3",
+      "mission",
+      "mission_complete",
+      "complete",
+      "login",
+      "home",
+      "mail",
+      "touch_body",
+      "touch_special",
+      "touch_head"
+    ],
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": {
+      "use_event": true
+    },
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      3,
+      0,
+      54
+    ],
+    "live2d_offset_profile": [
+      85,
+      27,
+      0,
+      47.8
+    ],
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "ノルマンディー・コンクエスト",
+    "painting": "nuomandi_2",
+    "part_scale": "",
+    "prefab": "nuomandi_2",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 80504,
+    "ship_l2d_id": [
+      8050401,
+      8050402,
+      8050403,
+      8050404,
+      8050405,
+      8050406,
+      8050407,
+      8050408,
+      8050409,
+      8050410,
+      8050411,
+      8050412,
+      8050413,
+      8050414,
+      8050415,
+      8050416,
+      8050417,
+      8050418,
+      8050419,
+      8050420,
+      8050421,
+      8050422,
+      8050423,
+      8050424,
+      8050425,
+      8050426,
+      8050427,
+      8050428,
+      8050429,
+      8050430,
+      8050431,
+      8050432,
+      8050433,
+      8050434,
+      8050435,
+      8050436,
+      8050437,
+      8050438,
+      8050439,
+      8050440,
+      8050441,
+      8050442,
+      8050443,
+      8050444,
+      8050445,
+      8050446,
+      8050447,
+      8050448,
+      8050449,
+      8050450,
+      8050451,
+      8050452,
+      8050453,
+      8050454,
+      8050455,
+      8050456,
+      8050457,
+      8050458,
+      8050459,
+      8050460,
+      8050461,
+      8050462,
+      8050463,
+      8050464,
+      8050465,
+      8050466,
+      8050467,
+      8050468,
+      8050469,
+      8050470,
+      8050471,
+      8050472,
+      8050473,
+      8050474,
+      8050475,
+      8050476,
+      8050477,
+      8050478,
+      8050479,
+      8050480
+    ],
+    "shop_dynamic_hx": 0,
+    "shop_id": 71432,
+    "shop_offset": [
+      40,
+      18,
+      0,
+      48
+    ],
+    "shop_type_id": 16,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.69,
+              2.31,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [
+      9,
+      2
+    ],
+    "time": "",
+    "voice_actor": 534,
     "voice_actor_2": -1,
     "voice_lang": ""
   },
@@ -325478,6 +327479,708 @@
     "voice_actor_2": -1,
     "voice_lang": ""
   },
+  "900566": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "cannon": [
+        [
+          1.17,
+          5,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          -1.02,
+          3.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.04,
+          0.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "无描述",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 900566,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "？？？",
+    "painting": "npcnuomandi",
+    "part_scale": "",
+    "prefab": "npcnuomandi",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 900566,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        70,
+        [
+          [
+            "smokebig",
+            [
+              -0.62,
+              2.54,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": -1,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "900567": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "cannon": [
+        [
+          1.17,
+          5,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          -1.02,
+          3.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.04,
+          0.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "无描述",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 900567,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "？？？",
+    "painting": "npcqiaozhilaige",
+    "part_scale": "",
+    "prefab": "npcqiaozhilaige",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 900567,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        70,
+        [
+          [
+            "smokebig",
+            [
+              -0.62,
+              2.54,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": -1,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "900568": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "cannon": [
+        [
+          1.17,
+          5,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          -1.02,
+          3.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.04,
+          0.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "无描述",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 900568,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "？？？",
+    "painting": "npcz46_alter",
+    "part_scale": "",
+    "prefab": "npcz46_alter",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 900568,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        70,
+        [
+          [
+            "smokebig",
+            [
+              -0.62,
+              2.54,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": -1,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "900569": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "cannon": [
+        [
+          1.17,
+          5,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          -1.02,
+          3.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.04,
+          0.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "无描述",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 900569,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "？？？",
+    "painting": "z46_alter",
+    "part_scale": "",
+    "prefab": "z46_alter",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 900569,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        70,
+        [
+          [
+            "smokebig",
+            [
+              -0.62,
+              2.54,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": -1,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "900570": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "cannon": [
+        [
+          1.17,
+          1.74,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          -1.02,
+          3.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.04,
+          0.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "无描述",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 900570,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "オミッター",
+    "painting": "qingchuzhe",
+    "part_scale": "",
+    "prefab": "qingchuzhe",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 900570,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        70,
+        [
+          [
+            "smokebig",
+            [
+              -0.62,
+              2.54,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": -1,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "900571": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "cannon": [
+        [
+          1.17,
+          1.74,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          -1.02,
+          3.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.04,
+          0.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "无描述",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 900571,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "テスター",
+    "painting": "unknown1",
+    "part_scale": "",
+    "prefab": "unknown1",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 900571,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        70,
+        [
+          [
+            "smokebig",
+            [
+              -0.62,
+              2.54,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": -1,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
   "901010": {
     "bg": "",
     "bg_sp": "",
@@ -330080,6 +332783,562 @@
     ],
     "time": "",
     "voice_actor": 419,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "901150": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.67,
+          2.31,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.42,
+          0.73,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.09,
+          0.99,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "ヴォークラン級駆逐艦-カサール",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 901150,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_2_02",
+    "lover_kiss": "lip02",
+    "main_UI_FX": "",
+    "name": "カサール",
+    "painting": "kasaer",
+    "part_scale": "",
+    "prefab": "kasaer",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 90115,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.6,
+              2.26,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": 380,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "901151": {
+    "bg": "608",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.62,
+          2.39,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.53,
+          0.79,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.32,
+          0.75,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "くーらえー！あははは～！水流ジェットで撃たれた気分はどう？…あ！指揮官！こっちよ！ついてきて――あたしが先導してあげるわ！",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          -96,
+          496,
+          2,
+          -192,
+          0,
+          2
+        ],
+        [
+          -603,
+          207,
+          2,
+          0,
+          -155,
+          2
+        ],
+        [
+          -451,
+          -383,
+          2,
+          114,
+          0,
+          2
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 1,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 901151,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_2_02",
+    "lover_kiss": "lip02",
+    "main_UI_FX": "",
+    "name": "今夜はレジュイサンス！",
+    "painting": "kasaer_2",
+    "part_scale": "",
+    "prefab": "kasaer_2",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 90115,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 71436,
+    "shop_offset": "",
+    "shop_type_id": 16,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.59,
+              2.51,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [
+      2
+    ],
+    "time": "",
+    "voice_actor": 380,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "901160": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.76,
+          2.2,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          0.98,
+          0.8,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.32,
+          1,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "ヴォークラン級駆逐艦-シュヴァリエ・ポール",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 901160,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_2_02",
+    "lover_kiss": "lip02",
+    "main_UI_FX": "",
+    "name": "シュヴァリエ・ポール",
+    "painting": "qishibaoluo",
+    "part_scale": "",
+    "prefab": "qishibaoluo",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 90116,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.6,
+              2.26,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": 536,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "901161": {
+    "bg": "160",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.69,
+          2.35,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.09,
+          0.85,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.32,
+          1.09,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "い、いらっしゃいませ……人手が要るって聞いて来ましたけど、仕事が難しすぎてわたしには無理です……あぅ…ここでしばらく現実逃避させてください……",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": {
+      "data": [
+        [
+          -1886,
+          -16,
+          2,
+          0,
+          131,
+          2
+        ],
+        [
+          -1080,
+          633,
+          2,
+          118,
+          0,
+          2
+        ],
+        [
+          -243,
+          -305,
+          2,
+          0,
+          -137,
+          2
+        ]
+      ],
+      "show": 1
+    },
+    "group_index": 1,
+    "gyro": 0,
+    "hand_id": 13,
+    "id": 901161,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_2_02",
+    "lover_kiss": "lip02",
+    "main_UI_FX": "",
+    "name": "バーカウンターの下の現実逃避",
+    "painting": "qishibaoluo_2",
+    "part_scale": "",
+    "prefab": "qishibaoluo_2",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 90116,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 71437,
+    "shop_offset": "",
+    "shop_type_id": 17,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": 0,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.6,
+              2.26,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [
+      2
+    ],
+    "time": "",
+    "voice_actor": 536,
     "voice_actor_2": -1,
     "voice_lang": ""
   },
@@ -340521,8 +343780,8 @@
     "special_effects": "",
     "spine_action_offset": false,
     "spine_offset": [
-      166.4,
-      -848.6,
+      -85,
+      -845,
       0,
       0.9
     ],
@@ -349452,6 +352711,123 @@
     "tag": [],
     "time": "",
     "voice_actor": 222,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
+  "9705110": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "antiaircraft": [
+        [
+          0.52,
+          2.32,
+          0
+        ]
+      ],
+      "cannon": [
+        [
+          1.19,
+          0.9,
+          0
+        ]
+      ],
+      "vicegun": [
+        [
+          1.39,
+          1.19,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "来たれ「裁き」よ。もう逃げられないわよ",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 9705110,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "",
+    "lover_kiss": "",
+    "main_UI_FX": "",
+    "name": "クレマンソー(META)",
+    "painting": "kelaimengsuo_alter",
+    "part_scale": "",
+    "prefab": "kelaimengsuo_alter",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 970511,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        50,
+        [
+          [
+            "smoke",
+            [
+              -0.7,
+              2.35,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": 377,
     "voice_actor_2": -1,
     "voice_lang": ""
   },
@@ -376317,6 +379693,7 @@
     102132,
     102133,
     102134,
+    102139,
     102140,
     102141,
     102142,
@@ -376532,6 +379909,7 @@
     107101,
     107102,
     107103,
+    107104,
     107110,
     107111,
     107120,
@@ -376927,6 +380305,7 @@
     206071,
     206072,
     206073,
+    206074,
     206080,
     206081,
     207010,
@@ -378089,6 +381468,9 @@
     801081,
     801082,
     801090,
+    801100,
+    801101,
+    801102,
     802010,
     802011,
     802012,
@@ -378098,12 +381480,15 @@
     802020,
     802021,
     802022,
+    802023,
     802030,
     802031,
     802032,
     802033,
     802040,
     802041,
+    802050,
+    802051,
     803010,
     803011,
     803012,
@@ -378122,6 +381507,8 @@
     805030,
     805031,
     805032,
+    805040,
+    805041,
     806010,
     806011,
     806020,
@@ -378171,6 +381558,10 @@
     901133,
     901140,
     901141,
+    901150,
+    901151,
+    901160,
+    901161,
     902010,
     902011,
     902012,
@@ -378574,6 +381965,12 @@
     900563,
     900564,
     900565,
+    900566,
+    900567,
+    900568,
+    900569,
+    900570,
+    900571,
     1101010,
     1101011,
     1101012,
@@ -378679,6 +382076,7 @@
     9705080,
     9705090,
     9705100,
+    9705110,
     9706010,
     9706020,
     9706030,
@@ -379341,7 +382739,8 @@
       102131,
       102132,
       102133,
-      102134
+      102134,
+      102139
     ],
     "10214": [
       102140,
@@ -379703,7 +383102,8 @@
       107100,
       107101,
       107102,
-      107103
+      107103,
+      107104
     ],
     "10711": [
       107110,
@@ -380390,7 +383790,8 @@
       206070,
       206071,
       206072,
-      206073
+      206073,
+      206074
     ],
     "20608": [
       206080,
@@ -382465,6 +385866,11 @@
     "80109": [
       801090
     ],
+    "80110": [
+      801100,
+      801101,
+      801102
+    ],
     "80201": [
       802010,
       802011,
@@ -382476,7 +385882,8 @@
     "80202": [
       802020,
       802021,
-      802022
+      802022,
+      802023
     ],
     "80203": [
       802030,
@@ -382487,6 +385894,10 @@
     "80204": [
       802040,
       802041
+    ],
+    "80205": [
+      802050,
+      802051
     ],
     "80301": [
       803010,
@@ -382519,6 +385930,10 @@
       805030,
       805031,
       805032
+    ],
+    "80504": [
+      805040,
+      805041
     ],
     "80601": [
       806010,
@@ -382625,6 +386040,14 @@
     "90114": [
       901140,
       901141
+    ],
+    "90115": [
+      901150,
+      901151
+    ],
+    "90116": [
+      901160,
+      901161
     ],
     "90201": [
       902010,
@@ -383807,6 +387230,24 @@
     "900565": [
       900565
     ],
+    "900566": [
+      900566
+    ],
+    "900567": [
+      900567
+    ],
+    "900568": [
+      900568
+    ],
+    "900569": [
+      900569
+    ],
+    "900570": [
+      900570
+    ],
+    "900571": [
+      900571
+    ],
     "960001": [
       9600010,
       9600011,
@@ -384045,6 +387486,9 @@
     ],
     "970510": [
       9705100
+    ],
+    "970511": [
+      9705110
     ],
     "970601": [
       9706010
@@ -385135,10 +388579,12 @@
       801070,
       801080,
       801090,
+      801100,
       802010,
       802020,
       802030,
       802040,
+      802050,
       803010,
       803020,
       803030,
@@ -385146,6 +388592,7 @@
       805010,
       805020,
       805030,
+      805040,
       806010,
       806020,
       807010,
@@ -385163,6 +388610,8 @@
       901120,
       901130,
       901140,
+      901150,
+      901160,
       902010,
       902020,
       903010,
@@ -385545,6 +388994,12 @@
       900563,
       900564,
       900565,
+      900566,
+      900567,
+      900568,
+      900569,
+      900570,
+      900571,
       1101010,
       1102010,
       1199010,
@@ -385619,6 +389074,7 @@
       9705080,
       9705090,
       9705100,
+      9705110,
       9706010,
       9706020,
       9706030,
@@ -386796,6 +390252,7 @@
       201032,
       201354,
       202244,
+      206074,
       207054,
       213042,
       301291,
@@ -386817,9 +390274,12 @@
       403037,
       407041,
       702052,
+      802023,
+      805041,
       901051,
       901061,
       901113,
+      901151,
       199061,
       799031,
       199041,
@@ -386890,9 +390350,13 @@
       408121,
       502027,
       502037,
+      801101,
+      801102,
       802012,
       802032,
       802033,
+      802051,
+      901161,
       903023,
       1199011,
       11400021,
@@ -386937,6 +390401,7 @@
       103244,
       105202,
       106011,
+      107104,
       107171,
       107223,
       107291,
@@ -387207,6 +390672,7 @@
       102059,
       102079,
       102089,
+      102139,
       103069,
       105019,
       105029,

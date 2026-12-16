@@ -444,6 +444,9 @@
   "Announcements_System_Notice": {
     "tip": "更新"
   },
+  "BlackSunSkinMagazinePage_tip": {
+    "tip": "12/24（木）メンテで開放"
+  },
   "BoatAdGame_minigame_help": {
     "tip": {
       "1": {
@@ -468,6 +471,21 @@
         "y": 873
       }
     }
+  },
+  "CarRacingGame_Leave_Text": {
+    "tip": "ゲームを終了するとプレイ状況が失われます。\nゲームを終了しますか？"
+  },
+  "CarRacingGame_Pause_Text": {
+    "tip": "ゲーム再開"
+  },
+  "CarRacingGame_Settlement_This_Text": {
+    "tip": "現在記録"
+  },
+  "CarRacingGame_Settlement_Time_Text": {
+    "tip": "自動カメラ追従"
+  },
+  "CarRacingGame_Settlement_best_Text": {
+    "tip": "最高記録"
   },
   "CurlingGame_tips1": {
     "tip": [
@@ -1116,6 +1134,13 @@
   },
   "Supplement_pay8": {
     "tip": "残り $1"
+  },
+  "UrExchange_Pt_NPC_help": {
+    "tip": [
+      {
+        "info": "「正式加入」ボタンをタップするとUR交換チケットを消費して、「ル・ファンタスク」を正式加入させることができます。\n「正式加入」はURチケットを200消費します。また、正式加入済みの「ル・ファンタスク」を所持している状態で「正式加入」をタップすると、1回だけさらにURチケットを300消費して追加で「ル・ファンタスク」を1体入手できます。\n本ページの「正式加入」をタップした場合、イベントショップで「ル・ファンタスク」と交換したのと同じ扱いになります。"
+      }
+    ]
   },
   "UrExchange_Pt_NotEnough": {
     "tip": "交換用のPtアイテムが不足しています"
@@ -3297,6 +3322,9 @@
   "battle_text_haidao_2": {
     "tip": "///「壁雲の守り手」が突撃！サン・マルチーニョ戦力上昇！///"
   },
+  "battle_text_kongxiang_1": {
+    "tip": "戦術シミュレーション-主力艦隊装填加速"
+  },
   "battle_text_lumei_1": {
     "tip": "「ついて来てっての！」"
   },
@@ -4490,6 +4518,67 @@
   "card_puzzle_deck": {
     "tip": "デッキ"
   },
+  "carracing_minigame_help": {
+    "tip": {
+      "1": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help1",
+          "path": ""
+        }
+      },
+      "2": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help2",
+          "path": ""
+        }
+      },
+      "3": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help3",
+          "path": ""
+        }
+      },
+      "4": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help4",
+          "path": ""
+        }
+      },
+      "5": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help5",
+          "path": ""
+        }
+      },
+      "ImageMode": true,
+      "defaultpage": 1,
+      "disableScroll": true,
+      "helpSize": {
+        "x": 1176,
+        "y": 1024
+      },
+      "pageMode": true,
+      "windowPos": {
+        "y": -70
+      },
+      "windowSize": {
+        "x": 1263,
+        "y": 873
+      }
+    }
+  },
+  "carracing_minigame_own_rank": {
+    "tip": "自己順位"
+  },
+  "carracing_minigame_ranktext": {
+    "tip": "現在順位"
+  },
+  "carracing_minigame_ranktip": {
+    "tip": "フレンドと大艦隊メンバーのみ表示"
+  },
+  "carracing_minigame_timetext": {
+    "tip": "クリア時間"
+  },
   "cartoon_haveno": {
     "tip": "読める1コママンガが存在しません"
   },
@@ -4560,6 +4649,15 @@
   },
   "cd_normal": {
     "tip": "基本攻速"
+  },
+  "cg_skin_shop_buy_time_out": {
+    "tip": "販売期間外の紀念です"
+  },
+  "cg_skin_title": {
+    "tip": "紀念"
+  },
+  "cg_skin_toggle_item": {
+    "tip": "紀念"
   },
   "challenge_casual_click_switch": {
     "tip": "現在NORMALモードです。\n累計得点:$1\nモードを切り替えますか?"
@@ -4726,6 +4824,15 @@
   },
   "chapter_tip_change": {
     "tip": "陣形変更：$1"
+  },
+  "chapter_tip_change_special_ban": {
+    "tip": "陣形変更条件に満たしていません"
+  },
+  "chapter_tip_change_special_off": {
+    "tip": "陣形変更条件に満たしていないため、$1に変更しました"
+  },
+  "chapter_tip_change_special_on": {
+    "tip": "特殊陣形に変更：$1"
   },
   "chapter_tip_use": {
     "tip": "指令発動： $1"
@@ -8650,10 +8757,10 @@
     "tip": "端末メモリは推奨スペックを下回っているため、ゲームがクラッシュする可能性があります"
   },
   "easter_egg_complate": {
-    "tip": ""
+    "tip": "クリア進捗"
   },
   "easter_egg_tips": {
-    "tip": ""
+    "tip": "隠し要素を集めて報酬を手に入れよう"
   },
   "eatgame_tips": {
     "tip": [
@@ -9478,6 +9585,9 @@
   "exchange_code_error_20": {
     "tip": "シリアルコードが存在しません"
   },
+  "exchange_code_outside_valid_period": {
+    "tip": "このシリアルコードは$1から$2まで利用可能です"
+  },
   "exchange_code_skin": {
     "tip": "<color=#FF4A45>当該着せ替えを所持しているため、ダイヤに自動変換されます</color>"
   },
@@ -9853,6 +9963,15 @@
   },
   "flagship_display_mode_3": {
     "tip": "全て表示"
+  },
+  "flagship_display_mode_cg_1": {
+    "tip": "紀念を非表示 "
+  },
+  "flagship_display_mode_cg_2": {
+    "tip": "紀念のみ表示"
+  },
+  "flagship_display_mode_cg_3": {
+    "tip": "両方表示"
   },
   "flagship_educate_slot_lock_tip": {
     "tip": "<color=#39bfff>「TB育成」</color>の任意のチュートリアルクリア後に機能が開放されます"
@@ -18184,6 +18303,9 @@
   "keep_fate_tip": {
     "tip": "<color=#92fc63>竜骨編纂</color>用の強化ユニットを除く"
   },
+  "kongxiang_activity_end_prompt": {
+    "tip": "着せ替え「空想のシンデレラ」入手済み"
+  },
   "l2d_32xbanned_warning": {
     "tip": "現在の端末環境ではL2Dコンテンツを正常に表示できません"
   },
@@ -22223,6 +22345,18 @@
   },
   "npc_strength_tip": {
     "tip": "イベント終了時「正式加入」していないキャラは母港からいなくなります。※強化・限界突破に使用したアイテムは返還されません。続けますか？"
+  },
+  "npc_time_over": {
+    "tip": "秘書艦枠に設定されている$1（仮加入）は正式加入期限が過ぎたため、\n秘書艦枠から外されました"
+  },
+  "npc_time_over_and_replace": {
+    "tip": "秘書艦枠に設定されている$1（仮加入）は正式加入期限が過ぎたため、\n$2に変更されました"
+  },
+  "npc_time_skip_btn_txt": {
+    "tip": "イベント"
+  },
+  "npc_time_tip": {
+    "tip": "仮加入キャラが秘書艦枠に設定されています\n正式加入期限は$1日後までとなります"
   },
   "npc_upgrade_max_level": {
     "tip": "「正式加入」していないコラボキャラは認識覚醒を行えません"

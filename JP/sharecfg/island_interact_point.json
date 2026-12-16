@@ -657,6 +657,25 @@
       38
     ]
   },
+  "34": {
+    "allow_ship_interact": 1,
+    "attach": "pre_item_05_50385(Clone)",
+    "bt": "island/nodecanvas/agora/agora_common",
+    "id": 34,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "param": [
+      []
+    ],
+    "player_parent_path": "",
+    "slot_cnt": 1,
+    "timeline": [
+      39
+    ]
+  },
   "all": [
     1,
     2,
@@ -690,6 +709,7 @@
     30,
     31,
     32,
-    33
+    33,
+    34
   ]
 }
