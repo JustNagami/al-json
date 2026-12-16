@@ -5,6 +5,7 @@
     "extra_reward": "",
     "id": 1,
     "re_activity_id": 2,
+    "task_reward": "",
     "type": 1
   },
   "2": {
@@ -13,6 +14,7 @@
     "extra_reward": "",
     "id": 2,
     "re_activity_id": 3,
+    "task_reward": "",
     "type": 1
   },
   "3": {
@@ -21,6 +23,7 @@
     "extra_reward": "",
     "id": 3,
     "re_activity_id": 4,
+    "task_reward": "",
     "type": 1
   },
   "4": {
@@ -29,6 +32,7 @@
     "extra_reward": "",
     "id": 4,
     "re_activity_id": 5,
+    "task_reward": "",
     "type": 1
   },
   "5": {
@@ -37,6 +41,7 @@
     "extra_reward": "",
     "id": 5,
     "re_activity_id": 6,
+    "task_reward": "",
     "type": 1
   },
   "6": {
@@ -45,6 +50,7 @@
     "extra_reward": "",
     "id": 6,
     "re_activity_id": 7,
+    "task_reward": "",
     "type": 1
   },
   "7": {
@@ -53,6 +59,7 @@
     "extra_reward": "",
     "id": 7,
     "re_activity_id": 8,
+    "task_reward": "",
     "type": 1
   },
   "8": {
@@ -61,47 +68,32 @@
     "extra_reward": "",
     "id": 8,
     "re_activity_id": 9,
+    "task_reward": "",
     "type": 1
   },
   "9": {
-    "active_teamplate_id": 51410,
-    "banner": 4,
-    "extra_reward": "",
-    "id": 9,
-    "re_activity_id": 0,
-    "type": 1
-  },
-  "11": {
-    "active_teamplate_id": 51695,
+    "active_teamplate_id": 51225,
     "banner": 4,
     "extra_reward": [
+      [
+        5,
+        356,
+        1
+      ],
       [
         9,
         3101,
         1
       ]
     ],
-    "id": 11,
+    "id": 9,
     "re_activity_id": 0,
-    "type": 1
-  },
-  "12": {
-    "active_teamplate_id": 51698,
-    "banner": 5,
-    "extra_reward": [
-      [
-        14,
-        345,
-        1
-      ]
-    ],
-    "id": 12,
-    "re_activity_id": 0,
+    "task_reward": "",
     "type": 1
   },
   "14": {
     "active_teamplate_id": 7307,
-    "banner": 3,
+    "banner": 302,
     "extra_reward": [
       [
         14,
@@ -131,20 +123,19 @@
     ],
     "id": 14,
     "re_activity_id": 0,
+    "task_reward": "",
     "type": 1
   },
   "15": {
     "active_teamplate_id": 50680,
     "banner": 301,
-    "extra_reward": [
-      [
-        2,
-        80403,
-        1
-      ]
-    ],
+    "extra_reward": "",
     "id": 15,
     "re_activity_id": 0,
+    "task_reward": [
+      29080,
+      29087
+    ],
     "type": 1
   },
   "all": [
@@ -157,8 +148,6 @@
     7,
     8,
     9,
-    11,
-    12,
     14,
     15
   ]

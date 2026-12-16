@@ -97806,6 +97806,64 @@
     "damage": 55,
     "id": 61862
   },
+  "61881": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 360,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82473,
+      82474
+    ],
+    "bullet_ID": [
+      161288,
+      161288
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 30,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 61881,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 150,
+    "recover_time": 0.5,
+    "reload_max": 400,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 2
+  },
+  "61882": {
+    "barrage_ID": [
+      82475,
+      82476
+    ],
+    "base": 61881,
+    "bullet_ID": [
+      161288,
+      161288
+    ],
+    "damage": 45,
+    "id": 61882
+  },
   "61891": {
     "action_index": "attack",
     "aim_type": 0,
@@ -237643,6 +237701,468 @@
     "damage": 220,
     "id": 161950
   },
+  "161951": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 360,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82472
+    ],
+    "bullet_ID": [
+      161286
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 149,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 161951,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 150,
+    "recover_time": 0,
+    "reload_max": 400,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "161952": {
+    "base": 161951,
+    "damage": 169,
+    "id": 161952
+  },
+  "161953": {
+    "base": 161951,
+    "damage": 188,
+    "id": 161953
+  },
+  "161954": {
+    "base": 161951,
+    "damage": 208,
+    "id": 161954
+  },
+  "161955": {
+    "base": 161951,
+    "damage": 227,
+    "id": 161955
+  },
+  "161956": {
+    "base": 161951,
+    "damage": 247,
+    "id": 161956
+  },
+  "161957": {
+    "base": 161951,
+    "damage": 266,
+    "id": 161957
+  },
+  "161958": {
+    "base": 161951,
+    "damage": 286,
+    "id": 161958
+  },
+  "161959": {
+    "base": 161951,
+    "damage": 305,
+    "id": 161959
+  },
+  "161960": {
+    "base": 161951,
+    "damage": 325,
+    "id": 161960
+  },
+  "161961": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 360,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82477,
+      82478
+    ],
+    "bullet_ID": [
+      161289,
+      161289
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 20,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CAFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 161961,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 150,
+    "recover_time": 0.5,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "161962": {
+    "base": 161961,
+    "damage": 24,
+    "id": 161962
+  },
+  "161963": {
+    "base": 161961,
+    "damage": 28,
+    "id": 161963
+  },
+  "161964": {
+    "base": 161961,
+    "damage": 32,
+    "id": 161964
+  },
+  "161965": {
+    "base": 161961,
+    "damage": 40,
+    "id": 161965
+  },
+  "161966": {
+    "base": 161961,
+    "damage": 48,
+    "id": 161966
+  },
+  "161967": {
+    "base": 161961,
+    "damage": 56,
+    "id": 161967
+  },
+  "161968": {
+    "base": 161961,
+    "damage": 64,
+    "id": 161968
+  },
+  "161969": {
+    "base": 161961,
+    "damage": 72,
+    "id": 161969
+  },
+  "161970": {
+    "base": 161961,
+    "damage": 80,
+    "id": 161970
+  },
+  "161971": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 360,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82479,
+      82480,
+      82481,
+      82482,
+      82483,
+      82484
+    ],
+    "bullet_ID": [
+      161290,
+      161290,
+      161291,
+      161291,
+      161292,
+      161292
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 20,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CAFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 161971,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 90,
+    "recover_time": 0.5,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "161972": {
+    "base": 161971,
+    "damage": 23,
+    "id": 161972
+  },
+  "161973": {
+    "base": 161971,
+    "damage": 26,
+    "id": 161973
+  },
+  "161974": {
+    "base": 161971,
+    "damage": 28,
+    "id": 161974
+  },
+  "161975": {
+    "base": 161971,
+    "damage": 31,
+    "id": 161975
+  },
+  "161976": {
+    "base": 161971,
+    "damage": 34,
+    "id": 161976
+  },
+  "161977": {
+    "base": 161971,
+    "damage": 36,
+    "id": 161977
+  },
+  "161978": {
+    "base": 161971,
+    "damage": 39,
+    "id": 161978
+  },
+  "161979": {
+    "base": 161971,
+    "damage": 42,
+    "id": 161979
+  },
+  "161980": {
+    "base": 161971,
+    "damage": 45,
+    "id": 161980
+  },
+  "161981": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 120,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82485,
+      82486,
+      82487,
+      82488,
+      82489,
+      82490
+    ],
+    "bullet_ID": [
+      161293,
+      161294,
+      161295,
+      161293,
+      161294,
+      161295
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 20,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-main",
+    "id": 161981,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 90,
+    "recover_time": 0.5,
+    "reload_max": 500,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "161982": {
+    "base": 161981,
+    "damage": 23,
+    "id": 161982
+  },
+  "161983": {
+    "base": 161981,
+    "damage": 26,
+    "id": 161983
+  },
+  "161984": {
+    "base": 161981,
+    "damage": 28,
+    "id": 161984
+  },
+  "161985": {
+    "base": 161981,
+    "damage": 31,
+    "id": 161985
+  },
+  "161986": {
+    "base": 161981,
+    "damage": 34,
+    "id": 161986
+  },
+  "161987": {
+    "base": 161981,
+    "damage": 36,
+    "id": 161987
+  },
+  "161988": {
+    "base": 161981,
+    "damage": 39,
+    "id": 161988
+  },
+  "161989": {
+    "base": 161981,
+    "damage": 42,
+    "id": 161989
+  },
+  "161990": {
+    "base": 161981,
+    "damage": 45,
+    "id": 161990
+  },
+  "161991": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 120,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82491
+    ],
+    "bullet_ID": [
+      161296
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 138,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 161991,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 90,
+    "recover_time": 0.5,
+    "reload_max": 500,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "161992": {
+    "base": 161991,
+    "damage": 156,
+    "id": 161992
+  },
+  "161993": {
+    "base": 161991,
+    "damage": 174,
+    "id": 161993
+  },
+  "161994": {
+    "base": 161991,
+    "damage": 192,
+    "id": 161994
+  },
+  "161995": {
+    "base": 161991,
+    "damage": 210,
+    "id": 161995
+  },
+  "161996": {
+    "base": 161991,
+    "damage": 228,
+    "id": 161996
+  },
+  "161997": {
+    "base": 161991,
+    "damage": 246,
+    "id": 161997
+  },
+  "161998": {
+    "base": 161991,
+    "damage": 264,
+    "id": 161998
+  },
+  "161999": {
+    "base": 161991,
+    "damage": 282,
+    "id": 161999
+  },
+  "162000": {
+    "base": 161991,
+    "damage": 300,
+    "id": 162000
+  },
   "162001": {
     "action_index": "attack",
     "aim_type": 0,
@@ -308202,6 +308722,64 @@
     "damage": 20,
     "id": 171202
   },
+  "171211": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 360,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82473,
+      82474
+    ],
+    "bullet_ID": [
+      161287,
+      161287
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 30,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 171211,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 150,
+    "recover_time": 0.5,
+    "reload_max": 400,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 2
+  },
+  "171212": {
+    "barrage_ID": [
+      82475,
+      82476
+    ],
+    "base": 171211,
+    "bullet_ID": [
+      161287,
+      161287
+    ],
+    "damage": 45,
+    "id": 171212
+  },
   "171221": {
     "action_index": "attack",
     "aim_type": 1,
@@ -308301,6 +308879,112 @@
     "base": 171223,
     "damage": 100,
     "id": 171224
+  },
+  "171231": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 360,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      168436,
+      168437,
+      168438,
+      168439,
+      168440,
+      168441
+    ],
+    "bullet_ID": [
+      185109,
+      185109,
+      185108,
+      185108,
+      185107,
+      185107
+    ],
+    "charge_param": "",
+    "corrected": 125,
+    "damage": 12,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 3,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 171231,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 90,
+    "recover_time": 0.5,
+    "reload_max": 600,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "171232": {
+    "base": 171231,
+    "damage": 18,
+    "id": 171232
+  },
+  "171233": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 120,
+    "attack_attribute": 2,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      168442
+    ],
+    "bullet_ID": [
+      185110
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 100,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CAFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-main",
+    "id": 171233,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 90,
+    "recover_time": 0.5,
+    "reload_max": 400,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 3
+  },
+  "171234": {
+    "base": 171233,
+    "damage": 120,
+    "id": 171234
   },
   "180000": {
     "action_index": "attack",
@@ -328141,6 +328825,1234 @@
     "base": 185041,
     "damage": 35,
     "id": 185050
+  },
+  "185061": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 50,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82492,
+      82493
+    ],
+    "bullet_ID": [
+      171224,
+      171225
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 100,
+    "effect_move": 0,
+    "expose": 10,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-356mm",
+    "id": 185061,
+    "initial_over_heat": 1,
+    "min_range": 25,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": {
+      "alertTime": 1,
+      "fx": "jineng",
+      "isBound": true,
+      "time": 0.5
+    },
+    "queue": 1,
+    "range": 200,
+    "recover_time": 0,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 302,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "185062": {
+    "base": 185061,
+    "damage": 105,
+    "id": 185062
+  },
+  "185063": {
+    "base": 185061,
+    "damage": 110,
+    "id": 185063
+  },
+  "185064": {
+    "base": 185061,
+    "damage": 115,
+    "id": 185064
+  },
+  "185065": {
+    "base": 185061,
+    "damage": 120,
+    "id": 185065
+  },
+  "185066": {
+    "base": 185061,
+    "damage": 125,
+    "id": 185066
+  },
+  "185067": {
+    "base": 185061,
+    "damage": 130,
+    "id": 185067
+  },
+  "185068": {
+    "base": 185061,
+    "damage": 135,
+    "id": 185068
+  },
+  "185069": {
+    "base": 185061,
+    "damage": 140,
+    "id": 185069
+  },
+  "185070": {
+    "base": 185061,
+    "damage": 145,
+    "id": 185070
+  },
+  "185071": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 120,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82494,
+      82495
+    ],
+    "bullet_ID": [
+      171226,
+      171226
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 10,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CLFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 185071,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 95,
+    "recover_time": 0.5,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "185072": {
+    "base": 185071,
+    "damage": 11,
+    "id": 185072
+  },
+  "185073": {
+    "base": 185071,
+    "damage": 12,
+    "id": 185073
+  },
+  "185074": {
+    "base": 185071,
+    "damage": 13,
+    "id": 185074
+  },
+  "185075": {
+    "base": 185071,
+    "damage": 14,
+    "id": 185075
+  },
+  "185076": {
+    "base": 185071,
+    "damage": 15,
+    "id": 185076
+  },
+  "185077": {
+    "base": 185071,
+    "damage": 16,
+    "id": 185077
+  },
+  "185078": {
+    "base": 185071,
+    "damage": 17,
+    "id": 185078
+  },
+  "185079": {
+    "base": 185071,
+    "damage": 18,
+    "id": 185079
+  },
+  "185080": {
+    "base": 185071,
+    "damage": 20,
+    "id": 185080
+  },
+  "185081": {
+    "action_index": "",
+    "aim_type": 1,
+    "angle": 16,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 16,
+    "barrage_ID": [
+      82496
+    ],
+    "bullet_ID": [
+      168421
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 75,
+    "effect_move": 0,
+    "expose": 10,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185081,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 105,
+    "recover_time": 0,
+    "reload_max": 9500,
+    "search_condition": [
+      1
+    ],
+    "search_type": 2,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 2
+  },
+  "185082": {
+    "base": 185081,
+    "bullet_ID": [
+      168422
+    ],
+    "damage": 80,
+    "id": 185082
+  },
+  "185083": {
+    "base": 185081,
+    "bullet_ID": [
+      168423
+    ],
+    "damage": 85,
+    "id": 185083
+  },
+  "185084": {
+    "base": 185081,
+    "bullet_ID": [
+      168424
+    ],
+    "damage": 90,
+    "id": 185084
+  },
+  "185085": {
+    "base": 185081,
+    "bullet_ID": [
+      168425
+    ],
+    "damage": 100,
+    "id": 185085
+  },
+  "185086": {
+    "base": 185081,
+    "bullet_ID": [
+      168426
+    ],
+    "damage": 110,
+    "id": 185086
+  },
+  "185087": {
+    "base": 185081,
+    "bullet_ID": [
+      168427
+    ],
+    "damage": 120,
+    "id": 185087
+  },
+  "185088": {
+    "base": 185081,
+    "bullet_ID": [
+      168428
+    ],
+    "damage": 130,
+    "id": 185088
+  },
+  "185089": {
+    "base": 185081,
+    "bullet_ID": [
+      168429
+    ],
+    "damage": 140,
+    "id": 185089
+  },
+  "185090": {
+    "base": 185081,
+    "bullet_ID": [
+      168430
+    ],
+    "damage": 150,
+    "id": 185090
+  },
+  "185091": {
+    "action_index": "",
+    "aim_type": 1,
+    "angle": 16,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 16,
+    "barrage_ID": [
+      82496
+    ],
+    "bullet_ID": [
+      168431
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 45,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185091,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 105,
+    "recover_time": 0,
+    "reload_max": 9500,
+    "search_condition": [
+      1
+    ],
+    "search_type": 2,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 2
+  },
+  "185092": {
+    "base": 185091,
+    "damage": 50,
+    "id": 185092
+  },
+  "185093": {
+    "base": 185091,
+    "damage": 55,
+    "id": 185093
+  },
+  "185094": {
+    "base": 185091,
+    "damage": 60,
+    "id": 185094
+  },
+  "185095": {
+    "base": 185091,
+    "damage": 70,
+    "id": 185095
+  },
+  "185096": {
+    "base": 185091,
+    "damage": 80,
+    "id": 185096
+  },
+  "185097": {
+    "base": 185091,
+    "damage": 90,
+    "id": 185097
+  },
+  "185098": {
+    "base": 185091,
+    "damage": 100,
+    "id": 185098
+  },
+  "185099": {
+    "base": 185091,
+    "damage": 110,
+    "id": 185099
+  },
+  "185100": {
+    "base": 185091,
+    "damage": 120,
+    "id": 185100
+  },
+  "185101": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 360,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      1
+    ],
+    "bullet_ID": [
+      185101
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 70,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185101,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 200,
+    "recover_time": 0,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "185102": {
+    "base": 185101,
+    "damage": 71,
+    "id": 185102
+  },
+  "185103": {
+    "base": 185101,
+    "damage": 72,
+    "id": 185103
+  },
+  "185104": {
+    "base": 185101,
+    "damage": 73,
+    "id": 185104
+  },
+  "185105": {
+    "base": 185101,
+    "damage": 74,
+    "id": 185105
+  },
+  "185106": {
+    "base": 185101,
+    "damage": 75,
+    "id": 185106
+  },
+  "185107": {
+    "base": 185101,
+    "damage": 76,
+    "id": 185107
+  },
+  "185108": {
+    "base": 185101,
+    "damage": 77,
+    "id": 185108
+  },
+  "185109": {
+    "base": 185101,
+    "damage": 78,
+    "id": 185109
+  },
+  "185110": {
+    "base": 185101,
+    "damage": 80,
+    "id": 185110
+  },
+  "185111": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 120,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      168432
+    ],
+    "bullet_ID": [
+      185102
+    ],
+    "charge_param": "",
+    "corrected": 125,
+    "damage": 20,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185111,
+    "initial_over_heat": 1,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 100,
+    "recover_time": 0,
+    "reload_max": 500,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 2
+  },
+  "185112": {
+    "base": 185111,
+    "damage": 21,
+    "id": 185112
+  },
+  "185113": {
+    "base": 185111,
+    "damage": 22,
+    "id": 185113
+  },
+  "185114": {
+    "base": 185111,
+    "damage": 23,
+    "id": 185114
+  },
+  "185115": {
+    "base": 185111,
+    "damage": 24,
+    "id": 185115
+  },
+  "185116": {
+    "base": 185111,
+    "damage": 25,
+    "id": 185116
+  },
+  "185117": {
+    "base": 185111,
+    "damage": 26,
+    "id": 185117
+  },
+  "185118": {
+    "base": 185111,
+    "damage": 27,
+    "id": 185118
+  },
+  "185119": {
+    "base": 185111,
+    "damage": 28,
+    "id": 185119
+  },
+  "185120": {
+    "base": 185111,
+    "damage": 30,
+    "id": 185120
+  },
+  "185121": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 60,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      168434
+    ],
+    "bullet_ID": [
+      185103
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 70,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CAFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-main",
+    "id": 185121,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": {
+      "alertTime": 1,
+      "fx": "jineng",
+      "isBound": true,
+      "time": 0.5
+    },
+    "queue": 1,
+    "range": 70,
+    "recover_time": 0,
+    "reload_max": 3000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 19
+  },
+  "185122": {
+    "base": 185121,
+    "damage": 71,
+    "id": 185122
+  },
+  "185123": {
+    "base": 185121,
+    "damage": 72,
+    "id": 185123
+  },
+  "185124": {
+    "base": 185121,
+    "damage": 73,
+    "id": 185124
+  },
+  "185125": {
+    "base": 185121,
+    "damage": 74,
+    "id": 185125
+  },
+  "185126": {
+    "base": 185121,
+    "damage": 75,
+    "id": 185126
+  },
+  "185127": {
+    "base": 185121,
+    "damage": 76,
+    "id": 185127
+  },
+  "185128": {
+    "base": 185121,
+    "damage": 77,
+    "id": 185128
+  },
+  "185129": {
+    "base": 185121,
+    "damage": 78,
+    "id": 185129
+  },
+  "185130": {
+    "base": 185121,
+    "damage": 80,
+    "id": 185130
+  },
+  "185131": {
+    "action_index": "",
+    "aim_type": 1,
+    "angle": 16,
+    "attack_attribute": 2,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 16,
+    "barrage_ID": [
+      1,
+      1
+    ],
+    "bullet_ID": [
+      185104,
+      185105
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 50,
+    "effect_move": 0,
+    "expose": 2,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-main",
+    "id": 185131,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 500,
+    "recover_time": 0,
+    "reload_max": 9500,
+    "search_condition": [
+      1
+    ],
+    "search_type": 2,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 2
+  },
+  "185132": {
+    "base": 185131,
+    "damage": 51,
+    "id": 185132
+  },
+  "185133": {
+    "base": 185131,
+    "damage": 52,
+    "id": 185133
+  },
+  "185134": {
+    "base": 185131,
+    "damage": 53,
+    "id": 185134
+  },
+  "185135": {
+    "base": 185131,
+    "damage": 54,
+    "id": 185135
+  },
+  "185136": {
+    "base": 185131,
+    "damage": 55,
+    "id": 185136
+  },
+  "185137": {
+    "base": 185131,
+    "damage": 56,
+    "id": 185137
+  },
+  "185138": {
+    "base": 185131,
+    "damage": 57,
+    "id": 185138
+  },
+  "185139": {
+    "base": 185131,
+    "damage": 58,
+    "id": 185139
+  },
+  "185140": {
+    "base": 185131,
+    "damage": 60,
+    "id": 185140
+  },
+  "185141": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "angle": 90,
+    "attack_attribute": 0,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      1500
+    ],
+    "bullet_ID": [
+      185141
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 1,
+    "effect_move": 1,
+    "expose": 5,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-main",
+    "id": 185141,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 90,
+    "recover_time": 0.5,
+    "reload_max": 2344,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "plane",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 10
+  },
+  "185142": {
+    "base": 185141,
+    "bullet_ID": [
+      185142
+    ],
+    "id": 185142,
+    "reload_max": 2308
+  },
+  "185143": {
+    "base": 185141,
+    "bullet_ID": [
+      185143
+    ],
+    "id": 185143,
+    "reload_max": 2272
+  },
+  "185144": {
+    "base": 185141,
+    "bullet_ID": [
+      185144
+    ],
+    "id": 185144,
+    "reload_max": 2236
+  },
+  "185145": {
+    "base": 185141,
+    "bullet_ID": [
+      185145
+    ],
+    "id": 185145,
+    "reload_max": 2200
+  },
+  "185146": {
+    "base": 185141,
+    "bullet_ID": [
+      185146
+    ],
+    "id": 185146,
+    "reload_max": 2164
+  },
+  "185147": {
+    "barrage_ID": [
+      1501
+    ],
+    "base": 185141,
+    "bullet_ID": [
+      185147
+    ],
+    "id": 185147,
+    "reload_max": 2128
+  },
+  "185148": {
+    "barrage_ID": [
+      1501
+    ],
+    "base": 185141,
+    "bullet_ID": [
+      185148
+    ],
+    "id": 185148,
+    "reload_max": 2092
+  },
+  "185149": {
+    "barrage_ID": [
+      1501
+    ],
+    "base": 185141,
+    "bullet_ID": [
+      185149
+    ],
+    "id": 185149,
+    "reload_max": 2056
+  },
+  "185150": {
+    "barrage_ID": [
+      1501
+    ],
+    "base": 185141,
+    "bullet_ID": [
+      185150
+    ],
+    "id": 185150,
+    "reload_max": 2020
+  },
+  "185151": {
+    "action_index": "",
+    "aim_type": 1,
+    "angle": 45,
+    "attack_attribute": 4,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": -10,
+    "barrage_ID": [
+      168435
+    ],
+    "bullet_ID": [
+      185106
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 100,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185151,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 80,
+    "recover_time": 0,
+    "reload_max": 9500,
+    "search_condition": [
+      1
+    ],
+    "search_type": 2,
+    "shakescreen": 0,
+    "spawn_bound": "torpedo",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 3
+  },
+  "185152": {
+    "base": 185151,
+    "damage": 105,
+    "id": 185152
+  },
+  "185153": {
+    "base": 185151,
+    "damage": 110,
+    "id": 185153
+  },
+  "185154": {
+    "base": 185151,
+    "damage": 115,
+    "id": 185154
+  },
+  "185155": {
+    "base": 185151,
+    "damage": 120,
+    "id": 185155
+  },
+  "185156": {
+    "base": 185151,
+    "damage": 125,
+    "id": 185156
+  },
+  "185157": {
+    "base": 185151,
+    "damage": 130,
+    "id": 185157
+  },
+  "185158": {
+    "base": 185151,
+    "damage": 135,
+    "id": 185158
+  },
+  "185159": {
+    "base": 185151,
+    "damage": 140,
+    "id": 185159
+  },
+  "185160": {
+    "base": 185151,
+    "damage": 150,
+    "id": 185160
+  },
+  "185161": {
+    "action_index": "",
+    "aim_type": 1,
+    "angle": 22,
+    "attack_attribute": 4,
+    "attack_attribute_ratio": 80,
+    "auto_aftercast": 0,
+    "axis_angle": 22,
+    "barrage_ID": [
+      2121
+    ],
+    "bullet_ID": [
+      2122
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 100,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185161,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 500,
+    "recover_time": 0,
+    "reload_max": 10000,
+    "search_condition": [
+      1
+    ],
+    "search_type": 2,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 1,
+    "torpedo_ammo": 0,
+    "type": 2
+  },
+  "185162": {
+    "base": 185161,
+    "damage": 105,
+    "id": 185162
+  },
+  "185163": {
+    "base": 185161,
+    "damage": 110,
+    "id": 185163
+  },
+  "185164": {
+    "base": 185161,
+    "damage": 115,
+    "id": 185164
+  },
+  "185165": {
+    "base": 185161,
+    "damage": 120,
+    "id": 185165
+  },
+  "185166": {
+    "base": 185161,
+    "damage": 125,
+    "id": 185166
+  },
+  "185167": {
+    "base": 185161,
+    "damage": 130,
+    "id": 185167
+  },
+  "185168": {
+    "base": 185161,
+    "damage": 135,
+    "id": 185168
+  },
+  "185169": {
+    "base": 185161,
+    "damage": 140,
+    "id": 185169
+  },
+  "185170": {
+    "base": 185161,
+    "damage": 150,
+    "id": 185170
+  },
+  "185171": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "angle": 120,
+    "attack_attribute": 1,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82497,
+      82498
+    ],
+    "bullet_ID": [
+      168434,
+      168434
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 9,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "CAFire",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "battle/cannon-155mm",
+    "id": 185171,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 80,
+    "recover_time": 0.5,
+    "reload_max": 400,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "cannon",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 1
+  },
+  "185172": {
+    "base": 185171,
+    "damage": 10,
+    "id": 185172
+  },
+  "185173": {
+    "base": 185171,
+    "damage": 11,
+    "id": 185173
+  },
+  "185174": {
+    "base": 185171,
+    "damage": 12,
+    "id": 185174
+  },
+  "185175": {
+    "base": 185171,
+    "damage": 14,
+    "id": 185175
+  },
+  "185176": {
+    "base": 185171,
+    "damage": 17,
+    "id": 185176
+  },
+  "185177": {
+    "base": 185171,
+    "damage": 20,
+    "id": 185177
+  },
+  "185178": {
+    "base": 185171,
+    "damage": 23,
+    "id": 185178
+  },
+  "185179": {
+    "base": 185171,
+    "damage": 26,
+    "id": 185179
+  },
+  "185180": {
+    "base": 185171,
+    "damage": 30,
+    "id": 185180
+  },
+  "185181": {
+    "action_index": "",
+    "aim_type": 0,
+    "angle": 120,
+    "attack_attribute": 2,
+    "attack_attribute_ratio": 100,
+    "auto_aftercast": 0,
+    "axis_angle": 0,
+    "barrage_ID": [
+      82499
+    ],
+    "bullet_ID": [
+      168435
+    ],
+    "charge_param": "",
+    "corrected": 100,
+    "damage": 55,
+    "effect_move": 0,
+    "expose": 0,
+    "fire_fx": "",
+    "fire_fx_loop_type": 1,
+    "fire_sfx": "",
+    "id": 185181,
+    "initial_over_heat": 0,
+    "min_range": 0,
+    "oxy_type": [
+      1
+    ],
+    "precast_param": [],
+    "queue": 1,
+    "range": 80,
+    "recover_time": 0.5,
+    "reload_max": 400,
+    "search_condition": [
+      1
+    ],
+    "search_type": 1,
+    "shakescreen": 0,
+    "spawn_bound": "torpedo",
+    "suppress": 0,
+    "torpedo_ammo": 0,
+    "type": 3
+  },
+  "185182": {
+    "base": 185181,
+    "damage": 60,
+    "id": 185182
+  },
+  "185183": {
+    "base": 185181,
+    "damage": 65,
+    "id": 185183
+  },
+  "185184": {
+    "base": 185181,
+    "damage": 70,
+    "id": 185184
+  },
+  "185185": {
+    "base": 185181,
+    "damage": 75,
+    "id": 185185
+  },
+  "185186": {
+    "base": 185181,
+    "damage": 80,
+    "id": 185186
+  },
+  "185187": {
+    "base": 185181,
+    "damage": 90,
+    "id": 185187
+  },
+  "185188": {
+    "base": 185181,
+    "damage": 100,
+    "id": 185188
+  },
+  "185189": {
+    "base": 185181,
+    "damage": 110,
+    "id": 185189
+  },
+  "185190": {
+    "base": 185181,
+    "damage": 120,
+    "id": 185190
   },
   "190000": {
     "action_index": "",
@@ -1220406,6 +1222318,3330 @@
     "reload_max": 6000,
     "suppress": 0
   },
+  "3460001": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460001
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275001
+    ],
+    "damage": 6,
+    "id": 3460001,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3460002": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460002,
+      3460003
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275008,
+      3275019
+    ],
+    "damage": 6,
+    "id": 3460002,
+    "queue": 1,
+    "reload_max": 900,
+    "suppress": 0
+  },
+  "3460003": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460004,
+      3460005
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275055,
+      3275055
+    ],
+    "damage": 6,
+    "id": 3460003,
+    "initial_over_heat": 1,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 0
+  },
+  "3460004": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460006
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275059
+    ],
+    "damage": 8,
+    "id": 3460004,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 2,
+    "reload_max": 750,
+    "suppress": 1,
+    "type": 19
+  },
+  "3460101": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460107,
+      3460108,
+      3460109,
+      3460110,
+      3460111,
+      3460112
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240101,
+      3240101,
+      3240101,
+      3240101,
+      3240101,
+      3240101
+    ],
+    "damage": 6,
+    "id": 3460101,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3460102": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460103,
+      3460104,
+      3460105,
+      3460106
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240102,
+      3240103,
+      3240102,
+      3240103
+    ],
+    "damage": 6,
+    "id": 3460102,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3460103": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3240104,
+      3240105
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240104,
+      3240105
+    ],
+    "damage": 6,
+    "id": 3460103,
+    "queue": 2,
+    "reload_max": 1500,
+    "suppress": 0
+  },
+  "3460104": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3240106,
+      3240107
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3460103,
+      3460103
+    ],
+    "damage": 16,
+    "id": 3460104,
+    "initial_over_heat": 1,
+    "queue": 3,
+    "reload_max": 600,
+    "suppress": 1
+  },
+  "3460105": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460101,
+      3460102
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460101,
+      3460102
+    ],
+    "damage": 6,
+    "id": 3460105,
+    "queue": 4,
+    "reload_max": 750,
+    "suppress": 0
+  },
+  "3460201": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460201
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460201
+    ],
+    "damage": 6,
+    "id": 3460201,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3460202": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460203,
+      3460204
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460204,
+      3460204
+    ],
+    "damage": 6,
+    "id": 3460202,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3460203": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460205,
+      3460206
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460206,
+      3460206
+    ],
+    "damage": 6,
+    "id": 3460203,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3460204": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460208,
+      3460209
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3460210,
+      3460210
+    ],
+    "damage": 16,
+    "id": 3460204,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3460205": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460210,
+      3460211,
+      3460212,
+      3460213,
+      3460214,
+      3460215
+    ],
+    "base": 1003,
+    "bullet_ID": [
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012
+    ],
+    "damage": 3,
+    "id": 3460205,
+    "queue": 3,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3461001": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461001,
+      3461002
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461001,
+      3461001
+    ],
+    "damage": 8,
+    "id": 3461001,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3461002": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461003,
+      3461004,
+      3461005,
+      3461006
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461008,
+      3461009,
+      3461006,
+      3461007
+    ],
+    "damage": 8,
+    "id": 3461002,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3461003": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3461008,
+      3461009,
+      3461010,
+      3461011,
+      3461012,
+      3461013
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461010,
+      3461011,
+      3461012,
+      3461013,
+      3461012,
+      3461013
+    ],
+    "damage": 8,
+    "id": 3461003,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3461004": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461014,
+      3461016
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461014,
+      3461016
+    ],
+    "damage": 8,
+    "id": 3461004,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3461005": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461017,
+      3461018,
+      3461019,
+      3461020
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461017,
+      3461020,
+      3461017,
+      3461020
+    ],
+    "damage": 8,
+    "id": 3461005,
+    "queue": 3,
+    "reload_max": 450,
+    "suppress": 1
+  },
+  "3461101": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3241001
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241001
+    ],
+    "damage": 10,
+    "id": 3461101,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 5,
+    "range": 120,
+    "reload_max": 1000,
+    "suppress": 1,
+    "type": 19
+  },
+  "3461102": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3241002
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241002
+    ],
+    "damage": 18,
+    "id": 3461102,
+    "min_range": 85,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 5,
+    "range": 150,
+    "reload_max": 1200,
+    "suppress": 1,
+    "type": 19
+  },
+  "3461103": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461101,
+      3461102,
+      3461103
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461101,
+      3461101,
+      3461101
+    ],
+    "damage": 8,
+    "id": 3461103,
+    "queue": 1,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3461104": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3461105,
+      3461106
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461103,
+      3461104
+    ],
+    "damage": 8,
+    "id": 3461104,
+    "queue": 2,
+    "range": 120,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3461105": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3241013,
+      3241014
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461107,
+      3461107
+    ],
+    "damage": 8,
+    "id": 3461105,
+    "queue": 1,
+    "range": 120,
+    "reload_max": 300,
+    "suppress": 0
+  },
+  "3461106": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3241015
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241008
+    ],
+    "damage": 8,
+    "id": 3461106,
+    "queue": 2,
+    "range": 120,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3461201": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3464001,
+      3464002,
+      3464003
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3464005,
+      3464006,
+      3464006
+    ],
+    "damage": 8,
+    "id": 3461201,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3461202": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3464004,
+      3464005
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464007,
+      3464007
+    ],
+    "damage": 8,
+    "id": 3461202,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3461203": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464014
+    ],
+    "damage": 8,
+    "id": 3461203,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3461204": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3464018
+    ],
+    "damage": 8,
+    "id": 3461204,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3461205": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3464022,
+      3464022
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464032,
+      3464033
+    ],
+    "damage": 8,
+    "id": 3461205,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3461206": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3359420,
+      3359422,
+      3464020,
+      3464021
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464025,
+      3464027,
+      3464029,
+      3464031
+    ],
+    "damage": 8,
+    "id": 3461206,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3462001": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460001
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275001
+    ],
+    "damage": 10,
+    "id": 3462001,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3462002": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460002,
+      3460003
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275008,
+      3275019
+    ],
+    "damage": 10,
+    "id": 3462002,
+    "queue": 1,
+    "reload_max": 900,
+    "suppress": 0
+  },
+  "3462003": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460004,
+      3460005
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275055,
+      3275055
+    ],
+    "damage": 10,
+    "id": 3462003,
+    "initial_over_heat": 1,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 0
+  },
+  "3462004": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460006
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3275059
+    ],
+    "damage": 12,
+    "id": 3462004,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 2,
+    "reload_max": 750,
+    "suppress": 1,
+    "type": 19
+  },
+  "3462101": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460107,
+      3460108,
+      3460109,
+      3460110,
+      3460111,
+      3460112
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240101,
+      3240101,
+      3240101,
+      3240101,
+      3240101,
+      3240101
+    ],
+    "damage": 10,
+    "id": 3462101,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3462102": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460103,
+      3460104,
+      3460105,
+      3460106
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240102,
+      3240103,
+      3240102,
+      3240103
+    ],
+    "damage": 10,
+    "id": 3462102,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3462103": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3240104,
+      3240105
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240104,
+      3240105
+    ],
+    "damage": 10,
+    "id": 3462103,
+    "queue": 2,
+    "reload_max": 1500,
+    "suppress": 0
+  },
+  "3462104": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3240106,
+      3240107
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3460103,
+      3460103
+    ],
+    "damage": 20,
+    "id": 3462104,
+    "initial_over_heat": 1,
+    "queue": 3,
+    "reload_max": 600,
+    "suppress": 1
+  },
+  "3462105": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460101,
+      3460102
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460101,
+      3460102
+    ],
+    "damage": 10,
+    "id": 3462105,
+    "queue": 4,
+    "reload_max": 750,
+    "suppress": 0
+  },
+  "3462201": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460201
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460201
+    ],
+    "damage": 10,
+    "id": 3462201,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3462202": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460203,
+      3460204
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460204,
+      3460204
+    ],
+    "damage": 10,
+    "id": 3462202,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3462203": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460205,
+      3460206
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460206,
+      3460206
+    ],
+    "damage": 10,
+    "id": 3462203,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3462204": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460208,
+      3460209
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3460210,
+      3460210
+    ],
+    "damage": 20,
+    "id": 3462204,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3462205": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460210,
+      3460211,
+      3460212,
+      3460213,
+      3460214,
+      3460215
+    ],
+    "base": 1003,
+    "bullet_ID": [
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012
+    ],
+    "damage": 4,
+    "id": 3462205,
+    "queue": 3,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3463001": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461001,
+      3461002
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461001,
+      3461001
+    ],
+    "damage": 12,
+    "id": 3463001,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3463002": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461003,
+      3461004,
+      3461005,
+      3461006
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461008,
+      3461009,
+      3461006,
+      3461007
+    ],
+    "damage": 12,
+    "id": 3463002,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3463003": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3461008,
+      3461009,
+      3461010,
+      3461011,
+      3461012,
+      3461013
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461010,
+      3461011,
+      3461012,
+      3461013,
+      3461012,
+      3461013
+    ],
+    "damage": 12,
+    "id": 3463003,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3463004": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461014,
+      3461016
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461014,
+      3461016
+    ],
+    "damage": 12,
+    "id": 3463004,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3463005": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461017,
+      3461018,
+      3461019,
+      3461020
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461017,
+      3461020,
+      3461017,
+      3461020
+    ],
+    "damage": 12,
+    "id": 3463005,
+    "queue": 3,
+    "reload_max": 450,
+    "suppress": 1
+  },
+  "3463101": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3241001
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241001
+    ],
+    "damage": 14,
+    "id": 3463101,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 5,
+    "range": 120,
+    "reload_max": 1000,
+    "suppress": 1,
+    "type": 19
+  },
+  "3463102": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3241002
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241002
+    ],
+    "damage": 22,
+    "id": 3463102,
+    "min_range": 85,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 5,
+    "range": 150,
+    "reload_max": 1200,
+    "suppress": 1,
+    "type": 19
+  },
+  "3463103": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461101,
+      3461102,
+      3461103
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461101,
+      3461101,
+      3461101
+    ],
+    "damage": 12,
+    "id": 3463103,
+    "queue": 1,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3463104": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3461105,
+      3461106
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461103,
+      3461104
+    ],
+    "damage": 12,
+    "id": 3463104,
+    "queue": 2,
+    "range": 120,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3463105": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3241013,
+      3241014
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461107,
+      3461107
+    ],
+    "damage": 12,
+    "id": 3463105,
+    "queue": 1,
+    "range": 120,
+    "reload_max": 300,
+    "suppress": 0
+  },
+  "3463106": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3241015
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241008
+    ],
+    "damage": 12,
+    "id": 3463106,
+    "queue": 2,
+    "range": 120,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3463201": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3464001,
+      3464002,
+      3464003
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3464005,
+      3464006,
+      3464006
+    ],
+    "damage": 12,
+    "id": 3463201,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3463202": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3464004,
+      3464005
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464007,
+      3464007
+    ],
+    "damage": 12,
+    "id": 3463202,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3463203": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464014
+    ],
+    "damage": 12,
+    "id": 3463203,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3463204": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3464018
+    ],
+    "damage": 12,
+    "id": 3463204,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3463205": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3464022,
+      3464022
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464032,
+      3464033
+    ],
+    "damage": 12,
+    "id": 3463205,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3463206": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3359420,
+      3359422,
+      3464020,
+      3464021
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464025,
+      3464027,
+      3464029,
+      3464031
+    ],
+    "damage": 12,
+    "id": 3463206,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3464001": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3464001,
+      3464002,
+      3464003
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3464005,
+      3464006,
+      3464006
+    ],
+    "damage": 12,
+    "id": 3464001,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3464002": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3464004,
+      3464005
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464007,
+      3464007
+    ],
+    "damage": 12,
+    "id": 3464002,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3464003": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464014
+    ],
+    "damage": 12,
+    "id": 3464003,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3464004": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3464018
+    ],
+    "damage": 12,
+    "id": 3464004,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3464005": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3464022,
+      3464022
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464032,
+      3464033
+    ],
+    "damage": 12,
+    "id": 3464005,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3464006": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3359420,
+      3359422,
+      3464020,
+      3464021
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3464025,
+      3464027,
+      3464029,
+      3464031
+    ],
+    "damage": 12,
+    "id": 3464006,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3464101": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460201
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460201
+    ],
+    "damage": 14,
+    "id": 3464101,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 0
+  },
+  "3464102": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460203,
+      3460204
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460204,
+      3460204
+    ],
+    "damage": 14,
+    "id": 3464102,
+    "queue": 2,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3464103": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460217,
+      3460218
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3460210,
+      3460210
+    ],
+    "damage": 14,
+    "id": 3464103,
+    "initial_over_heat": 1,
+    "queue": 1,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3464104": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460210,
+      3460211,
+      3460212,
+      3460213,
+      3460214,
+      3460215
+    ],
+    "base": 1003,
+    "bullet_ID": [
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012
+    ],
+    "damage": 6,
+    "id": 3464104,
+    "initial_over_heat": 1,
+    "queue": 2,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3464201": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461003,
+      3461004,
+      3461005,
+      3461006
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461008,
+      3461009,
+      3461006,
+      3461007
+    ],
+    "damage": 14,
+    "id": 3464201,
+    "queue": 1,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3464202": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461014,
+      3461016
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461014,
+      3461016
+    ],
+    "damage": 14,
+    "id": 3464202,
+    "queue": 2,
+    "reload_max": 600,
+    "suppress": 1
+  },
+  "3464203": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461017,
+      3461018,
+      3461019,
+      3461020
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461017,
+      3461020,
+      3461017,
+      3461020
+    ],
+    "damage": 14,
+    "id": 3464203,
+    "queue": 1,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3464301": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460107,
+      3460108,
+      3460109,
+      3460110,
+      3460111,
+      3460112
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240101,
+      3240101,
+      3240101,
+      3240101,
+      3240101,
+      3240101
+    ],
+    "damage": 14,
+    "id": 3464301,
+    "queue": 1,
+    "reload_max": 900,
+    "suppress": 1
+  },
+  "3464302": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3460103,
+      3460104,
+      3460105,
+      3460106
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3240102,
+      3240103,
+      3240102,
+      3240103
+    ],
+    "damage": 14,
+    "id": 3464302,
+    "queue": 2,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3464303": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3240106,
+      3240107
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3460103,
+      3460103
+    ],
+    "damage": 24,
+    "id": 3464303,
+    "initial_over_heat": 1,
+    "queue": 3,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3464304": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3460101,
+      3460102
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3460101,
+      3460102
+    ],
+    "damage": 14,
+    "id": 3464304,
+    "queue": 4,
+    "reload_max": 750,
+    "suppress": 0
+  },
+  "3464401": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3241001
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241001
+    ],
+    "damage": 16,
+    "id": 3464401,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 5,
+    "range": 120,
+    "reload_max": 1200,
+    "suppress": 1,
+    "type": 19
+  },
+  "3464402": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3461101,
+      3461102,
+      3461103
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461101,
+      3461101,
+      3461101
+    ],
+    "damage": 14,
+    "id": 3464402,
+    "queue": 1,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3464403": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3461105,
+      3461106
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3461103,
+      3461104
+    ],
+    "damage": 14,
+    "id": 3464403,
+    "queue": 2,
+    "reload_max": 1200,
+    "suppress": 0
+  },
+  "3464404": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3241015
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3241008
+    ],
+    "damage": 14,
+    "id": 3464404,
+    "queue": 3,
+    "reload_max": 750,
+    "suppress": 0
+  },
+  "3465001": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465101,
+      3465102,
+      3465103,
+      3465105,
+      3465106,
+      3465107
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465001,
+      3465001,
+      3465001,
+      3465014,
+      3465015,
+      3465016
+    ],
+    "damage": 8,
+    "id": 3465001,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3465002": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465120
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465020
+    ],
+    "damage": 30,
+    "id": 3465002,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3465003": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3434021,
+      3434021,
+      3434021,
+      3434021,
+      3434021,
+      3434022,
+      3434022,
+      3434022,
+      3434022,
+      3434022,
+      3434023,
+      3434023,
+      3434023,
+      3434023,
+      3434023,
+      3434024,
+      3434024,
+      3434024,
+      3434024,
+      3434024,
+      3434025,
+      3434025,
+      3434025,
+      3434025,
+      3434025
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3434030,
+      3434031,
+      3434032,
+      3434033,
+      3434034,
+      3434035,
+      3434036,
+      3434037,
+      3434038,
+      3434039,
+      3434040,
+      3434041,
+      3434042,
+      3434043,
+      3434044,
+      3434045,
+      3434046,
+      3434047,
+      3434048,
+      3434049,
+      3434050,
+      3434051,
+      3434052,
+      3434053,
+      3434054
+    ],
+    "damage": 50,
+    "id": 3465003,
+    "precast_param": {
+      "alertTime": 2,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 3,
+    "reload_max": 6000,
+    "suppress": 0,
+    "type": 19
+  },
+  "3465004": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465123
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465027
+    ],
+    "damage": 25,
+    "id": 3465004,
+    "queue": 1,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3465005": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3465127,
+      3465128
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465032,
+      3465033
+    ],
+    "damage": 8,
+    "id": 3465005,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3465006": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465131,
+      3465132
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465020,
+      3465020
+    ],
+    "damage": 30,
+    "id": 3465006,
+    "queue": 1,
+    "reload_max": 900,
+    "suppress": 1
+  },
+  "3465007": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465133
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465027
+    ],
+    "damage": 25,
+    "id": 3465007,
+    "queue": 2,
+    "reload_max": 1050,
+    "suppress": 1
+  },
+  "3465008": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3465134,
+      3465135
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465038,
+      3465040
+    ],
+    "damage": 10,
+    "id": 3465008,
+    "queue": 3,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3465009": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465137,
+      3465139
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465042,
+      3465044
+    ],
+    "damage": 10,
+    "id": 3465009,
+    "queue": 4,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3465101": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465101,
+      3465102,
+      3465103,
+      3465105,
+      3465106,
+      3465107
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465101,
+      3465101,
+      3465101,
+      3465114,
+      3465115,
+      3465116
+    ],
+    "damage": 30,
+    "id": 3465101,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3465102": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465120
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465120
+    ],
+    "damage": 120,
+    "id": 3465102,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3465103": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3434021,
+      3434021,
+      3434021,
+      3434021,
+      3434021,
+      3434022,
+      3434022,
+      3434022,
+      3434022,
+      3434022,
+      3434023,
+      3434023,
+      3434023,
+      3434023,
+      3434023,
+      3434024,
+      3434024,
+      3434024,
+      3434024,
+      3434024,
+      3434025,
+      3434025,
+      3434025,
+      3434025,
+      3434025
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3434030,
+      3434031,
+      3434032,
+      3434033,
+      3434034,
+      3434035,
+      3434036,
+      3434037,
+      3434038,
+      3434039,
+      3434040,
+      3434041,
+      3434042,
+      3434043,
+      3434044,
+      3434045,
+      3434046,
+      3434047,
+      3434048,
+      3434049,
+      3434050,
+      3434051,
+      3434052,
+      3434053,
+      3434054
+    ],
+    "damage": 200,
+    "id": 3465103,
+    "precast_param": {
+      "alertTime": 2,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 3,
+    "reload_max": 6000,
+    "suppress": 0,
+    "type": 19
+  },
+  "3465104": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465123
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465127
+    ],
+    "damage": 100,
+    "id": 3465104,
+    "queue": 1,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3465105": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3465127,
+      3465128
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465132,
+      3465133
+    ],
+    "damage": 30,
+    "id": 3465105,
+    "queue": 2,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3465106": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465131,
+      3465132
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465120,
+      3465120
+    ],
+    "damage": 120,
+    "id": 3465106,
+    "queue": 1,
+    "reload_max": 900,
+    "suppress": 1
+  },
+  "3465107": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465133
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465127
+    ],
+    "damage": 100,
+    "id": 3465107,
+    "queue": 2,
+    "reload_max": 1050,
+    "suppress": 1
+  },
+  "3465108": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3465134,
+      3465135
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465138,
+      3465140
+    ],
+    "damage": 25,
+    "id": 3465108,
+    "queue": 3,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3465109": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3465137,
+      3465139
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3465142,
+      3465144
+    ],
+    "damage": 25,
+    "id": 3465109,
+    "queue": 4,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3465201": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3304024
+    ],
+    "base": 1003,
+    "bullet_ID": [
+      3304016
+    ],
+    "damage": 200,
+    "effect_move": 1,
+    "id": 3465201,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1,
+    "type": 28
+  },
+  "3465202": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3465201
+    ],
+    "base": 1003,
+    "bullet_ID": [
+      750098
+    ],
+    "damage": 200,
+    "effect_move": 1,
+    "id": 3465202,
+    "precast_param": {
+      "alertTime": 2,
+      "fx": "jinengenemy",
+      "isBound": true,
+      "time": 1
+    },
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 0,
+    "type": 24
+  },
+  "3465203": {
+    "base": 44320,
+    "bullet_ID": [
+      3465201
+    ],
+    "corrected": 148,
+    "damage": 107,
+    "id": 3465203,
+    "reload_max": 3480
+  },
+  "3465204": {
+    "base": 31320,
+    "bullet_ID": [
+      3465202
+    ],
+    "corrected": 148,
+    "damage": 16,
+    "id": 3465204,
+    "reload_max": 211
+  },
+  "3465205": {
+    "base": 5680,
+    "bullet_ID": [
+      3465203
+    ],
+    "corrected": 118,
+    "damage": 182,
+    "id": 3465205,
+    "reload_max": 3158
+  },
+  "3466000": {
+    "action_index": "attack",
+    "aim_type": 0,
+    "barrage_ID": [
+      3466001,
+      3466002
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466001,
+      3466001
+    ],
+    "damage": 4,
+    "id": 3466000,
+    "queue": 1,
+    "reload_max": 500,
+    "suppress": 0
+  },
+  "3466001": {
+    "base": 3466000,
+    "bullet_ID": [
+      3466001,
+      3466001
+    ],
+    "damage": 5,
+    "id": 3466001
+  },
+  "3466002": {
+    "base": 3466000,
+    "damage": 6,
+    "id": 3466002
+  },
+  "3466003": {
+    "base": 3466000,
+    "damage": 7,
+    "id": 3466003
+  },
+  "3466004": {
+    "base": 3466000,
+    "damage": 8,
+    "id": 3466004
+  },
+  "3466005": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466003,
+      3466004,
+      3466005
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466002,
+      3466002,
+      3466002
+    ],
+    "damage": 4,
+    "id": 3466005,
+    "queue": 2,
+    "reload_max": 450,
+    "suppress": 1
+  },
+  "3466006": {
+    "base": 3466005,
+    "damage": 5,
+    "id": 3466006
+  },
+  "3466007": {
+    "base": 3466005,
+    "damage": 6,
+    "id": 3466007
+  },
+  "3466008": {
+    "base": 3466005,
+    "damage": 7,
+    "id": 3466008
+  },
+  "3466009": {
+    "base": 3466005,
+    "damage": 8,
+    "id": 3466009
+  },
+  "3466010": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3466003
+    ],
+    "damage": 14,
+    "id": 3466010,
+    "initial_over_heat": 1,
+    "oxy_type": [
+      1
+    ],
+    "queue": 3,
+    "reload_max": 900,
+    "suppress": 1
+  },
+  "3466011": {
+    "base": 3466010,
+    "damage": 15,
+    "id": 3466011
+  },
+  "3466012": {
+    "base": 3466010,
+    "damage": 16,
+    "id": 3466012
+  },
+  "3466013": {
+    "base": 3466010,
+    "damage": 17,
+    "id": 3466013
+  },
+  "3466014": {
+    "base": 3466010,
+    "damage": 18,
+    "id": 3466014
+  },
+  "3466015": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466005
+    ],
+    "damage": 4,
+    "id": 3466015,
+    "queue": 1,
+    "reload_max": 500,
+    "suppress": 1
+  },
+  "3466016": {
+    "base": 3466015,
+    "damage": 5,
+    "id": 3466016
+  },
+  "3466017": {
+    "base": 3466015,
+    "damage": 6,
+    "id": 3466017
+  },
+  "3466018": {
+    "base": 3466015,
+    "damage": 7,
+    "id": 3466018
+  },
+  "3466019": {
+    "base": 3466015,
+    "damage": 8,
+    "id": 3466019
+  },
+  "3466020": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466007
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3466007
+    ],
+    "damage": 14,
+    "id": 3466020,
+    "initial_over_heat": 1,
+    "oxy_type": [
+      1
+    ],
+    "queue": 2,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3466021": {
+    "base": 3466020,
+    "damage": 15,
+    "id": 3466021
+  },
+  "3466022": {
+    "base": 3466020,
+    "damage": 16,
+    "id": 3466022
+  },
+  "3466023": {
+    "base": 3466020,
+    "damage": 17,
+    "id": 3466023
+  },
+  "3466024": {
+    "base": 3466020,
+    "damage": 18,
+    "id": 3466024
+  },
+  "3466025": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3466008,
+      3466009
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466008,
+      3466009
+    ],
+    "damage": 5,
+    "id": 3466025,
+    "queue": 1,
+    "reload_max": 600,
+    "suppress": 0
+  },
+  "3466026": {
+    "base": 3466025,
+    "damage": 6,
+    "id": 3466026
+  },
+  "3466027": {
+    "base": 3466025,
+    "damage": 7,
+    "id": 3466027
+  },
+  "3466028": {
+    "base": 3466025,
+    "damage": 8,
+    "id": 3466028
+  },
+  "3466029": {
+    "base": 3466025,
+    "damage": 9,
+    "id": 3466029
+  },
+  "3466030": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466010
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466010
+    ],
+    "damage": 6,
+    "id": 3466030,
+    "queue": 1,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3466031": {
+    "base": 3466030,
+    "damage": 7,
+    "id": 3466031
+  },
+  "3466032": {
+    "base": 3466030,
+    "damage": 8,
+    "id": 3466032
+  },
+  "3466033": {
+    "base": 3466030,
+    "damage": 9,
+    "id": 3466033
+  },
+  "3466034": {
+    "base": 3466030,
+    "damage": 10,
+    "id": 3466034
+  },
+  "3466035": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3466011
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466011
+    ],
+    "damage": 6,
+    "id": 3466035,
+    "queue": 2,
+    "reload_max": 900,
+    "suppress": 0
+  },
+  "3466036": {
+    "base": 3466035,
+    "damage": 7,
+    "id": 3466036
+  },
+  "3466037": {
+    "base": 3466035,
+    "damage": 8,
+    "id": 3466037
+  },
+  "3466038": {
+    "base": 3466035,
+    "damage": 9,
+    "id": 3466038
+  },
+  "3466039": {
+    "base": 3466035,
+    "damage": 10,
+    "id": 3466039
+  },
+  "3466040": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466014
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466014
+    ],
+    "damage": 6,
+    "id": 3466040,
+    "initial_over_heat": 1,
+    "precast_param": {
+      "alertTime": 1.5,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 3,
+    "reload_max": 600,
+    "suppress": 1
+  },
+  "3466041": {
+    "base": 3466040,
+    "damage": 7,
+    "id": 3466041
+  },
+  "3466042": {
+    "base": 3466040,
+    "damage": 8,
+    "id": 3466042
+  },
+  "3466043": {
+    "base": 3466040,
+    "damage": 9,
+    "id": 3466043
+  },
+  "3466044": {
+    "base": 3466040,
+    "damage": 10,
+    "id": 3466044
+  },
+  "3466045": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466015
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466015
+    ],
+    "damage": 10,
+    "id": 3466045,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3466046": {
+    "base": 3466045,
+    "damage": 11,
+    "id": 3466046
+  },
+  "3466047": {
+    "base": 3466045,
+    "damage": 12,
+    "id": 3466047
+  },
+  "3466048": {
+    "base": 3466045,
+    "damage": 13,
+    "id": 3466048
+  },
+  "3466049": {
+    "base": 3466045,
+    "damage": 14,
+    "id": 3466049
+  },
+  "3466050": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466019,
+      3466020
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466018,
+      3466018
+    ],
+    "damage": 10,
+    "id": 3466050,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3466051": {
+    "base": 3466050,
+    "damage": 11,
+    "id": 3466051
+  },
+  "3466052": {
+    "base": 3466050,
+    "damage": 12,
+    "id": 3466052
+  },
+  "3466053": {
+    "base": 3466050,
+    "damage": 13,
+    "id": 3466053
+  },
+  "3466054": {
+    "base": 3466050,
+    "damage": 14,
+    "id": 3466054
+  },
+  "3466055": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466022,
+      3466022,
+      3466023,
+      3466023,
+      3466024,
+      3466024
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466020,
+      3466021,
+      3466022,
+      3466023,
+      3466024,
+      3466025
+    ],
+    "damage": 12,
+    "id": 3466055,
+    "initial_over_heat": 1,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 2,
+    "reload_max": 750,
+    "suppress": 1,
+    "type": 19
+  },
+  "3466056": {
+    "base": 3466055,
+    "damage": 13,
+    "id": 3466056
+  },
+  "3466057": {
+    "base": 3466055,
+    "damage": 14,
+    "id": 3466057
+  },
+  "3466058": {
+    "base": 3466055,
+    "damage": 15,
+    "id": 3466058
+  },
+  "3466059": {
+    "base": 3466055,
+    "damage": 16,
+    "id": 3466059
+  },
+  "3466060": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      20018
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466026
+    ],
+    "charge_param": "",
+    "damage": 18,
+    "id": 3466060,
+    "initial_over_heat": 1,
+    "min_range": 85,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 3,
+    "range": 150,
+    "reload_max": 1500,
+    "suppress": 1,
+    "type": 19
+  },
+  "3466061": {
+    "base": 3466060,
+    "damage": 19,
+    "id": 3466061
+  },
+  "3466062": {
+    "base": 3466060,
+    "damage": 20,
+    "id": 3466062
+  },
+  "3466063": {
+    "base": 3466060,
+    "damage": 21,
+    "id": 3466063
+  },
+  "3466064": {
+    "base": 3466060,
+    "damage": 22,
+    "id": 3466064
+  },
+  "3466065": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466025,
+      3466026
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466027,
+      3466027
+    ],
+    "damage": 4,
+    "id": 3466065,
+    "queue": 1,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3466066": {
+    "base": 3466065,
+    "damage": 5,
+    "id": 3466066
+  },
+  "3466067": {
+    "base": 3466065,
+    "damage": 6,
+    "id": 3466067
+  },
+  "3466068": {
+    "base": 3466065,
+    "damage": 7,
+    "id": 3466068
+  },
+  "3466069": {
+    "base": 3466065,
+    "damage": 8,
+    "id": 3466069
+  },
+  "3466070": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466027,
+      3466028
+    ],
+    "base": 1003,
+    "bullet_ID": [
+      3396012,
+      3396012
+    ],
+    "damage": 1,
+    "id": 3466070,
+    "precast_param": {
+      "alertTime": 1,
+      "fx": "jinengenemy",
+      "time": 0.01
+    },
+    "queue": 2,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3466071": {
+    "base": 3466070,
+    "damage": 2,
+    "id": 3466071
+  },
+  "3466072": {
+    "base": 3466070,
+    "damage": 3,
+    "id": 3466072
+  },
+  "3466073": {
+    "base": 3466070,
+    "damage": 4,
+    "id": 3466073
+  },
+  "3466074": {
+    "base": 3466070,
+    "damage": 5,
+    "id": 3466074
+  },
+  "3466075": {
+    "action_index": "",
+    "barrage_ID": [
+      3466029
+    ],
+    "base": 1002,
+    "id": 3466075,
+    "queue": 3,
+    "reload_max": 500
+  },
+  "3466076": {
+    "base": 3466075,
+    "id": 3466076
+  },
+  "3466077": {
+    "base": 3466075,
+    "id": 3466077
+  },
+  "3466078": {
+    "base": 3466075,
+    "id": 3466078
+  },
+  "3466079": {
+    "base": 3466075,
+    "id": 3466079
+  },
+  "3466080": {
+    "action_index": "",
+    "aim_type": 1,
+    "attack_attribute": 4,
+    "barrage_ID": [
+      3466030
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466028
+    ],
+    "damage": 9,
+    "id": 3466080,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3466081": {
+    "base": 3466080,
+    "damage": 10,
+    "id": 3466081
+  },
+  "3466082": {
+    "base": 3466080,
+    "damage": 11,
+    "id": 3466082
+  },
+  "3466083": {
+    "base": 3466080,
+    "damage": 12,
+    "id": 3466083
+  },
+  "3466084": {
+    "base": 3466080,
+    "damage": 13,
+    "id": 3466084
+  },
+  "3466085": {
+    "action_index": "",
+    "aim_type": 0,
+    "attack_attribute": 4,
+    "barrage_ID": [
+      3466032
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466030
+    ],
+    "damage": 18,
+    "id": 3466085,
+    "queue": 2,
+    "range": 30,
+    "reload_max": 6000,
+    "suppress": 0
+  },
+  "3466086": {
+    "base": 3466085,
+    "damage": 19,
+    "id": 3466086
+  },
+  "3466087": {
+    "base": 3466085,
+    "damage": 20,
+    "id": 3466087
+  },
+  "3466088": {
+    "base": 3466085,
+    "damage": 21,
+    "id": 3466088
+  },
+  "3466089": {
+    "base": 3466085,
+    "damage": 22,
+    "id": 3466089
+  },
+  "3466090": {
+    "action_index": "",
+    "aim_type": 1,
+    "attack_attribute": 4,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466031
+    ],
+    "damage": 6,
+    "id": 3466090,
+    "queue": 1,
+    "reload_max": 6000,
+    "suppress": 1
+  },
+  "3466091": {
+    "base": 3466090,
+    "damage": 7,
+    "id": 3466091
+  },
+  "3466092": {
+    "base": 3466090,
+    "damage": 8,
+    "id": 3466092
+  },
+  "3466093": {
+    "base": 3466090,
+    "damage": 9,
+    "id": 3466093
+  },
+  "3466094": {
+    "base": 3466090,
+    "damage": 10,
+    "id": 3466094
+  },
+  "3466095": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      1
+    ],
+    "base": 1001,
+    "bullet_ID": [
+      3466003
+    ],
+    "damage": 16,
+    "id": 3466095,
+    "initial_over_heat": 1,
+    "oxy_type": [
+      1,
+      2
+    ],
+    "queue": 3,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3466096": {
+    "base": 3466095,
+    "damage": 18,
+    "id": 3466096
+  },
+  "3466097": {
+    "base": 3466095,
+    "damage": 20,
+    "id": 3466097
+  },
+  "3466098": {
+    "base": 3466095,
+    "damage": 22,
+    "id": 3466098
+  },
+  "3466099": {
+    "base": 3466095,
+    "damage": 24,
+    "id": 3466099
+  },
+  "3466100": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466037,
+      3466038,
+      3466039,
+      3466040,
+      3466041
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466037,
+      3466037,
+      3466037,
+      3466037,
+      3466037
+    ],
+    "damage": 6,
+    "id": 3466100,
+    "queue": 1,
+    "reload_max": 600,
+    "suppress": 1
+  },
+  "3466101": {
+    "base": 3466100,
+    "damage": 7,
+    "id": 3466101
+  },
+  "3466102": {
+    "base": 3466100,
+    "damage": 8,
+    "id": 3466102
+  },
+  "3466103": {
+    "base": 3466100,
+    "damage": 9,
+    "id": 3466103
+  },
+  "3466104": {
+    "base": 3466100,
+    "damage": 10,
+    "id": 3466104
+  },
+  "3466105": {
+    "action_index": "",
+    "aim_type": 0,
+    "barrage_ID": [
+      3466034,
+      3466035
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466038,
+      3466038
+    ],
+    "damage": 6,
+    "id": 3466105,
+    "initial_over_heat": 1,
+    "queue": 2,
+    "reload_max": 750,
+    "suppress": 0
+  },
+  "3466106": {
+    "base": 3466105,
+    "damage": 7,
+    "id": 3466106
+  },
+  "3466107": {
+    "base": 3466105,
+    "damage": 8,
+    "id": 3466107
+  },
+  "3466108": {
+    "base": 3466105,
+    "damage": 9,
+    "id": 3466108
+  },
+  "3466109": {
+    "base": 3466105,
+    "damage": 10,
+    "id": 3466109
+  },
+  "3466110": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466036
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466042
+    ],
+    "damage": 6,
+    "id": 3466110,
+    "initial_over_heat": 1,
+    "precast_param": {
+      "alertTime": 1.5,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 3,
+    "reload_max": 750,
+    "suppress": 1
+  },
+  "3466111": {
+    "base": 3466110,
+    "damage": 7,
+    "id": 3466111
+  },
+  "3466112": {
+    "base": 3466110,
+    "damage": 8,
+    "id": 3466112
+  },
+  "3466113": {
+    "base": 3466110,
+    "damage": 9,
+    "id": 3466113
+  },
+  "3466114": {
+    "base": 3466110,
+    "damage": 10,
+    "id": 3466114
+  },
+  "3466115": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466042,
+      3466043,
+      3466044
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466015,
+      3466015,
+      3466015
+    ],
+    "damage": 8,
+    "id": 3466115,
+    "queue": 1,
+    "reload_max": 1500,
+    "suppress": 1
+  },
+  "3466116": {
+    "base": 3466115,
+    "damage": 9,
+    "id": 3466116
+  },
+  "3466117": {
+    "base": 3466115,
+    "damage": 10,
+    "id": 3466117
+  },
+  "3466118": {
+    "base": 3466115,
+    "damage": 11,
+    "id": 3466118
+  },
+  "3466119": {
+    "base": 3466115,
+    "damage": 12,
+    "id": 3466119
+  },
+  "3466120": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466045,
+      3466046
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466018,
+      3466018
+    ],
+    "damage": 8,
+    "id": 3466120,
+    "queue": 1,
+    "reload_max": 1200,
+    "suppress": 1
+  },
+  "3466121": {
+    "base": 3466120,
+    "damage": 9,
+    "id": 3466121
+  },
+  "3466122": {
+    "base": 3466120,
+    "damage": 10,
+    "id": 3466122
+  },
+  "3466123": {
+    "base": 3466120,
+    "damage": 11,
+    "id": 3466123
+  },
+  "3466124": {
+    "base": 3466120,
+    "damage": 12,
+    "id": 3466124
+  },
+  "3466125": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466022,
+      3466022,
+      3466022,
+      3466023,
+      3466023,
+      3466023,
+      3466024,
+      3466024,
+      3466024,
+      3466047,
+      3466047,
+      3466047
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466043,
+      3466044,
+      3466045,
+      3466046,
+      3466047,
+      3466048,
+      3466049,
+      3466050,
+      3466051,
+      3466052,
+      3466053,
+      3466054
+    ],
+    "damage": 10,
+    "id": 3466125,
+    "initial_over_heat": 1,
+    "precast_param": {
+      "alertTime": 1.25,
+      "fx": "none",
+      "time": 0.01
+    },
+    "queue": 2,
+    "reload_max": 750,
+    "suppress": 1,
+    "type": 19
+  },
+  "3466126": {
+    "base": 3466125,
+    "damage": 11,
+    "id": 3466126
+  },
+  "3466127": {
+    "base": 3466125,
+    "damage": 12,
+    "id": 3466127
+  },
+  "3466128": {
+    "base": 3466125,
+    "damage": 13,
+    "id": 3466128
+  },
+  "3466129": {
+    "base": 3466125,
+    "damage": 14,
+    "id": 3466129
+  },
+  "3466130": {
+    "action_index": "",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466025,
+      3466026,
+      3466048,
+      3466049,
+      3466050,
+      3466051,
+      3466052,
+      3466053
+    ],
+    "base": 1009,
+    "bullet_ID": [
+      3466027,
+      3466027,
+      3466055,
+      3466055,
+      3466056,
+      3466056,
+      3466056,
+      3466056
+    ],
+    "damage": 6,
+    "id": 3466130,
+    "queue": 1,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3466131": {
+    "base": 3466130,
+    "damage": 7,
+    "id": 3466131
+  },
+  "3466132": {
+    "base": 3466130,
+    "damage": 8,
+    "id": 3466132
+  },
+  "3466133": {
+    "base": 3466130,
+    "damage": 9,
+    "id": 3466133
+  },
+  "3466134": {
+    "base": 3466130,
+    "damage": 10,
+    "id": 3466134
+  },
+  "3466135": {
+    "action_index": "attack",
+    "aim_type": 1,
+    "barrage_ID": [
+      3466055,
+      3466056,
+      3466057,
+      3466058,
+      3466059,
+      3466060,
+      3466061,
+      3466062
+    ],
+    "base": 1003,
+    "bullet_ID": [
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012,
+      3396012
+    ],
+    "damage": 1,
+    "id": 3466135,
+    "precast_param": {
+      "alertTime": 1,
+      "fx": "jinengenemy",
+      "time": 0.01
+    },
+    "queue": 2,
+    "reload_max": 300,
+    "suppress": 1
+  },
+  "3466136": {
+    "base": 3466135,
+    "damage": 2,
+    "id": 3466136
+  },
+  "3466137": {
+    "base": 3466135,
+    "damage": 3,
+    "id": 3466137
+  },
+  "3466138": {
+    "base": 3466135,
+    "damage": 4,
+    "id": 3466138
+  },
+  "3466139": {
+    "base": 3466135,
+    "damage": 5,
+    "id": 3466139
+  },
+  "3466140": {
+    "action_index": "",
+    "barrage_ID": [
+      3466054
+    ],
+    "base": 1002,
+    "id": 3466140,
+    "queue": 3,
+    "reload_max": 500
+  },
+  "3466141": {
+    "base": 3466140,
+    "id": 3466141
+  },
+  "3466142": {
+    "base": 3466140,
+    "id": 3466142
+  },
+  "3466143": {
+    "base": 3466140,
+    "id": 3466143
+  },
+  "3466144": {
+    "base": 3466140,
+    "id": 3466144
+  },
   "9999900": {
     "action_index": "attack",
     "aim_type": 0,
@@ -1230682,6 +1235918,8 @@
     "61852",
     "61861",
     "61862",
+    "61881",
+    "61882",
     "61891",
     "61892",
     "62001",
@@ -1242654,6 +1247892,56 @@
     "161948",
     "161949",
     "161950",
+    "161951",
+    "161952",
+    "161953",
+    "161954",
+    "161955",
+    "161956",
+    "161957",
+    "161958",
+    "161959",
+    "161960",
+    "161961",
+    "161962",
+    "161963",
+    "161964",
+    "161965",
+    "161966",
+    "161967",
+    "161968",
+    "161969",
+    "161970",
+    "161971",
+    "161972",
+    "161973",
+    "161974",
+    "161975",
+    "161976",
+    "161977",
+    "161978",
+    "161979",
+    "161980",
+    "161981",
+    "161982",
+    "161983",
+    "161984",
+    "161985",
+    "161986",
+    "161987",
+    "161988",
+    "161989",
+    "161990",
+    "161991",
+    "161992",
+    "161993",
+    "161994",
+    "161995",
+    "161996",
+    "161997",
+    "161998",
+    "161999",
+    "162000",
     "162001",
     "162002",
     "162003",
@@ -1249275,10 +1254563,16 @@
     "171193",
     "171201",
     "171202",
+    "171211",
+    "171212",
     "171221",
     "171222",
     "171223",
     "171224",
+    "171231",
+    "171232",
+    "171233",
+    "171234",
     "180000",
     "180001",
     "180002",
@@ -1251274,6 +1256568,136 @@
     "185048",
     "185049",
     "185050",
+    "185061",
+    "185062",
+    "185063",
+    "185064",
+    "185065",
+    "185066",
+    "185067",
+    "185068",
+    "185069",
+    "185070",
+    "185071",
+    "185072",
+    "185073",
+    "185074",
+    "185075",
+    "185076",
+    "185077",
+    "185078",
+    "185079",
+    "185080",
+    "185081",
+    "185082",
+    "185083",
+    "185084",
+    "185085",
+    "185086",
+    "185087",
+    "185088",
+    "185089",
+    "185090",
+    "185091",
+    "185092",
+    "185093",
+    "185094",
+    "185095",
+    "185096",
+    "185097",
+    "185098",
+    "185099",
+    "185100",
+    "185101",
+    "185102",
+    "185103",
+    "185104",
+    "185105",
+    "185106",
+    "185107",
+    "185108",
+    "185109",
+    "185110",
+    "185111",
+    "185112",
+    "185113",
+    "185114",
+    "185115",
+    "185116",
+    "185117",
+    "185118",
+    "185119",
+    "185120",
+    "185121",
+    "185122",
+    "185123",
+    "185124",
+    "185125",
+    "185126",
+    "185127",
+    "185128",
+    "185129",
+    "185130",
+    "185131",
+    "185132",
+    "185133",
+    "185134",
+    "185135",
+    "185136",
+    "185137",
+    "185138",
+    "185139",
+    "185140",
+    "185141",
+    "185142",
+    "185143",
+    "185144",
+    "185145",
+    "185146",
+    "185147",
+    "185148",
+    "185149",
+    "185150",
+    "185151",
+    "185152",
+    "185153",
+    "185154",
+    "185155",
+    "185156",
+    "185157",
+    "185158",
+    "185159",
+    "185160",
+    "185161",
+    "185162",
+    "185163",
+    "185164",
+    "185165",
+    "185166",
+    "185167",
+    "185168",
+    "185169",
+    "185170",
+    "185171",
+    "185172",
+    "185173",
+    "185174",
+    "185175",
+    "185176",
+    "185177",
+    "185178",
+    "185179",
+    "185180",
+    "185181",
+    "185182",
+    "185183",
+    "185184",
+    "185185",
+    "185186",
+    "185187",
+    "185188",
+    "185189",
+    "185190",
     "190000",
     "190001",
     "190002",
@@ -1279135,6 +1284559,257 @@
     "3456097",
     "3456098",
     "3456099",
+    "3460001",
+    "3460002",
+    "3460003",
+    "3460004",
+    "3460101",
+    "3460102",
+    "3460103",
+    "3460104",
+    "3460105",
+    "3460201",
+    "3460202",
+    "3460203",
+    "3460204",
+    "3460205",
+    "3461001",
+    "3461002",
+    "3461003",
+    "3461004",
+    "3461005",
+    "3461101",
+    "3461102",
+    "3461103",
+    "3461104",
+    "3461105",
+    "3461106",
+    "3461201",
+    "3461202",
+    "3461203",
+    "3461204",
+    "3461205",
+    "3461206",
+    "3462001",
+    "3462002",
+    "3462003",
+    "3462004",
+    "3462101",
+    "3462102",
+    "3462103",
+    "3462104",
+    "3462105",
+    "3462201",
+    "3462202",
+    "3462203",
+    "3462204",
+    "3462205",
+    "3463001",
+    "3463002",
+    "3463003",
+    "3463004",
+    "3463005",
+    "3463101",
+    "3463102",
+    "3463103",
+    "3463104",
+    "3463105",
+    "3463106",
+    "3463201",
+    "3463202",
+    "3463203",
+    "3463204",
+    "3463205",
+    "3463206",
+    "3464001",
+    "3464002",
+    "3464003",
+    "3464004",
+    "3464005",
+    "3464006",
+    "3464101",
+    "3464102",
+    "3464103",
+    "3464104",
+    "3464201",
+    "3464202",
+    "3464203",
+    "3464301",
+    "3464302",
+    "3464303",
+    "3464304",
+    "3464401",
+    "3464402",
+    "3464403",
+    "3464404",
+    "3465001",
+    "3465002",
+    "3465003",
+    "3465004",
+    "3465005",
+    "3465006",
+    "3465007",
+    "3465008",
+    "3465009",
+    "3465101",
+    "3465102",
+    "3465103",
+    "3465104",
+    "3465105",
+    "3465106",
+    "3465107",
+    "3465108",
+    "3465109",
+    "3465201",
+    "3465202",
+    "3465203",
+    "3465204",
+    "3465205",
+    "3466000",
+    "3466001",
+    "3466002",
+    "3466003",
+    "3466004",
+    "3466005",
+    "3466006",
+    "3466007",
+    "3466008",
+    "3466009",
+    "3466010",
+    "3466011",
+    "3466012",
+    "3466013",
+    "3466014",
+    "3466015",
+    "3466016",
+    "3466017",
+    "3466018",
+    "3466019",
+    "3466020",
+    "3466021",
+    "3466022",
+    "3466023",
+    "3466024",
+    "3466025",
+    "3466026",
+    "3466027",
+    "3466028",
+    "3466029",
+    "3466030",
+    "3466031",
+    "3466032",
+    "3466033",
+    "3466034",
+    "3466035",
+    "3466036",
+    "3466037",
+    "3466038",
+    "3466039",
+    "3466040",
+    "3466041",
+    "3466042",
+    "3466043",
+    "3466044",
+    "3466045",
+    "3466046",
+    "3466047",
+    "3466048",
+    "3466049",
+    "3466050",
+    "3466051",
+    "3466052",
+    "3466053",
+    "3466054",
+    "3466055",
+    "3466056",
+    "3466057",
+    "3466058",
+    "3466059",
+    "3466060",
+    "3466061",
+    "3466062",
+    "3466063",
+    "3466064",
+    "3466065",
+    "3466066",
+    "3466067",
+    "3466068",
+    "3466069",
+    "3466070",
+    "3466071",
+    "3466072",
+    "3466073",
+    "3466074",
+    "3466075",
+    "3466076",
+    "3466077",
+    "3466078",
+    "3466079",
+    "3466080",
+    "3466081",
+    "3466082",
+    "3466083",
+    "3466084",
+    "3466085",
+    "3466086",
+    "3466087",
+    "3466088",
+    "3466089",
+    "3466090",
+    "3466091",
+    "3466092",
+    "3466093",
+    "3466094",
+    "3466095",
+    "3466096",
+    "3466097",
+    "3466098",
+    "3466099",
+    "3466100",
+    "3466101",
+    "3466102",
+    "3466103",
+    "3466104",
+    "3466105",
+    "3466106",
+    "3466107",
+    "3466108",
+    "3466109",
+    "3466110",
+    "3466111",
+    "3466112",
+    "3466113",
+    "3466114",
+    "3466115",
+    "3466116",
+    "3466117",
+    "3466118",
+    "3466119",
+    "3466120",
+    "3466121",
+    "3466122",
+    "3466123",
+    "3466124",
+    "3466125",
+    "3466126",
+    "3466127",
+    "3466128",
+    "3466129",
+    "3466130",
+    "3466131",
+    "3466132",
+    "3466133",
+    "3466134",
+    "3466135",
+    "3466136",
+    "3466137",
+    "3466138",
+    "3466139",
+    "3466140",
+    "3466141",
+    "3466142",
+    "3466143",
+    "3466144",
     "9999900",
     "9999901",
     "9999902",

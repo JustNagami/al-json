@@ -468,6 +468,9 @@
   "BackYard_collection_be_delete_tip": {
     "tip": "部分主题因他人删除已从收藏列表中移除"
   },
+  "BlackSunSkinMagazinePage_tip": {
+    "tip": "后续内容将于24日维护后解锁"
+  },
   "BoatAdGame_minigame_help": {
     "tip": {
       "1": {
@@ -492,6 +495,21 @@
         "y": 873
       }
     }
+  },
+  "CarRacingGame_Leave_Text": {
+    "tip": "退出游戏会丢失本次游戏进度，确定要退出吗？"
+  },
+  "CarRacingGame_Pause_Text": {
+    "tip": "继续游戏"
+  },
+  "CarRacingGame_Settlement_This_Text": {
+    "tip": "当前记录"
+  },
+  "CarRacingGame_Settlement_Time_Text": {
+    "tip": "自动视角跟随"
+  },
+  "CarRacingGame_Settlement_best_Text": {
+    "tip": "最好记录"
   },
   "ConsumeGem_tip": {
     "tip": [
@@ -1153,6 +1171,13 @@
   },
   "Supplement_pay8": {
     "tip": "剩余 $1"
+  },
+  "UrExchange_Pt_NPC_help": {
+    "tip": [
+      {
+        "info": "该页面兑换规则与活动商店完全相同，兑换同时生效。\n在活动中至多可兑换2次，第一次兑换可使用200点「灵感」将空想（NPC）转换为正式角色，第二次兑换可使用300点「灵感」获得角色空想。"
+      }
+    ]
   },
   "UrExchange_Pt_NotEnough": {
     "tip": "Pt不足，无法进行兑换"
@@ -3432,6 +3457,9 @@
   "battle_text_haidao_2": {
     "tip": "<color=#f1f102>/// 「云墙守卫」突击中！圣马丁战斗力大幅度提升！ ///</color>"
   },
+  "battle_text_kongxiang_1": {
+    "tip": "战术模拟-主力舰队装填加速"
+  },
   "battle_text_lumei_1": {
     "tip": "「还愣着干嘛，跟紧我！」"
   },
@@ -4647,6 +4675,67 @@
   "card_puzzle_deck": {
     "tip": "指令集"
   },
+  "carracing_minigame_help": {
+    "tip": {
+      "1": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help1",
+          "path": ""
+        }
+      },
+      "2": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help2",
+          "path": ""
+        }
+      },
+      "3": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help3",
+          "path": ""
+        }
+      },
+      "4": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help4",
+          "path": ""
+        }
+      },
+      "5": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help5",
+          "path": ""
+        }
+      },
+      "ImageMode": true,
+      "defaultpage": 1,
+      "disableScroll": true,
+      "helpSize": {
+        "x": 1176,
+        "y": 1024
+      },
+      "pageMode": true,
+      "windowPos": {
+        "y": -70
+      },
+      "windowSize": {
+        "x": 1263,
+        "y": 873
+      }
+    }
+  },
+  "carracing_minigame_own_rank": {
+    "tip": "我的排名"
+  },
+  "carracing_minigame_ranktext": {
+    "tip": "当前排名"
+  },
+  "carracing_minigame_ranktip": {
+    "tip": "排行榜仅显示好友与大舰队成员"
+  },
+  "carracing_minigame_timetext": {
+    "tip": "完成时间"
+  },
   "cartoon_haveno": {
     "tip": "暂无符合条件的漫画"
   },
@@ -4717,6 +4806,15 @@
   },
   "cd_normal": {
     "tip": "标准射速"
+  },
+  "cg_skin_shop_buy_time_out": {
+    "tip": "未在映像上架时间内，敬请期待"
+  },
+  "cg_skin_title": {
+    "tip": "映像"
+  },
+  "cg_skin_toggle_item": {
+    "tip": "映像"
   },
   "challenge_casual_click_switch": {
     "tip": "当前模式:普通模式\n累积得分:$1\n是否切换模式?"
@@ -4911,6 +5009,15 @@
   },
   "chapter_tip_change": {
     "tip": "切换阵型:  $1"
+  },
+  "chapter_tip_change_special_ban": {
+    "tip": "当前不满足特殊阵型条件"
+  },
+  "chapter_tip_change_special_off": {
+    "tip": "当前不满足特殊阵型条件，已自动切换至$1"
+  },
+  "chapter_tip_change_special_on": {
+    "tip": "切换特殊阵型：$1"
   },
   "chapter_tip_use": {
     "tip": "使用策略:  $1"
@@ -8775,10 +8882,10 @@
     "tip": "当前机型内存小于推荐配置，可能存在闪退风险。"
   },
   "easter_egg_complate": {
-    "tip": ""
+    "tip": "收集进度"
   },
   "easter_egg_tips": {
-    "tip": ""
+    "tip": "收集空想留下的浪漫印迹，即可兑换「守护之心」装备奖励"
   },
   "eatgame_tips": {
     "tip": [
@@ -9609,6 +9716,9 @@
   "exchange_code_error_20": {
     "tip": "兑换码错误"
   },
+  "exchange_code_outside_valid_period": {
+    "tip": "兑换开放时间为$1至$2"
+  },
   "exchange_code_skin": {
     "tip": "<color=#FF4A45>检测到您已经拥有该换装，继续兑换将转换为钻石</color>"
   },
@@ -10020,6 +10130,15 @@
     "tip": "仅显示特殊秘书舰"
   },
   "flagship_display_mode_3": {
+    "tip": "均显示"
+  },
+  "flagship_display_mode_cg_1": {
+    "tip": "不显示映像"
+  },
+  "flagship_display_mode_cg_2": {
+    "tip": "仅显示映像"
+  },
+  "flagship_display_mode_cg_3": {
     "tip": "均显示"
   },
   "flagship_educate_slot_lock_tip": {
@@ -18812,6 +18931,9 @@
   "keep_fate_tip": {
     "tip": "保留<color=#92fc63>天运拟合</color>所需蓝图"
   },
+  "kongxiang_activity_end_prompt": {
+    "tip": "已拥有换装「怦然心动！」"
+  },
   "l2d_32xbanned_warning": {
     "tip": "当前设备系统架构无法显示live2D资源，仅展示静态资源"
   },
@@ -22527,6 +22649,18 @@
   },
   "npc_strength_tip": {
     "tip": "临时角色离开港区时，突破/强化所消耗的物资、材料无法返还，是否确认强化?"
+  },
+  "npc_time_over": {
+    "tip": "秘书组中设置$1（npc）已过期\n已自动移出秘书组"
+  },
+  "npc_time_over_and_replace": {
+    "tip": "当前设置$1（npc）已过期\n已自动替换为$2"
+  },
+  "npc_time_skip_btn_txt": {
+    "tip": "前往活动"
+  },
+  "npc_time_tip": {
+    "tip": "当前设置换装角色为NPC角色\n将于$1天后过期"
   },
   "npc_upgrade_max_level": {
     "tip": "临时加入的角色无法进行认知觉醒"

@@ -12268,6 +12268,135 @@
     "themeId": 0,
     "type": 7
   },
+  "355": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      1
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 0,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "由钢铁与水晶共塑而成雕塑，纪念那场发生在实验场SQ-3770中的伟大胜利。——「致我的主角」活动纪念",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "致我的主角",
+    "icon": "haixiaqundaoxunzhangicon",
+    "id": 355,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 1,
+    "level": 1,
+    "name": "交汇点战役纪念",
+    "offset": [],
+    "picture": "",
+    "rarity": 5,
+    "size": [
+      3,
+      3
+    ],
+    "spine": [
+      [
+        "haixiaqundaoxunzhang",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 8,
+    "themeId": 0,
+    "type": 7
+  },
+  "356": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "出发的心很急，发动机想休息~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      "char",
+      -1
+    ],
+    "gain_by": "",
+    "icon": "guzhangcheicon",
+    "id": 356,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "故障快车",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      6,
+      4
+    ],
+    "spine": [
+      [
+        "guzhangcheB",
+        "normal"
+      ],
+      [
+        "guzhangcheT"
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "sit"
+          ]
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          -18.5,
+          117.6
+        ],
+        [
+          400,
+          430
+        ],
+        "chuanmo/kadingcheyaoyaole_mask"
+      ],
+      [
+        33,
+        -117.5
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 6,
+    "themeId": 0,
+    "type": 7
+  },
   "1001": {
     "advice": 0,
     "belong": 0,
@@ -180438,6 +180567,1224 @@
     "themeId": 146,
     "type": 2
   },
+  "347001": {
+    "advice": 0,
+    "belong": 0,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "加入热力全开的超频派对，在电音与欢呼交织的氛围中尽情舞动吧~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dibancp2icon",
+    "id": 347001,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "超频派对地板",
+    "offset": [],
+    "picture": "cp2/dibancp2",
+    "rarity": 4,
+    "size": "",
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 4,
+    "themeId": 147,
+    "type": 4
+  },
+  "347002": {
+    "advice": 0,
+    "belong": 0,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "加入热力全开的超频派对，在电音与欢呼交织的氛围中尽情舞动吧~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "qiangbicp2icon",
+    "id": 347002,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "超频派对墙纸",
+    "offset": [],
+    "picture": "cp2/qiangbicp2",
+    "rarity": 4,
+    "size": "",
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 3,
+    "themeId": 147,
+    "type": 1
+  },
+  "347101": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "尽情摇摆，秩序就交给我啾！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "baoanjiucp2icon",
+    "id": 347101,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对保安啾",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "baoanjiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347102": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "来杯喜欢的饮品，再去舞池续上节拍~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "bataicp2icon",
+    "id": 347102,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对吧台",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      3,
+      8
+    ],
+    "spine": [
+      [
+        "bataicp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347103": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "低音一响，连脚尖都忍不住跟着动~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "beisicp2icon",
+    "id": 347103,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对低音贝斯",
+    "offset": [],
+    "picture": "cp2/beisicp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347104": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 1,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 3,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "装备先寄存，轻装上阵去跳舞！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "cunbaoguicp2icon",
+    "id": 347104,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对存包柜",
+    "offset": [],
+    "picture": "cp2/cunbaoguicp2",
+    "rarity": 3,
+    "size": [
+      7,
+      5
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347105": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 2,
+    "deblocking": 1,
+    "describe": "这里的植物，也有亮闪闪的派对穿搭~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dengguanzhiwucp2icon",
+    "id": 347105,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对灯光植物",
+    "offset": [],
+    "picture": "cp2/dengguanzhiwucp2",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347106": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "搓碟、推杆，把全场的热情一起拉满！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "djtaicp2icon",
+    "id": 347106,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对DJ台",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      9,
+      5
+    ],
+    "spine": [
+      [
+        "djtaicp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347107": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "跳累了？坐这里放松会儿吧~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "fangyizicp2icon",
+    "id": 347107,
+    "interAction": [
+      [
+        "sit",
+        [
+          -11.5,
+          44.1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    ],
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对方椅",
+    "offset": [],
+    "picture": "cp2/fangyizicp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347108": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "光盘叠高高，今晚的曲库够充实~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "guangpancp2icon",
+    "id": 347108,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对CD架",
+    "offset": [],
+    "picture": "cp2/guangpancp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347109": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "咚哒~咚哒哒~咚咚哒哒咚咚哒~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "jiazigucp2icon",
+    "id": 347109,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对架子鼓",
+    "offset": [],
+    "picture": "cp2/jiazigucp2",
+    "rarity": 2,
+    "size": [
+      4,
+      3
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347110": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "拨动琴弦，把今夜的高光弹出来！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "jitacp2icon",
+    "id": 347110,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对吉他",
+    "offset": [],
+    "picture": "cp2/jitacp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347111": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "空罐请进这里，别让舞池多出障碍物~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "lajitongcp2icon",
+    "id": 347111,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对垃圾桶",
+    "offset": [],
+    "picture": "cp2/lajitongcp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347112": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "招牌一亮，今晚的派对就有了排面~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "nihongdengcp2icon",
+    "id": 347112,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对霓虹灯牌",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      1,
+      4
+    ],
+    "spine": [
+      [
+        "nihongdengcp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347113": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "派对信号已接入，快乐状态满格啾~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "saibojiucp2icon",
+    "id": 347113,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "超频派对啾",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "saibojiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347114": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "先坐一首歌的时间，下一首再去跳~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "shafacp2icon",
+    "id": 347114,
+    "interAction": [
+      [
+        "sit",
+        [
+          20.5,
+          21.7
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对沙发",
+    "offset": [],
+    "picture": "cp2/shafacp2",
+    "rarity": 2,
+    "size": [
+      5,
+      2
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347115": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 3,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "外形有点太空风，收纳倒很接地气~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "shounaguicp2icon",
+    "id": 347115,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对收纳柜",
+    "offset": [],
+    "picture": "",
+    "rarity": 3,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "shounaguicp2",
+        "normal",
+        [
+          "action",
+          true
+        ]
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347116": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "像素可以少，节拍不能漏啾~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "xiangsujiucp2icon",
+    "id": 347116,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对像素啾",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      3,
+      1
+    ],
+    "spine": [
+      [
+        "xiangsujiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347117": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 2,
+    "deblocking": 1,
+    "describe": "易拉罐换个用途，吧台边又多了个座位~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "yizicp2icon",
+    "id": 347117,
+    "interAction": [
+      [
+        "sit",
+        [
+          -1.1,
+          65.8
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对易拉罐",
+    "offset": [],
+    "picture": "cp2/yizicp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347118": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "播放键风格的桌沿，把休息区也装点得有声有色",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "zhuozicp2icon",
+    "id": 347118,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对桌子",
+    "offset": [],
+    "picture": "cp2/zhuozicp2",
+    "rarity": 2,
+    "size": [
+      5,
+      2
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347119": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "没醉啾！就是地板有点晃啾~",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "zuijiucp2icon",
+    "id": 347119,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对醉醉啾",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "zuijiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347120": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "舞台准备就绪，今晚的派对主角就是你！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      [
+        "char1",
+        1
+      ],
+      [
+        "char2",
+        -1
+      ]
+    ],
+    "gain_by": "",
+    "icon": "wutaicp2icon",
+    "id": 347120,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "派对舞台",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      10,
+      10
+    ],
+    "spine": [
+      [
+        "wutaicp2",
+        "normal"
+      ],
+      [],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "dance"
+          ]
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      [],
+      [
+        0,
+        0
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": [
+      [
+        [],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "tag": 7,
+    "themeId": 147,
+    "type": 2
+  },
+  "347301": {
+    "advice": 0,
+    "belong": 3,
+    "can_rotate": 1,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "给舞池边缘也添上一点闪亮！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dengshicp2icon",
+    "id": 347301,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "派对灯饰",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      6,
+      0
+    ],
+    "spine": [
+      [
+        "dengshicp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347302": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "门一开，今晚的热闹扑面而来！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      "char",
+      -1
+    ],
+    "gain_by": "",
+    "icon": "diandongmencp2icon",
+    "id": 347302,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "派对电动门",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      8,
+      0
+    ],
+    "spine": [
+      [
+        "diandongmencp2B",
+        "normal"
+      ],
+      [
+        "diandongmencp2T"
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "walk"
+          ]
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      [],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347303": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "外星信号接中，难道它们也想来凑个热闹？",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dianziping1cp2icon",
+    "id": 347303,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "派对电子屏1",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      6,
+      0
+    ],
+    "spine": [
+      [
+        "dianziping1cp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347304": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "一格一格拼出的啾啾，也要闪亮登场！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dianziping2cp2icon",
+    "id": 347304,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "派对电子屏2",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      4,
+      0
+    ],
+    "spine": [
+      [
+        "dianziping2cp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347305": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "飞碟与像素图案并列，墙面也有了派对趣味",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "zhuangshihuacp2icon",
+    "id": 347305,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "派对装饰画",
+    "offset": [],
+    "picture": "cp2/zhuangshihuacp2",
+    "rarity": 2,
+    "size": [
+      8,
+      0
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
   "all": [
     1,
     2,
@@ -180682,6 +182029,8 @@
     351,
     353,
     354,
+    355,
+    356,
     100001,
     100002,
     100003,
@@ -184344,7 +185693,34 @@
     346120,
     346121,
     346122,
-    346123
+    346123,
+    347001,
+    347002,
+    347101,
+    347102,
+    347103,
+    347104,
+    347105,
+    347106,
+    347107,
+    347108,
+    347109,
+    347110,
+    347111,
+    347112,
+    347113,
+    347114,
+    347115,
+    347116,
+    347117,
+    347118,
+    347119,
+    347120,
+    347301,
+    347302,
+    347303,
+    347304,
+    347305
   ],
   "get_id_list_by_tag": [
     [
@@ -186816,7 +188192,26 @@
       346119,
       346120,
       346121,
-      346122
+      346122,
+      347101,
+      347102,
+      347103,
+      347104,
+      347105,
+      347106,
+      347107,
+      347108,
+      347109,
+      347110,
+      347111,
+      347112,
+      347113,
+      347114,
+      347115,
+      347116,
+      347117,
+      347118,
+      347119
     ],
     [
       1108,
@@ -187148,7 +188543,8 @@
       343002,
       344002,
       345002,
-      346002
+      346002,
+      347002
     ],
     [
       1001,
@@ -187285,7 +188681,8 @@
       343001,
       344001,
       345001,
-      346001
+      346001,
+      347001
     ],
     [
       1301,
@@ -187704,7 +189101,12 @@
       344303,
       344304,
       344305,
-      344306
+      344306,
+      347301,
+      347302,
+      347303,
+      347304,
+      347305
     ],
     [
       1,
@@ -187859,6 +189261,7 @@
       349,
       350,
       354,
+      356,
       100001,
       100002,
       100003,
@@ -188178,7 +189581,8 @@
       343119,
       344119,
       345108,
-      346123
+      346123,
+      347120
     ],
     [
       101,
@@ -188267,7 +189671,8 @@
       347,
       348,
       351,
-      353
+      353,
+      355
     ]
   ],
   "get_id_list_by_themeId": {
@@ -188513,6 +189918,8 @@
       351,
       353,
       354,
+      355,
+      356,
       100001,
       100002,
       100003,
@@ -192446,6 +193853,35 @@
       346121,
       346122,
       346123
+    ],
+    "147": [
+      347001,
+      347002,
+      347101,
+      347102,
+      347103,
+      347104,
+      347105,
+      347106,
+      347107,
+      347108,
+      347109,
+      347110,
+      347111,
+      347112,
+      347113,
+      347114,
+      347115,
+      347116,
+      347117,
+      347118,
+      347119,
+      347120,
+      347301,
+      347302,
+      347303,
+      347304,
+      347305
     ]
   },
   "get_id_list_by_type": [
@@ -192584,7 +194020,8 @@
       343002,
       344002,
       345002,
-      346002
+      346002,
+      347002
     ],
     [
       120,
@@ -195051,7 +196488,27 @@
       346120,
       346121,
       346122,
-      346123
+      346123,
+      347101,
+      347102,
+      347103,
+      347104,
+      347105,
+      347106,
+      347107,
+      347108,
+      347109,
+      347110,
+      347111,
+      347112,
+      347113,
+      347114,
+      347115,
+      347116,
+      347117,
+      347118,
+      347119,
+      347120
     ],
     [
       1108,
@@ -195384,7 +196841,8 @@
       343001,
       344001,
       345001,
-      346001
+      346001,
+      347001
     ],
     [
       1101,
@@ -195970,7 +197428,12 @@
       344303,
       344304,
       344305,
-      344306
+      344306,
+      347301,
+      347302,
+      347303,
+      347304,
+      347305
     ],
     [
       1,
@@ -196181,6 +197644,8 @@
       351,
       353,
       354,
+      355,
+      356,
       100001,
       100002,
       100004,
