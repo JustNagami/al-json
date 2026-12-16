@@ -946180,7 +946180,7 @@
     "name": "",
     "init_effect": "",
     "id": 153211,
-    "time": 20,
+    "time": 0,
     "picture": "",
     "desc": "",
     "stack": 1,
@@ -948384,10 +948384,12 @@
       {
         "type": "BattleBuffCastSkill",
         "trigger": [
-          "onRemove"
+          "onUpdate"
         ],
         "arg_list": {
+          "quota": 1,
           "skill_id": 153229,
+          "time": 1.5,
           "target": "TargetSelf"
         }
       }
@@ -949086,7 +949088,8 @@
       {
         "type": "BattleBuffCastSkill",
         "trigger": [
-          "onAttach"
+          "onAttach",
+          "onStack"
         ],
         "arg_list": {
           "minTargetNumber": 1,
@@ -949116,7 +949119,7 @@
     "name": "",
     "time": 1,
     "picture": "",
-    "stack": 1,
+    "stack": 2,
     "color": "red",
     "icon": 153230,
     "last_effect": ""
@@ -949511,9 +949514,11 @@
           "onUpdate"
         ],
         "arg_list": {
-          "skill_id": 153233,
+          "quota": 5,
+          "initialCD": true,
           "time": 1,
-          "target": "TargetSelf"
+          "target": "TargetSelf",
+          "skill_id": 153233
         }
       }
     ],
@@ -949527,7 +949532,7 @@
     "8": [],
     "9": [],
     "10": [],
-    "time": 5.1,
+    "time": 5.2,
     "name": "回复效果",
     "init_effect": "",
     "picture": "",
