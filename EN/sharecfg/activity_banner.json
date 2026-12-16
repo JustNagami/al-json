@@ -8,7 +8,32 @@
     ],
     "pic": "temp1",
     "platform": "",
-    "time": "stop",
+    "time": [
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2027,
+          1,
+          6
+        ],
+        [
+          23,
+          59,
+          59
+        ]
+      ]
+    ],
     "type": 2
   },
   "2": {
@@ -23,22 +48,82 @@
     ],
     "pic": "temp2",
     "platform": "",
-    "time": "stop",
+    "time": [
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2027,
+          1,
+          6
+        ],
+        [
+          23,
+          59,
+          59
+        ]
+      ]
+    ],
     "type": 2
   },
   "3": {
     "channel": "",
     "id": 3,
-    "param": "7307",
+    "param": [
+      "scene charge",
+      {
+        "wrap": 4
+      }
+    ],
     "pic": "temp3",
     "platform": "",
-    "time": "stop",
-    "type": 3
+    "time": [
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2027,
+          1,
+          6
+        ],
+        [
+          23,
+          59,
+          59
+        ]
+      ]
+    ],
+    "type": 2
   },
   "4": {
     "channel": "",
     "id": 4,
-    "param": "51695",
+    "param": [
+      "scene core activity",
+      {
+        "coreName": "BlackSunCoreActivityUI"
+      }
+    ],
     "pic": "temp4",
     "platform": "",
     "time": [
@@ -46,7 +131,7 @@
         [
           2026,
           12,
-          10
+          16
         ],
         [
           0,
@@ -56,23 +141,28 @@
       ],
       [
         [
-          2026,
-          12,
-          16
+          2027,
+          1,
+          6
         ],
         [
-          12,
-          0,
-          0
+          23,
+          59,
+          59
         ]
       ]
     ],
-    "type": 3
+    "type": 2
   },
   "5": {
     "channel": "",
     "id": 5,
-    "param": "51698",
+    "param": [
+      "scene charge",
+      {
+        "wrap": 4
+      }
+    ],
     "pic": "temp5",
     "platform": "",
     "time": [
@@ -80,7 +170,7 @@
         [
           2026,
           12,
-          10
+          16
         ],
         [
           0,
@@ -90,23 +180,29 @@
       ],
       [
         [
-          2026,
-          12,
-          16
+          2027,
+          1,
+          6
         ],
         [
-          12,
-          0,
-          0
+          23,
+          59,
+          59
         ]
       ]
     ],
-    "type": 3
+    "type": 2
   },
   "6": {
     "channel": "",
     "id": 6,
-    "param": "51702",
+    "param": [
+      "scene shop",
+      {
+        "type": "skin",
+        "warp": 5
+      }
+    ],
     "pic": "temp6",
     "platform": "",
     "time": [
@@ -114,7 +210,7 @@
         [
           2026,
           12,
-          10
+          16
         ],
         [
           0,
@@ -124,24 +220,27 @@
       ],
       [
         [
-          2026,
-          12,
-          16
+          2027,
+          1,
+          6
         ],
         [
-          12,
-          0,
-          0
+          23,
+          59,
+          59
         ]
       ]
     ],
-    "type": 3
+    "type": 2
   },
   "7": {
     "channel": "",
     "id": 7,
     "param": [
-      "metacharacter"
+      "scene charge",
+      {
+        "wrap": 2
+      }
     ],
     "pic": "temp7",
     "platform": "",
@@ -150,7 +249,7 @@
         [
           2026,
           12,
-          10
+          16
         ],
         [
           0,
@@ -160,45 +259,91 @@
       ],
       [
         [
-          2026,
-          12,
-          16
+          2027,
+          1,
+          6
         ],
         [
-          12,
-          0,
-          0
+          23,
+          59,
+          59
         ]
       ]
     ],
-    "type": 3
+    "type": 2
   },
   "8": {
     "channel": [
       0
     ],
     "id": 8,
-    "param": "https://game.bilibili.com/blhx/2026ndfyyjqx?source=yybn",
+    "param": "51226",
     "pic": "temp8",
     "platform": [
       11
     ],
-    "time": "stop",
-    "type": 1
+    "time": [
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2027,
+          1,
+          6
+        ],
+        [
+          23,
+          59,
+          59
+        ]
+      ]
+    ],
+    "type": 3
   },
   "9": {
     "channel": "",
     "id": 9,
     "param": [
-      "scene level",
-      {
-        "isSP": true,
-        "open_remaster": true
-      }
+      "scene court yard"
     ],
     "pic": "temp9",
     "platform": "",
-    "time": "stop",
+    "time": [
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2027,
+          1,
+          6
+        ],
+        [
+          23,
+          59,
+          59
+        ]
+      ]
+    ],
     "type": 2
   },
   "90": {
@@ -234,7 +379,32 @@
     "param": "",
     "pic": "limit_skin",
     "platform": "",
-    "time": "stop",
+    "time": [
+      [
+        [
+          2026,
+          12,
+          16
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2027,
+          1,
+          6
+        ],
+        [
+          23,
+          59,
+          59
+        ]
+      ]
+    ],
     "type": 12
   },
   "100": {
@@ -252,12 +422,21 @@
     "param": "Osmanthus Cake|A sweet and aromatic cake said to have come from the Moon Palace! Delicious!<color=#A9F548>（Increase EXP by 5 for 60 minutes）</color>",
     "pic": "guihuagao",
     "platform": "",
+    "time": "stop",
+    "type": 10
+  },
+  "102": {
+    "channel": "",
+    "id": 102,
+    "param": "Candy Cane|It is said that the first candy canes were pure white like the snow. <color=#6dd329>(Increases EXP gained by 5% for 60 minutes).</color> ",
+    "pic": "christmas",
+    "platform": "",
     "time": [
       [
         [
           2026,
-          9,
-          24
+          12,
+          16
         ],
         [
           0,
@@ -268,25 +447,16 @@
       [
         [
           2026,
-          10,
-          8
+          12,
+          31
         ],
         [
-          12,
-          0,
-          0
+          23,
+          59,
+          59
         ]
       ]
     ],
-    "type": 10
-  },
-  "102": {
-    "channel": "",
-    "id": 102,
-    "param": "Candy Cane|It is said that the first candy canes were pure white like the snow. <color=#6dd329>(Increases EXP gained by 5% for 60 minutes).</color> ",
-    "pic": "christmas",
-    "platform": "",
-    "time": "stop",
     "type": 10
   },
   "200": {
@@ -295,7 +465,7 @@
     "param": "",
     "pic": "autumn",
     "platform": "",
-    "time": "always",
+    "time": "stop",
     "type": 13
   },
   "201": {
@@ -316,6 +486,33 @@
     "time": "stop",
     "type": 13
   },
+  "203": {
+    "channel": "",
+    "id": 203,
+    "param": "",
+    "pic": "christmas",
+    "platform": "",
+    "time": "always",
+    "type": 13
+  },
+  "204": {
+    "channel": "",
+    "id": 204,
+    "param": "",
+    "pic": "newyear",
+    "platform": "",
+    "time": "stop",
+    "type": 13
+  },
+  "205": {
+    "channel": "",
+    "id": 205,
+    "param": "",
+    "pic": "springfes",
+    "platform": "",
+    "time": "stop",
+    "type": 13
+  },
   "301": {
     "channel": "",
     "id": 301,
@@ -328,8 +525,26 @@
   "302": {
     "channel": "",
     "id": 302,
-    "param": "51694",
-    "pic": "temp1",
+    "param": "7307",
+    "pic": "temp302",
+    "platform": "",
+    "time": "stop",
+    "type": 3
+  },
+  "303": {
+    "channel": "",
+    "id": 303,
+    "param": "51698",
+    "pic": "temp303",
+    "platform": "",
+    "time": "stop",
+    "type": 3
+  },
+  "304": {
+    "channel": "",
+    "id": 304,
+    "param": "51695",
+    "pic": "temp304",
     "platform": "",
     "time": "stop",
     "type": 3
@@ -768,7 +983,7 @@
     "param": [
       "scene core activity",
       {
-        "coreName": "ActivityRemasterCoreActivityAdaptUI"
+        "coreName": "TianYuTianYuanCoreActivityReUI"
       }
     ],
     "pic": "temp1066",
@@ -810,8 +1025,13 @@
     200,
     201,
     202,
+    203,
+    204,
+    205,
     301,
     302,
+    303,
+    304,
     1001,
     1002,
     1003,
@@ -846,12 +1066,14 @@
     1068
   ],
   "get_id_list_by_type": {
-    "1": [
-      8
-    ],
     "2": [
       1,
       2,
+      3,
+      4,
+      5,
+      6,
+      7,
       9,
       1001,
       1002,
@@ -887,13 +1109,11 @@
       1068
     ],
     "3": [
-      3,
-      4,
-      5,
-      6,
-      7,
+      8,
       301,
-      302
+      302,
+      303,
+      304
     ],
     "9": [
       90,
@@ -913,7 +1133,10 @@
     "13": [
       200,
       201,
-      202
+      202,
+      203,
+      204,
+      205
     ]
   }
 }

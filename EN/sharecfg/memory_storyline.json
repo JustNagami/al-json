@@ -2532,12 +2532,41 @@
     "world_id": ""
   },
   "99": {
+    "bgm": "theme-lefantasque-dream",
+    "chapter": 5,
+    "column": 63,
+    "description": "\"Nice to meet you, my Hero. Allow me to formally introduce myself – I am Le Fantasque! What might your name be?\"",
+    "icon": "InterludeOne_6",
+    "id": 99,
+    "link_event": [
+      100
+    ],
+    "memory_id": [
+      1,
+      388
+    ],
+    "memory_lock": 0,
+    "name": "To You, My Hero",
+    "row": 0,
+    "shipnation": [
+      97,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9
+    ],
+    "sort": 1,
+    "world_id": ""
+  },
+  "100": {
     "bgm": "",
     "chapter": 0,
-    "column": 63,
+    "column": 64,
     "description": "Stay Tuned",
     "icon": "",
-    "id": 99,
+    "id": 100,
     "link_event": "",
     "memory_id": "",
     "memory_lock": 1,
@@ -2646,6 +2675,7 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ]
 }
