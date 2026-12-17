@@ -568710,6 +568710,97 @@
       }
     ]
   },
+  "skill_1011330": {
+    "uiEffect": "",
+    "name": "荣光",
+    "cd": 0,
+    "picture": "0",
+    "desc": "",
+    "painting": 1,
+    "id": 1011330,
+    "castCV": "skill",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": [
+          "TargetAllHelp",
+          "TargetShipTag"
+        ],
+        "arg_list": {
+          "buff_id": 1011332,
+          "ship_tag_list": [
+            "Kongo-Class"
+          ]
+        }
+      }
+    ]
+  },
+  "skill_1011331": {
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "picture": "0",
+    "desc": "",
+    "painting": 1,
+    "id": 1011331,
+    "castCV": "skill",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1011333
+        }
+      }
+    ]
+  },
+  "skill_1011332": {
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "id": 1011332,
+    "picture": "0",
+    "desc": "",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1011334
+        }
+      }
+    ]
+  },
   "skill_1011360": {
     "uiEffect": "",
     "name": "塔萨法隆格逆袭",
@@ -574896,6 +574987,740 @@
     "desc": "杜尔拉汗回复skill",
     "painting": 0,
     "id": 1011714
+  },
+  "skill_1011810": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [],
+    "1": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67721
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67731
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185031
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67722
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67732
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185032
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67723
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67733
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185033
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67724
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67734
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185034
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67725
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67735
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185035
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67726
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67736
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185036
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67727
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67737
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185037
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67728
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67738
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185038
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67729
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67739
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185039
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67730
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67740
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185040
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "战无不胜 +",
+    "cd": 0,
+    "picture": "0",
+    "desc": "战无不胜 +",
+    "painting": 1,
+    "id": 1011810,
+    "castCV": "skill"
+  },
+  "skill_1011811": {
+    "uiEffect": "",
+    "name": "战无不胜 +",
+    "cd": 0,
+    "picture": "0",
+    "desc": "",
+    "painting": 1,
+    "id": 1011811,
+    "castCV": "",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetAllHarm",
+        "arg_list": {
+          "buff_id": 1011813
+        }
+      },
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetAllHarm",
+        "arg_list": {
+          "buff_id": 1011814
+        }
+      },
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1011812
+        }
+      }
+    ]
+  },
+  "skill_1011812": {
+    "uiEffect": "",
+    "name": "战无不胜 +",
+    "cd": 0,
+    "picture": "0",
+    "desc": "",
+    "painting": 1,
+    "id": 1011812,
+    "castCV": "",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1011811
+        }
+      }
+    ]
+  },
+  "skill_1011813": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [],
+    "1": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67711
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67731
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185031
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67712
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67732
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185032
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67713
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67733
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185033
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67714
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67734
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185034
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67715
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67735
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185035
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67716
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67736
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185036
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67717
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67737
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185037
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67718
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67738
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185038
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67719
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67739
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185039
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67720
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 67740
+          }
+        },
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetHarmRandomByWeight",
+          "arg_list": {
+            "weapon_id": 185040
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "战无不胜 +",
+    "cd": 0,
+    "picture": "0",
+    "desc": "战无不胜 +",
+    "painting": 1,
+    "id": 1011813,
+    "castCV": "skill"
   },
   "skill_1011870": {
     "uiEffect": "",
@@ -583930,6 +584755,186 @@
     "desc": "",
     "painting": 1,
     "id": 1013072,
+    "castCV": "skill"
+  },
+  "skill_1013100": {
+    "uiEffect": "",
+    "name": "重点打击",
+    "cd": 0,
+    "picture": "0",
+    "desc": "主炮造成1.5倍伤害",
+    "painting": 1,
+    "id": 1013100,
+    "castCV": "skill",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1013101
+        }
+      }
+    ]
+  },
+  "skill_1013101": {
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillFire",
+        "target_choise": "TargetNil",
+        "arg_list": {
+          "weapon_id": 184961
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184961
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184962
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184963
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184964
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184965
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184966
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184967
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184968
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184969
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184970
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "特殊弹幕开火",
+    "cd": 0,
+    "picture": "1",
+    "desc": "",
+    "painting": 1,
+    "id": 1013101,
     "castCV": "skill"
   },
   "skill_1013140": {
@@ -611231,6 +612236,441 @@
     "painting": 1,
     "id": 1090511,
     "castCV": "skill"
+  },
+  "skill_1090520": {
+    "uiEffect": "",
+    "name": "狼群战术-U522",
+    "cd": 0,
+    "picture": "0",
+    "desc": "出击时，编队中每有一个铁血阵营潜艇角色，自身雷击、命中、装填属性上升1.5%（7.0%）；战斗开始3秒向前移动一段距离并放置水雷Lv.1（Lv.10）（水雷威力依据技能等级），之后回到原处；若编队中还有其他铁血阵营潜艇角色，触发水雷时自身向敌方单位发射一组特殊弹幕Lv.1（Lv.10），被特殊弹幕命中的敌方单位有30%概率进入进水状态（进水伤害依据雷击属性），进水效果不可叠加，持续24秒",
+    "painting": 1,
+    "id": 1090520,
+    "castCV": "skill",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1090522,
+          "delay": 3
+        }
+      }
+    ]
+  },
+  "skill_1090521": {
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "picture": "0",
+    "desc": "",
+    "painting": 0,
+    "id": 1090521,
+    "castCV": "",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1090524
+        }
+      },
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1090525,
+          "delay": 5
+        }
+      },
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1090526,
+          "delay": 5.5
+        }
+      }
+    ]
+  },
+  "skill_1090522": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillFire",
+        "target_choise": "TargetNil",
+        "arg_list": {
+          "weapon_id": 184991
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184991
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184992
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184993
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184994
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184995
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184996
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184997
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184998
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 184999
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185000
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "",
+    "cd": 0,
+    "picture": "0",
+    "desc": "",
+    "painting": 1,
+    "id": 1090522,
+    "castCV": "skill"
+  },
+  "skill_1090523": {
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillFire",
+        "target_choise": "TargetNil",
+        "arg_list": {
+          "weapon_id": 185001
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185001
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185002
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185003
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185004
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185005
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185006
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185007
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185008
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185009
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "targetAniEffect": "",
+          "casterAniEffect": "",
+          "type": "BattleSkillFire",
+          "target_choise": "TargetNil",
+          "arg_list": {
+            "weapon_id": 185010
+          }
+        }
+      ]
+    },
+    "uiEffect": "",
+    "name": "U-522特殊弹幕",
+    "cd": 0,
+    "picture": "0",
+    "desc": "",
+    "painting": 1,
+    "id": 1090523,
+    "castCV": "skill"
+  },
+  "skill_1090530": {
+    "uiEffect": "",
+    "name": "炮术指挥·先锋·伦敦",
+    "cd": 0,
+    "picture": "0",
+    "desc": "提高舰队中所有先锋的炮击属性",
+    "painting": 1,
+    "id": 1090530,
+    "castCV": "skill",
+    "aniEffect": {
+      "effect": "jineng",
+      "offset": [
+        0,
+        -2,
+        0
+      ]
+    },
+    "effect_list": [
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetPlayerVanguardFleet",
+        "arg_list": {
+          "buff_id": 1000
+        }
+      },
+      {
+        "targetAniEffect": "",
+        "casterAniEffect": "",
+        "type": "BattleSkillAddBuff",
+        "target_choise": "TargetSelf",
+        "arg_list": {
+          "buff_id": 1090531
+        }
+      }
+    ]
   },
   "skill_10150530": {
     "uiEffect": "",

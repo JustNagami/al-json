@@ -94979,6 +94979,3510 @@
       }
     ]
   },
+  "beilaosenlin1": {
+    "id": "BEILAOSENLIN1",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "stopbgm": true,
+        "mode": 1,
+        "asideType": 1,
+        "flashout": {
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "돌보는 자의 휴일\n\n<size=45>1 꿈나라로 떠나는 검사자</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "bgName": "star_level_bg_308",
+        "side": 2,
+        "bgm": "story-richang-10",
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "아침 햇살이 블라인드 틈새로 스며들어, 진찰 책상 위에 금빛 그림자를 드리운다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "dur": 1,
+          "black": true,
+          "delay": 0,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "모항, 검사실",
+          3
+        ]
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "지휘관, 손을 여기에 올려놔. 소매는 내가 걷어 줄게.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "잔잔한 음악이 흐르는 검사실에서 부아 벨루는 서랍에서 검사표를 꺼내 오늘의 건강검진을 시작했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "잠시 후……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――평소보다 조금 오래 걸리는 것 같은데?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "최근 들어서야 제시간에 쉬기 시작해서 그런지 여러 수치가 꽤 좋아졌어. 그만큼 더 꼼꼼하게 살펴볼 필요가 있지만 말이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "음…… 심박수, 혈압 모두 정상 범위…… 정신 상태도 평소랑 다름없는 것 같네.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "두통이나 눈의 피로, 집중력이 자꾸 흐트러지는 증상도 이제는 없지?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――응, 꽤 좋아졌어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "축하해, 지휘관. 지금은 건강한 상태야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "앞으로도 지금 상태를 유지하도록 해.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 펜을 들어 건강 상태란에 「양호」라고 적었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――며칠쯤 야근해도 거뜬할 것 같은 기분이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "뭐……? 겨우 상태가 좋아졌는데, 벌써 망쳐 버릴 생각이야?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "검사는 이걸로 끝이야. 10분 뒤에는 수분 보충해. 컵은 네 오른쪽에 있어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "오른쪽을 보니 체온계와 면봉, 아무것도 적혀 있지 않은 편지지 뭉치밖에 보이지 않았다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――컵이 어디……?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 내가 당황한 것도 알아차리지 못한 채 계속 말을 이어 갔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "물은 너무 차갑게 마시지 마. 그리고 아침 공복에 커피를 마시면 위장에 자극이 가니까 먼저 아침을 먹고 마셔.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "눈앞에서 가볍게 손을 흔들어 봤다. 하지만 그녀는 전혀 반응하지 않고 계속 말을 이어 가며 검사표의 여백에 무언가를 적었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "아침을 먹은 뒤에는 집무실까지 산책하는 것도……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그때 펜이 미끄러지며 검사표 위에 길게 잉크 자국이 남았다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……아!",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루의 어깨가 작게 움찔하더니, 화들짝 정신을 차렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "잠시 침묵한 뒤, 그녀는 손에 든 검사표를 내려다봤다. 삐뚤빼뚤한 글씨가 몇 줄 이어져 있었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "존 거 아니야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――아직 아무 말도 안 했는데……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――피곤하면 검사실 침대에서 잠깐 눈 좀 붙이지 그래?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "아니, 아직 성무가 많이 남았어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――일 이야기는 일단 그만하고, 부아 벨루야말로 제대로 쉬고 있는 거 맞아?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "쉬고는 있어. …짧은 시간이지만.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――구체적으로 얼마나?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……3시간 40분 정도.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 갑자기 블라인드에 관심이라도 생긴 듯 창문 쪽으로 시선을 돌렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그러니까 나를 돌보느라 제대로 잠도 못 잤다는 거야?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "휴식이 꼭 잠만을 뜻하는 건 아니야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "음악을 듣거나, 눈을 감고 명상하거나, 성무 사이에 잠깐 눈을 붙이는 것…… 전부 피로 회복에 효과가 있어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "변명하는 부아 벨루에게서 검사표를 압수하고, 새로 그녀를 위한 검사표를 만들기로 했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――이번에는 부아 벨루의 건강검진을 할 차례야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin2": {
+    "id": "BEILAOSENLIN2",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "stopbgm": true,
+        "mode": 1,
+        "asideType": 1,
+        "flashout": {
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "돌보는 자의 휴일\n\n<size=45>2 휴식 중인 부아 벨루</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "bgName": "star_level_bg_308",
+        "bgm": "story-richang-10",
+        "say": "건강검진을 하겠다고는 했지만, 막상 검사표를 손에 들자 빼곡하게 적힌 항목과 비고란에 나도 모르게 눈앞이 아찔해졌다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "dur": 1,
+          "black": true,
+          "delay": 0,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――으음…… 우선 체온부터 재 볼까?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "수면 상태만 확인하는 건데 그렇게까지 꼼꼼하게 검사해야 해?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――첫 검사는 꼼꼼하게 해야지. 안 그래?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 검사표를 힐끗 보고 작게 한숨을 내쉰 뒤 체온계를 받아 들었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……알았어. 시키는 대로 할게.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그렇게 말했지만 체온 측정 결과를 기다리는 동안, 그녀의 시선은 금세 책상 끝에 놓인 서류로 돌아갔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "내가 서류를 조금 멀리 밀어 놓자 부아 벨루의 눈도 서류를 따라 움직였다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――지금은 서류 보는 거 금지야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……정리 상태가 엉망이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――오늘은 신경 쓰지 마. 몸 상태가 좋아지면 업무 효율도 더 올라갈 테니.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "하아…… 설마 지휘관한테 그런 말을 듣는 날이 올 줄이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "검사는 대체로 순조롭게 진행됐다. 부아 벨루는 가끔 서류 쪽으로 시선을 돌리면서도 내 지시에 따라 모든 검사를 성실히 받았다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――미열이 있고 혈압은 조금 높음. 맥박은 정상.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "일시적인 컨디션 변화야. 영향은……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――걱정된단 말이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 입술을 꾹 다물고 뺨을 살짝 붉히더니 더는 반박하지 않았다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――좋아, 다음은 반응 검사야. 램프에 불이 들어오면 버튼을 눌러.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "첫 번째에는 부아 벨루의 반응이 한 박자 늦었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "두 번째에는 불이 들어오기 전에 버튼을 눌러 버렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "세 번째에는 불이 들어온 램프를 몇 초 동안 바라보다가, 갑자기 검사 중이었다는 사실을 떠올린 듯 버튼을 눌렀다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……흥, 잠깐 다른 생각을 해서 그래. 다시 하면 분명 문제없을걸.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――됐어. 세 번의 결과는 이미 전부 기록했으니까.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 방금 버튼을 누른 자신의 손을 바라보며, 조금 분한 듯 작게 콧방귀를 뀌었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――다음은 시선 추적 검사야. 내 손가락을 눈으로 쫓아 봐.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "알았어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "손가락을 세우고 그녀의 눈앞에서 천천히 움직였다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "처음에는 손끝을 잘 따라왔지만, 검사가 길어질수록 반응이 둔해졌다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "……응.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――잘 보고 있어?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "보고 있어…… 다만 시야가 조금……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "목소리는 점점 작아지고, 눈꺼풀은 서서히 눈동자의 절반 이상을 덮었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "듣고…… 있어……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 몸을 작게 움찔 떨더니 내 쪽으로 몸을 기댔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "검사가…… 아직 덜…… 끝났어……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그녀의 이마가 내 어깨에 닿자, 긴장해 있던 몸에서 서서히 힘이 빠져나갔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――검사는 이제 끝났어. 나머지는 내게 맡겨.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "눈을 뜨려고 애쓰는 듯했지만, 속눈썹만 몇 번 작게 떨 뿐 결국 눈을 뜨지는 못했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그럼…… 3분만…… 잘게……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "시간 되면…… 깨워 줘……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "그녀의 목소리는 점점 작아지더니 이내 잠들어 버렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "음악이 흐르는 가운데, 품에 안긴 그녀의 숨소리는 조금씩 차분해졌다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――푹 쉬어, 부아 벨루.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin3": {
+    "id": "BEILAOSENLIN3",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "stopbgm": true,
+        "mode": 1,
+        "asideType": 1,
+        "flashout": {
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "돌보는 자의 휴일\n\n<size=45>3 이른 아침의 건강식</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "bgName": "star_level_bg_570",
+        "side": 2,
+        "bgm": "story-richang-quiet",
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "오전 7시 정각. 그녀를 위해 세워 둔 건강 관리 계획을 실행하기 위해 부아 벨루를 깨우러 방을 찾아갔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "dur": 1,
+          "black": true,
+          "delay": 0,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "부아 벨루의 방",
+          3
+        ]
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "문이 열린 방에 들어가 보니 침대는 사용한 흔적이 없었고, 방 주인은 펜을 쥔 채 책상에 엎드려 곤히 자고 있었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "대답은 없었다. 가까이 다가가 살펴보니 그녀는 펜을 희미하게 움직이며 뭐라고 잠꼬대를 하고 있었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "창고 물자……확인……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그녀의 손에 쥐어진 펜을 조심스럽게 빼냈다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……아!",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "say": "화들짝 잠에서 깬 부아 벨루는 잠시 눈의 초점이 풀려 있었지만, 곧 평소의 침착한 표정으로 돌아왔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……안 잤어. 일찍 일어나 성무 내용을 확인하던 중에 잠깐 눈을 감고 생각을 정리하고 있었을 뿐이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그래그래, 안 잤다는 건 알겠으니까, 먼저 세수하고 와.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "잠깐만. 우선 남은 성무부터 처리하고……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루가 다시 책상 위 서류에 손을 뻗으려 해서 재빨리 서류를 옆으로 치웠다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지휘관?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――이건 나중에 하자.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "전부 간단한 성무야…… 금방 끝낼 수 있어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "적어도 긴급히 처리해야 할 게 없나만 확인하게 해 줘…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――걱정 마. 어제 정말 급한 일은 내게 직접 전달되도록 조정해 뒀으니까.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그래도……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "뺨에 달라붙은 머리카락을 귀 뒤로 넘겨 주고, 살짝 붉어진 뺨을 가볍게 쭉 잡아당겼다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――자, 우선 세수하고 와. 볼에 눌린 자국이 그대로 남았잖아.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――아침은 내가 준비할게.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그, 그럴 수는 없어. 지휘관을 번거롭게 할 수는…… 역시 식당에서……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――아니, 오늘은 부아 벨루에게 영양 가득한 아침을 만들어 주고 싶어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 슬쩍 나를 올려다봤다. 그런 말을 들을 줄은 몰랐던 모양이다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……지휘관이 준비해 주는 아침이라면 남김없이 잘 먹을게.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin4": {
+    "id": "BEILAOSENLIN4",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "stopbgm": true,
+        "mode": 1,
+        "asideType": 1,
+        "flashout": {
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "돌보는 자의 휴일\n\n<size=45>4 보살핌 받으며 먹는 쁘띠 데쥬네</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "bgName": "star_level_bg_570",
+        "bgm": "story-richang-quiet",
+        "say": "예전에 부아 벨루가 알려 준 식사 조언에 따라 그녀에게 간단한 아침 식사를 준비해 줬다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "dur": 1,
+          "black": true,
+          "delay": 0,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "따뜻한 오트밀과 달걀 프라이, 채소, 따뜻한 우유를 차례로 식탁에 올려놓자, 애써 태연한 척하던 부아 벨루의 눈에도 기대감이 어렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "식재료 조합이 아주 합리적이야. 영양 균형도 잘 맞고, 불 조절도 나쁘지 않아……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지휘관이…… 제대로 된 아침을 만들다니…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――이 정도는 할 수 있어. 게다가 전에 건강식 레시피도 몇 가지 알려 줬잖아. 좋은 기회니까 먹어 봐.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 자리에 앉아 오트밀을 조금 떠서 살짝 식힌 뒤 입에 넣었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그러자 갑자기 눈이 반짝이더니, 이번에는 조금 더 많이 떠서 곧바로 입에 넣었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "음, 맛은―― 아…… 뜨거워……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――괜찮아?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "괘, 괜찮아…… 급하게 입에 넣어서 그래. 천천히 먹으면 괜찮아……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――아직 뜨거우니까 천천히 먹어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그녀에게서 숟가락을 받아 오트밀을 후후 불어 식힌 다음, 부아 벨루의 입가에 가져다 댔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "호, 혼자 먹을 수 있어. 이제 실수 안 할 테니……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그럼 한 입만 먹어 봐.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부끄러운 듯 눈을 내리깐 부아 벨루는 귓불까지 붉어진 채 마음을 굳게 먹고 오트밀을 입에 넣었다. 그리고 천천히 삼켰다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――어때?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "이 정도면 뜨겁지 않네…… 맛도 나쁘지 않아…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "보살핌을 받는 게 익숙하지 않은지, 부아 벨루는 갑자기 손을 뻗어 내게서 숟가락을 되찾으려 했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그러다 숟가락 손잡이로 뻗은 손끝이 내 손끝에 닿자, 그녀의 손이 허공에서 멈췄다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "숟가락…… 돌려줘.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "얼굴을 붉힌 채 부아 벨루는 내게서 숟가락을 돌려받았다. 숟가락 손잡이를 쥔 손가락에 살짝 힘이 들어간 것 같았다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "잠시 망설이던 그녀는 아직 손도 대지 않은 내 아침 식사로 시선을 내렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "지휘관, 다른 사람을 돌보기 전에 자기 자신도 챙겨야지.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그녀는 오트밀을 조금 떠서 김이 나지 않을 때까지 정성껏 식힌 뒤, 내 입가에 가져다 댔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――이번엔 네 차례라는 거야?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그래…… 그러니까 어서 아~ 해.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 빈 숟가락을 바라보며, 평소 다른 사람을 돌볼 때의 여유를 되찾으려는 듯했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그래, 그거면 돼. 서로 돌봐 주는 거니까 자기 자신을 챙기는 것도 잊으면 안 돼.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_570",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그럼 다음에는 다시 내가 먹여 줄 차례네.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그렇게 해서 네가 제대로 먹어 준다면야……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_570",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "시간에 맞춰 아침을 먹일 생각이었는데…… 어느새 둘이 번갈아 가며 서로에게 음식을 먹여 주는 시간이 되어 있었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin5": {
+    "id": "BEILAOSENLIN5",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "stopbgm": true,
+        "mode": 1,
+        "asideType": 1,
+        "flashout": {
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "돌보는 자의 휴일\n\n<size=45>5 무단 야근 금지</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "bgName": "star_level_bg_529",
+        "side": 2,
+        "bgm": "story-richang-sooth",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "아침 식사 후, 부아 벨루는 두 사람 몫의 식기를 싱크대로 옮기다가 내 컵을 힐끗 바라봤다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "dur": 1,
+          "black": true,
+          "delay": 0,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "……아까부터 나만 챙기느라 정작 자기 수분 보충은 소홀히 하고 있는 거 같은데?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――응, 잘 챙겨 마실게.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "내가 물을 다 마시는 걸 확인하고 나서야 그녀는 점검을 마쳤다는 듯 고개를 끄덕였다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그런데 주방을 나서자마자 그녀의 시선은 곧장 엉뚱한 방향으로 향했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루, 오전 일정은 산책이야. 산책 경로에 집무실은 없어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "누가 성무를 보겠대? 집무실은 정원에서도 가까우니까, 일정만 조금 바꾸고……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――오전에는 일 안 하기로 약속했잖아?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "전부 오후로 미뤄서 결국 나중에 야근하게 되는 편이 훨씬 건강에 나쁠 것 같은데…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그렇게 말하며 부아 벨루가 주머니에서 단말기를 꺼냈다. 나는 재빨리 손으로 화면을 가렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――늘어난 업무는 내가 처리할 테니까 걱정하지 마. 지금은 몸 상태도 좋으니 그 정도는 어떻게든 할 수 있어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "하아……그…… 지휘관도 예전에 내가 쉬라고 했을 때 말 안 들었으면서.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그러니까 부아 벨루가 모범을 보여 줘야지.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그대로 그녀의 손을 잡고 정원 쪽으로 걸어가기 시작했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 6,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지, 지휘관…! 그냥 산책하는데 손까지 잡을 필요는…!",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――도중에 일하러 도망치면 곤란하니까.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "야, 약속한 건 제대로 지킬게. 그러니까 계속 손을 잡고 있을 필요는……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그렇게 말하면서도 내 손을 마주 잡는 그녀의 손에는 살짝 힘이 들어갔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_529",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――이렇게 손을 잡고 걷고 싶어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그런 걸 무슨 이유라고……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_529",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그래도…… 정원까지라면…… 괜찮아.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "bgName": "star_level_bg_322",
+        "say": "정원에는 방금 물을 준 식물들이 은은한 풀 내음을 풍기고 있었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashout": {
+          "dur": 0.5,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "flashin": {
+          "dur": 0.5,
+          "black": true,
+          "delay": 0.5,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "여기는 공기도 맑고, 바람도 복도에서 부는 것보다 부드러워.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――내 건강 관리 계획이 나쁘지 않단 뜻이지?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "응. 다만…… 이렇게 지휘관에게 보살핌을 받는 건 아직 익숙하지가 않네.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 화단 옆에서 걸음을 멈추더니 바람에 흐트러진 내 소매를 바로잡아 줬다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "평소에는 다들 나를 의지하니까, 나는 그저 성무만 잘 처리하면 됐는데……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지금처럼 챙겨주는 대로 몸을 맡기려니…… 오히려 네게 방해가 되는 건 아닐까 신경 쓰여.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――애초에 부아 벨루를 위해 비워 둔 시간이야. 더 천천히…… 이대로 멈춰 있어도 괜찮아.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그렇다니 다행이네. 지휘관이 곁에 있어 준다면…… 모든 일을 완벽하게 처리하려고 애쓰지 않아도 괜찮을지 몰라.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_322",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그렇게 말한 그녀는 맞잡은 손으로 시선을 내렸다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_322",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그래. 내가 부아 벨루를 의지하는 것처럼……가끔은 나한테도 좀 의지했으면 해.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin6": {
+    "id": "BEILAOSENLIN6",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "stopbgm": true,
+        "mode": 1,
+        "asideType": 1,
+        "flashout": {
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "돌보는 자의 휴일\n\n<size=45>6 눈을 감은 이유</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "산책을 마친 뒤 부아 벨루를 회복실로 데려왔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "dur": 1,
+          "black": true,
+          "delay": 0,
+          "alpha": [
+            1,
+            0
+          ]
+        },
+        "location": [
+          "회복실",
+          3
+        ]
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "방 안에는 그녀가 평소 즐겨 듣는 잔잔한 음악이 흐르고 있었고, 반쯤 내려온 블라인드 사이로 적당한 햇살이 들어오고 있었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――점심시간은 여기서 보내자.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "확실히 쉬기에 좋은 환경이네. 조명이나 실내 온도, 음악 모두 적당해…… 그런데 지휘관, 언제 준비한 거야?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――아침에 부아 벨루를 데리러 가는 길에.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지휘관, 오늘…… 그렇게 일찍 일어났어? 나 때문에?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――응. 제대로 준비해 두고 싶었거든.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……지휘관이 그렇게까지 말한다면 20분만 쉴게.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "그 이상 자면 일어난 뒤에도 머리가 멍해서 오후 성무에 지장이 생길지도 모르니까.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그녀는 리클라이닝 의자에 앉아 두 손을 무릎 위에 가지런히 올렸다. 낮잠을 자기에는 조금 지나치게 공손한 자세였다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――아직 쉴 준비가 안 된 것 같은데?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "응. 갑자기 쉬라고 해도 머릿속이 온통 일 생각뿐이라…… 도저히 마음이 편해지질 않아……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그럼 두피 마사지는 어때? 머릿속을 비울 수 있을지도 몰라.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "side": 2,
+        "say": "그걸로 휴식의 효율이 높아진다면……부탁할게.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "옆에 앉아 손가락 끝으로 그녀의 관자놀이 부근을 부드럽게 눌렀다. 처음에는 허리를 꼿꼿이 세우고 있던 부아 벨루도 마사지가 이어지자 점차 긴장을 풀었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……세기가 나쁘지 않네. 곧 내 실력을 따라잡겠어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――부아 벨루에게 인정받다니 영광이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "너무 우쭐대지는 마……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 이윽고 눈을 감았다. 잠시 후 그녀는 내 손목 바로 옆에 손을 가져다 놓았다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지휘관도 잠깐 눈을 감고 쉬어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "서로 의지하기로…… 약속했잖아.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――좋아.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "자리에 누워 부아 벨루를 품에 끌어안았다. 그녀의 몸이 순간 굳었지만, 이내 편안하게 풀어지는 것이 느껴졌다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……이 자세, 평범한 낮잠 자세는 아닌 거 같은데.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지휘관……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "say": "그녀의 목소리는 작아서 흐르는 음악에 녹아드는 듯했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 9,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "정말, 마음이 놓여……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "어느새 나도 눈을 감고 있었다. 회복실의 잔잔한 음악과 평온한 숨소리에 둘러싸여, 그녀와 함께 오후를 잠으로 보냈다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
+  "beilaosenlin7": {
+    "id": "BEILAOSENLIN7",
+    "mode": 2,
+    "fadeOut": 1.5,
+    "scripts": [
+      {
+        "stopbgm": true,
+        "mode": 1,
+        "asideType": 1,
+        "flashout": {
+          "dur": 1,
+          "black": true,
+          "alpha": [
+            0,
+            1
+          ]
+        },
+        "sequence": [
+          [
+            "돌보는 자의 휴일\n\n<size=45>7 늘 함께하는 돌봄</size>",
+            1
+          ]
+        ]
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "bgName": "star_level_bg_308",
+        "bgm": "story-richang-light",
+        "say": "회복실",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        },
+        "flashin": {
+          "dur": 1,
+          "black": true,
+          "delay": 0,
+          "alpha": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "side": 2,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "say": "눈을 떠 보니 어느덧 해가 저물 무렵이었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "부아 벨루는 단말기를 손에 든 채 내 옆에 앉아 있었다. 막 잠에서 깨어나서인지 머리카락이 조금 흐트러져 있었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "지휘관, 벌써 오후 4시야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "20분만 쉬려고 했는데 벌써 이렇게 시간이 지나다니…… 나, 푹 잠들어 버렸나 봐.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그녀는 서둘러 단말기를 켜려다가 실수로 책상 끝에 놓인 컵을 넘어뜨릴 뻔했다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――우선 물이라도 마시고 한숨 돌려. 일어나자마자 단말기를 보면 머리가 아파질 거야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 3,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……평소 지휘관한테 내가 하던 말이네.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "한마디 지적하면서도 그녀는 컵에 든 물을 조금 마시더니 그대로 컵을 내게 돌려줬다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지휘관도 마셔.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "내가 물을 마시는 동안 단말기를 확인하던 부아 벨루는 눈을 동그랗게 떴다. 긴급한 안건은 하나도 없었고, 읽지 않은 메시지도 없었다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "어? 지휘관…… 설마 내가 자는 동안 혼자서 전부 처리한 거야…?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――나 혼자 한 게 아니야. 잊지 마. 여긴 혼자 싸우는 곳이 아니라는 걸.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――평소 부아 벨루가 업무 흐름을 잘 정리해 둔 덕분에 다른 사람들에게도 쉽게 인계할 수 있었어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――내일 확인해야 할 일이 몇 가지 있긴 하지만, 메모를 남겨 뒀어.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 5,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그러니까…… 시간을 들여 처리해야 했던 성무가 내가 자는 사이에…… 전부 끝났다는 거야?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 4,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "꿈속에서 처리한 게 아니라…… 다들 열심히 도와준 덕분에……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "화면 가장자리에 손끝을 댄 채, 그녀는 한동안 단말기를 바라봤다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……하아―― 평소에는 왜 성무가 계속 늘어나냐며 불평했는데, 막상 누군가에게 맡기니 왠지 허전하네.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 7,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "마치 내가 열심히 해 온 게 아무 의미도 없었던 것 같아……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――그렇지 않아. 이렇게 다들 업무를 이어받을 수 있었던 건 부아 벨루가 평소에 열심히 해 온 덕분이야.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "……그렇게 말해 주니 오늘 늦잠을 잔 것도 아주 의미 없는 일은 아니었던 것 같네.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그녀는 다시 단말기를 확인하고 새로운 알림이 없는 것을 확인한 뒤에야 화면을 껐다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "오늘 남은 시간은 이대로 쉬자.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "지휘관도 쉬어. 나 때문에 일찍 일어났으니까 제대로 휴식을 보충해야지.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――아까처럼 다시 같이 쉬는 건 어때?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "뭐, 이미 오래 자버렸으니 조금 더 잔다고 문제가 되진 않겠지.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 0,
+        "nameColor": "#A9F548FF",
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "side": 2,
+        "portrait": "zhihuiguan",
+        "say": "――조금 더 가까이 다가가도 돼?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "응……",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "withoutActorName": true,
+        "hideRecordIco": true,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "느긋한 음악이 흐르는 가운데, 부아 벨루는 살며시 내 어깨에 기댔다.",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "actor": 806010,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "hidePaintObj": true,
+        "dir": 1,
+        "nameColor": "#A9F548FF",
+        "say": "지휘관, 건강 관리는 꾸준히 오래 지속하는 게 중요해…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 2,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "앞으로는 꼭 쉴게. 네 보살핌을 받는 것도 익숙해지도록 노력할 테니까…",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      },
+      {
+        "expression": 8,
+        "side": 2,
+        "bgName": "star_level_bg_308",
+        "dir": 1,
+        "actor": 806010,
+        "nameColor": "#A9F548FF",
+        "hidePaintObj": true,
+        "say": "그러니까…… 계속 내 곁에 있어 줄래?",
+        "typewriter": {
+          "speed": 0.05,
+          "speedUp": 0.01
+        }
+      }
+    ]
+  },
   "beili1": {
     "fadeOut": 1.5,
     "mode": 2,
@@ -1023752,7 +1027256,7 @@
     "247500": "MAOZIHUODONG16",
     "665201": "1896002",
     "254700": "WEICENGHUNHE27",
-    "403200": "JIDIFENGBAO2",
+    "900036": "XIANGCHEYUTIANQIONGZHIYIN29",
     "261300": "SHENGYONGQU3",
     "117100": "SHENGDAN01",
     "707400": "QIWUYUTIANYUANZHISHANG4",
@@ -1023764,7 +1027268,7 @@
     "228700": "OUXIANGHUODONG7",
     "225100": "JUNHEBOSS1",
     "665200": "FANLONGNEIDESHENGUANG19-2",
-    "265500": "XIAWANJIANDEFANJI5",
+    "900035": "XIANGCHEYUTIANQIONGZHIYIN28",
     "405200": "JIDIFENGBAO18-2",
     "651800": "XINGGUANGXIADEYUHUI14",
     "210700": "FENGBAOQIANXI7",
@@ -1023775,7 +1027279,7 @@
     "240500": "FUYINGYINGHUA5",
     "214300": "XIANGTINGLIAOFA13",
     "207100": "TIEXUEYUYINFU21",
-    "242400": "FUYINGYINGHUA24",
+    "900009": "XIANGCHEYUTIANQIONGZHIYIN9",
     "251300": "MIWUZHIXIA3",
     "247700": "MAOZIHUODONG18",
     "132400": "KAIXUE04",
@@ -1023783,11 +1027287,11 @@
     "491600": "CONGLINGKAISHIMOWANG25-2",
     "260300": "YESEXIADEGUITU3",
     "117200": "SHENGDAN02",
-    "246300": "MAOZIHUODONG4",
+    "900007": "XIANGCHEYUTIANQIONGZHIYIN7",
     "229700": "OUXIANGHUODONG17",
     "630700": "HUANXINGCANGHONGZHIYAN15",
     "1004800": "GUOQING7",
-    "222200": "SHENSHENGDEBEIXIJU22",
+    "900012": "XIANGCHEYUTIANQIONGZHIYIN12-1",
     "683100": "GAOTASHANGDEQIANGWEI1",
     "221400": "SHENSHENGDEBEIXIJU14",
     "228900": "OUXIANGHUODONG9",
@@ -1023802,7 +1027306,7 @@
     "263000": "SHENGYONGQU20",
     "221700": "SHENSHENGDEBEIXIJU17",
     "214500": "XIANGTINGLIAOFA15",
-    "181500": "DACHAOSHENGDAN5",
+    "900016": "XIANGCHEYUTIANQIONGZHIYIN13",
     "631200": "HUANXINGCANGHONGZHIYAN19",
     "685300": "GAOTASHANGDEQIANGWEI19",
     "128400": "LINGDONG04",
@@ -1023814,7 +1027318,7 @@
     "155100": "FAXI11",
     "263200": "SHENGYONGQU22",
     "117300": "SHENGDAN03",
-    "263100": "SHENGYONGQU21",
+    "900015": "XIANGCHEYUTIANQIONGZHIYIN12-4",
     "1005600": "GUOQING15",
     "248000": "MAOZIHUODONG21",
     "240800": "FUYINGYINGHUA8",
@@ -1023830,7 +1027334,7 @@
     "154600": "FAXI06",
     "262500": "SHENGYONGQU15",
     "1006000": "GUOQING19",
-    "119400": "DONGHUO04",
+    "900019": "XIANGCHEYUTIANQIONGZHIYIN16",
     "242000": "FUYINGYINGHUA20",
     "201200": "BSMXU2",
     "128500": "LINGDONG05",
@@ -1023904,7 +1027408,7 @@
     "262100": "SHENGYONGQU11",
     "185500": "TIANCHENGHUODONG5",
     "667400": "FANLONGNEIDESHENGUANG35",
-    "251400": "MIWUZHIXIA4",
+    "900038": "XIANGCHEYUTIANQIONGZHIYIN31",
     "664700": "FANLONGNEIDESHENGUANG15",
     "246100": "MAOZIHUODONG2",
     "215300": "XIANGTINGLIAOFA23",
@@ -1023919,23 +1027423,23 @@
     "710100": "QIWUYUTIANYUANZHISHANG29",
     "666900": "FANLONGNEIDESHENGUANG30",
     "214800": "XIANGTINGLIAOFA18",
-    "154400": "FAXI04",
+    "900042": "XIANGCHEYUTIANQIONGZHIYIN35-1",
     "129300": "LINGDONG13",
     "121400": "SHANCHENG04",
     "248100": "MAOZIHUODONG22",
-    "127500": "XIAOTIANE5",
+    "900043": "XIANGCHEYUTIANQIONGZHIYIN36-1",
     "117700": "SHENGDAN07",
     "154100": "FAXI01",
     "489500": "CONGLINGKAISHIMOWANG11-2",
     "248900": "MAOZIHUODONG30",
     "252400": "WEICENGHUNHE4",
     "248800": "MAOZIHUODONG29",
-    "204400": "U73HUOYUE4",
+    "900049": "XIANGCHEYUTIANQIONGZHIYIN42",
     "128700": "LINGDONG07",
     "240300": "FUYINGYINGHUA3",
     "215200": "XIANGTINGLIAOFA22",
     "1005500": "GUOQING14",
-    "253900": "WEICENGHUNHE19",
+    "900046": "XIANGCHEYUTIANQIONGZHIYIN39",
     "653000": "XINGGUANGXIADEYUHUI22-3",
     "241300": "FUYINGYINGHUA13",
     "631400": "HUANXINGCANGHONGZHIYAN21",
@@ -1023950,7 +1027454,7 @@
     "117800": "SHENGDAN08",
     "251100": "MIWUZHIXIA1",
     "121500": "SHANCHENG05",
-    "129000": "LINGDONG10",
+    "900050": "XIANGCHEYUTIANQIONGZHIYIN43",
     "246600": "MAOZIHUODONG7",
     "491700": "CONGLINGKAISHIMOWANG26-1",
     "491800": "CONGLINGKAISHIMOWANG26-2",
@@ -1024148,11 +1027652,11 @@
     "666100": "FANLONGNEIDESHENGUANG27-2",
     "685500": "GAOTASHANGDEQIANGWEI21",
     "685700": "GAOTASHANGDEQIANGWEI23",
-    "685800": "GAOTASHANGDEQIANGWEI24",
+    "900002": "XIANGCHEYUTIANQIONGZHIYIN2",
     "205400": "TIEXUEYUYINFU4",
     "261200": "SHENGYONGQU2",
     "686100": "GAOTASHANGDEQIANGWEI26-2",
-    "686200": "GAOTASHANGDEQIANGWEI26-3",
+    "900003": "XIANGCHEYUTIANQIONGZHIYIN3",
     "686300": "GAOTASHANGDEQIANGWEI27",
     "132300": "KAIXUE03",
     "686400": "GAOTASHANGDEQIANGWEI28",
@@ -1024292,9 +1027796,9 @@
     "710700": "QIWUYUTIANYUANZHISHANG35",
     "710800": "QIWUYUTIANYUANZHISHANG36",
     "710900": "QIWUYUTIANYUANZHISHANG37",
-    "711000": "QIWUYUTIANYUANZHISHANG38",
+    "1996012": "1996002",
     "711100": "QIWUYUTIANYUANZHISHANG39",
-    "632200": "HUANXINGCANGHONGZHIYAN26-2",
+    "1996013": "1996003",
     "675200": "YANGQIYUJINZHIQI2",
     "702800": "QIYUANXIADEMIMI16-2",
     "710000": "QIWUYUTIANYUANZHISHANG28",
@@ -1024325,10 +1027829,15 @@
     "1916011": "1916001",
     "1916012": "1916002",
     "229900": "OUXIANGHUODONG19",
+    "900001": "XIANGCHEYUTIANQIONGZHIYIN1",
     "701800": "QIYUANXIADEMIMI8",
     "707300": "QIWUYUTIANYUANZHISHANG3",
+    "685800": "GAOTASHANGDEQIANGWEI24",
+    "686200": "GAOTASHANGDEQIANGWEI26-3",
     "229100": "OUXIANGHUODONG11",
+    "900004": "XIANGCHEYUTIANQIONGZHIYIN4",
     "664100": "FANLONGNEIDESHENGUANG11",
+    "900005": "XIANGCHEYUTIANQIONGZHIYIN5",
     "266100": "XIAWANJIANDEFANJI11",
     "653400": "XINGGUANGXIADEYUHUI24",
     "404200": "JIDIFENGBAO9",
@@ -1024336,49 +1027845,96 @@
     "488100": "CONGLINGKAISHIMOWANG1",
     "278700": "HUAPOHAIKONGZHIYI7",
     "221900": "SHENSHENGDEBEIXIJU19",
+    "900006": "XIANGCHEYUTIANQIONGZHIYIN6",
     "211100": "I56XIAOFU1",
     "240900": "FUYINGYINGHUA9",
     "255300": "WEICENGHUNHE33",
+    "246300": "MAOZIHUODONG4",
+    "900008": "XIANGCHEYUTIANQIONGZHIYIN8",
+    "242400": "FUYINGYINGHUA24",
+    "1996016": "1996006",
+    "900011": "XIANGCHEYUTIANQIONGZHIYIN11",
+    "1996017": "1996007",
+    "900013": "XIANGCHEYUTIANQIONGZHIYIN12-2",
     "230100": "OUXIANGHUODONG21",
     "653900": "XINGGUANGXIADEYUHUI27-3",
     "632300": "HUANXINGCANGHONGZHIYAN26-3",
     "194100": "AISAIKESIBOSS1",
+    "900014": "XIANGCHEYUTIANQIONGZHIYIN12-3",
     "653901": "1886005",
     "229300": "OUXIANGHUODONG13",
     "665800": "FANLONGNEIDESHENGUANG25",
+    "263100": "SHENGYONGQU21",
     "185100": "TIANCHENGHUODONG1",
+    "181500": "DACHAOSHENGDAN5",
     "404600": "JIDIFENGBAO13",
+    "900017": "XIANGCHEYUTIANQIONGZHIYIN14",
     "488500": "CONGLINGKAISHIMOWANG4",
+    "900018": "XIANGCHEYUTIANQIONGZHIYIN15",
+    "119400": "DONGHUO04",
     "222100": "SHENSHENGDEBEIXIJU21",
     "708500": "QIWUYUTIANYUANZHISHANG14-2",
     "211300": "I56XIAOFU3",
     "632800": "HUANXINGCANGHONGZHIYAN31",
     "701300": "QIYUANXIADEMIMI3",
+    "900020": "XIANGCHEYUTIANQIONGZHIYIN17",
     "632301": "1856004",
+    "900021": "XIANGCHEYUTIANQIONGZHIYIN18",
+    "900022": "XIANGCHEYUTIANQIONGZHIYIN19",
+    "900023": "XIANGCHEYUTIANQIONGZHIYIN20",
+    "900025": "XIANGCHEYUTIANQIONGZHIYIN22",
+    "900026": "XIANGCHEYUTIANQIONGZHIYIN23",
+    "900028": "XIANGCHEYUTIANQIONGZHIYIN23-2",
+    "900030": "XIANGCHEYUTIANQIONGZHIYIN23-4",
     "132100": "KAIXUE01",
+    "900031": "XIANGCHEYUTIANQIONGZHIYIN24",
     "241200": "FUYINGYINGHUA12",
     "248400": "MAOZIHUODONG25",
+    "900034": "XIANGCHEYUTIANQIONGZHIYIN27",
+    "265500": "XIAWANJIANDEFANJI5",
+    "403200": "JIDIFENGBAO2",
+    "900037": "XIANGCHEYUTIANQIONGZHIYIN30",
     "216000": "XIANGTINGLIAOFA30",
     "405000": "JIDIFENGBAO17",
     "651400": "XINGGUANGXIADEYUHUI12-1",
     "488900": "CONGLINGKAISHIMOWANG8",
+    "251400": "MIWUZHIXIA4",
     "703800": "QIYUANXIADEMIMI24",
+    "900039": "XIANGCHEYUTIANQIONGZHIYIN32-1",
     "230400": "OUXIANGHUODONG24",
     "707500": "QIWUYUTIANYUANZHISHANG5",
+    "900040": "XIANGCHEYUTIANQIONGZHIYIN33-1",
     "205200": "TIEXUEYUYINFU2",
     "685900": "GAOTASHANGDEQIANGWEI25",
+    "900041": "XIANGCHEYUTIANQIONGZHIYIN34-1",
     "664300": "FANLONGNEIDESHENGUANG13",
+    "154400": "FAXI04",
     "1005100": "GUOQING10",
+    "127500": "XIAOTIANE5",
+    "900044": "XIANGCHEYUTIANQIONGZHIYIN37-1",
+    "900045": "XIANGCHEYUTIANQIONGZHIYIN38",
+    "253900": "WEICENGHUNHE19",
     "651900": "XINGGUANGXIADEYUHUI15",
     "630300": "HUANXINGCANGHONGZHIYAN11-3",
     "252200": "WEICENGHUNHE2",
     "248600": "MAOZIHUODONG27",
+    "900047": "XIANGCHEYUTIANQIONGZHIYIN40",
+    "900048": "XIANGCHEYUTIANQIONGZHIYIN41",
+    "204400": "U73HUOYUE4",
+    "129000": "LINGDONG10",
+    "1996011": "1996001",
     "216200": "XIANGTINGLIAOFA32",
+    "711000": "QIWUYUTIANYUANZHISHANG38",
     "489300": "CONGLINGKAISHIMOWANG10-2",
+    "632200": "HUANXINGCANGHONGZHIYAN26-2",
+    "1996014": "1996004",
+    "1996015": "1996005",
+    "900010": "XIANGCHEYUTIANQIONGZHIYIN10",
     "252300": "WEICENGHUNHE3",
     "248700": "MAOZIHUODONG28",
     "185600": "TIANCHENGHUODONG6",
     "630800": "HUANXINGCANGHONGZHIYAN16",
+    "222200": "SHENSHENGDEBEIXIJU22",
     "652401": "1886003",
     "1005900": "GUOQING18",
     "155000": "FAXI10",
@@ -1024528,6 +1028084,7 @@
     "154300": "FAXI03",
     "120600": "DONGHUO16",
     "229200": "OUXIANGHUODONG12",
+    "900024": "XIANGCHEYUTIANQIONGZHIYIN21",
     "247200": "MAOZIHUODONG13",
     "266300": "XIAWANJIANDEFANJI13",
     "254400": "WEICENGHUNHE24",
@@ -1024543,13 +1028100,17 @@
     "664000": "FANLONGNEIDESHENGUANG10",
     "261800": "SHENGYONGQU8",
     "491200": "CONGLINGKAISHIMOWANG22-2",
+    "900029": "XIANGCHEYUTIANQIONGZHIYIN23-3",
     "708400": "QIWUYUTIANYUANZHISHANG14-1",
     "654300": "XINGGUANGXIADEYUHUI31",
     "632700": "HUANXINGCANGHONGZHIYAN30",
     "701200": "QIYUANXIADEMIMI2",
     "240200": "FUYINGYINGHUA2",
+    "900027": "XIANGCHEYUTIANQIONGZHIYIN23-1",
     "247400": "MAOZIHUODONG15",
+    "900032": "XIANGCHEYUTIANQIONGZHIYIN25",
     "254600": "WEICENGHUNHE26",
+    "900033": "XIANGCHEYUTIANQIONGZHIYIN26",
     "204200": "U73HUOYUE2",
     "262200": "SHENGYONGQU12",
     "215000": "XIANGTINGLIAOFA20",
@@ -1033455,13 +1037016,13 @@
     "8218": null,
     "8219": null,
     "8220": null,
-    "8221": null,
-    "8222": null,
-    "8223": null,
-    "8224": null,
-    "8225": null,
-    "8226": null,
-    "8227": null,
+    "8221": "BEILAOSENLIN1",
+    "8222": "BEILAOSENLIN2",
+    "8223": "BEILAOSENLIN3",
+    "8224": "BEILAOSENLIN4",
+    "8225": "BEILAOSENLIN5",
+    "8226": "BEILAOSENLIN6",
+    "8227": "BEILAOSENLIN7",
     "8228": null,
     "8229": null,
     "8230": null,
@@ -1037837,6 +1041398,7 @@
     "3100094": "ISLAND1001035_1",
     "3100090": "ISLAND1001045_1",
     "3100088": "ISLAND1001046",
+    "91006": "SYG006",
     "3100082": "ISLAND1001040",
     "3100078": "ISLAND1001036_2",
     "3100077": "ISLAND1001036_1",
@@ -1037850,23 +1041412,23 @@
     "3100058": "ISLAND1001031_3",
     "3100054": "ISLAND1001030_4",
     "3100052": "ISLAND1001030_2",
-    "3100050": "ISLAND1001030",
     "190033": "W1200",
     "300120": "WorldG012",
+    "3100046": "ISLAND1001028",
     "3100044": "ISLAND1001027",
     "3100042": "ISLAND1001026",
     "3100040": "ISLAND1001024",
-    "3100038": "ISLAND1001022_2",
     "100027": "WORLD106A",
+    "3100036": "ISLAND1001022",
     "3100034": "ISLAND1001021",
     "3100032": "ISLAND1001020",
     "3100030": "ISLAND1001019",
     "3100028": "ISLAND1001017",
     "3100026": "ISLAND1001016_1",
-    "3100022": "ISLAND1001015_1",
     "90044": "NG0044",
-    "3100016": "ISLAND1001011",
+    "3100018": "ISLAND1001013",
     "190034": "W1201",
+    "2000068": "LINGHANGYUANTANXIN17",
     "3100010": "ISLAND1001006_1",
     "3100006": "ISLAND1001003",
     "3100004": "ISLAND1001002",
@@ -1037881,23 +1041443,23 @@
     "3000029": "ISLAND_GUIDE_29",
     "3000027": "ISLAND_GUIDE_27",
     "3000026": "ISLAND_GUIDE_26",
-    "3000025": "ISLAND_GUIDE_25",
     "190035": "W1202",
-    "3000017": "ISLAND_GUIDE_17",
+    "3000022": "ISLAND_GUIDE_22",
     "40131": "AIGUANQIA11",
+    "3000015": "ISLAND_GUIDE_15",
     "3000012": "ISLAND_GUIDE_12",
     "3000009": "ISLAND_GUIDE_9",
     "3000007": "ISLAND_GUIDE_7",
     "3000004": "ISLAND_GUIDE_4",
-    "3000002": "ISLAND_GUIDE_2",
     "100026": "WORLD105E",
+    "2500004": "HOLIDAY_4",
     "2500002": "HOLIDAY_2",
-    "2300001": "NEW_MAIL_GUIDE",
     "90047": "NG0046",
+    "2200006": "DORM3D_GUIDE_06",
     "2200002": "DORM3D_GUIDE_02",
     "2100040": "tb2_16",
-    "2100038": "tb2_14",
     "190036": "W1203",
+    "2100037": "tb2_13",
     "2200004": "DORM3D_GUIDE_04",
     "2100034": "tb2_10",
     "2100032": "tb2_8",
@@ -1037907,59 +1041469,61 @@
     "2100022": "tb_22",
     "2100018": "tb_18",
     "2100016": "tb_16",
+    "300110": "WorldG011",
     "2100007": "tb_7",
     "2100004": "tb_4",
     "2100002": "tb_2",
     "90031": "NG0030",
-    "2000213": "TANSUOZHEYANGCHENGJIHUA40",
-    "190068": "W610008",
     "190037": "W2001",
-    "1719601": "1719601",
+    "190068": "W610008",
+    "190133": "WTask310C",
+    "2000196": "TANSUOZHEYANGCHENGJIHUA23",
     "100206": "WORLD302B",
     "190065": "W610005",
     "2000180": "TANSUOZHEYANGCHENGJIHUA7",
     "2000064": "LINGHANGYUANTANXIN13",
     "1978002": "1978002",
     "2000132": "LINGYANGZHEXINZHIXUYU4",
-    "2000002": "LINGHANGYUANYANGCHENGJIHUA3",
-    "190080": "W612001",
     "100025": "WORLD105D",
+    "190080": "W612001",
+    "90034": "NG0033",
     "2049602": "2049602",
     "100207": "WORLD303A",
-    "1886005": "1886005",
-    "90035": "NG0034",
     "190038": "W2002",
     "316000": "WorldG160",
+    "2000111": "LINGYANGZHEYANGCHENGJIHUA30",
+    "40125": "AIGUANQIA5",
     "2000079": "LINGHANGYUANTANXIN28",
     "40032": "LINKPREHEAT25",
-    "2000164": "TANSUOZHEXINZHIXUYU1",
-    "90032": "NG0031",
     "100420": "WORLD507E",
-    "2000100": "LINGYANGZHEYANGCHENGJIHUA19",
-    "2000127": "LINGYANGZHEYANGCHENGJIHUA46",
+    "90032": "NG0031",
+    "100201": "WORLD300A",
     "20005": "CHANGDAO5",
+    "2000127": "LINGYANGZHEYANGCHENGJIHUA46",
+    "2000148": "LINGYANGZHELAIFANGJISHI9",
     "2000052": "LINGHANGYUANTANXIN1",
     "2000123": "LINGYANGZHEYANGCHENGJIHUA42",
     "90033": "NG0032_1",
-    "100202": "GWORLD300A",
-    "2000117": "LINGYANGZHEYANGCHENGJIHUA36",
     "40037": "LINKPREHEAT30",
     "190039": "W2008",
+    "2000116": "LINGYANGZHEYANGCHENGJIHUA35",
+    "2000049": "LINGHANGYUANHAOGANDU6",
+    "2000085": "LINGYANGZHEYANGCHENGJIHUA4",
     "300200": "WorldG020",
     "40126": "AIGUANQIA6",
-    "2000107": "LINGYANGZHEYANGCHENGJIHUA26",
+    "40130": "AIGUANQIA10",
     "90022": "NG0021",
     "311000": "WorldG110",
-    "40130": "AIGUANQIA10",
+    "100203": "WORLD300B",
     "2100008": "tb_8",
     "2100010": "tb_10",
-    "2100012": "tb_12",
+    "100024": "WORLD105C",
     "40142": "AIGUANQIA22",
     "40111": "AIJINGHUA1",
-    "100024": "WORLD105C",
+    "190040": "W2009",
     "2100020": "tb_20",
     "40018": "LINKPREHEAT11-1",
-    "190040": "W2009",
+    "2100026": "tb2_2",
     "100002": "GWORLD101A",
     "2100030": "tb2_6",
     "3100056": "ISLAND1001031_1",
@@ -1037967,39 +1041531,38 @@
     "1868002": "1868002",
     "190020": "W1123",
     "190086": "W1009",
-    "1878004": "1878004",
-    "2000124": "LINGYANGZHEYANGCHENGJIHUA43",
-    "1878003": "1878003",
     "1916001": "1916001",
-    "2100042": "tb2_18",
+    "2000124": "LINGYANGZHEYANGCHENGJIHUA43",
     "1916002": "1916002",
+    "2000125": "LINGYANGZHEYANGCHENGJIHUA44",
+    "2100042": "tb2_18",
+    "2000126": "LINGYANGZHEYANGCHENGJIHUA45",
     "1878005": "1878005",
     "1645002": "1645002",
     "300022": "WorldG002_2",
     "90020": "HJDMB001",
     "2000101": "LINGYANGZHEYANGCHENGJIHUA20",
-    "3100020": "ISLAND1001014",
-    "100003": "GWORLD101B",
-    "3100024": "ISLAND1001015_3",
     "100031": "WORLD106E",
-    "3100012": "ISLAND1001008",
+    "100003": "GWORLD101B",
     "190025": "W1132",
     "40145": "DAFUWENGEVENT1-1",
+    "3100012": "ISLAND1001008",
+    "2000108": "LINGYANGZHEYANGCHENGJIHUA27",
     "2000109": "LINGYANGZHEYANGCHENGJIHUA28",
     "2000110": "LINGYANGZHEYANGCHENGJIHUA29",
     "2000010": "LINGHANGYUANYANGCHENGJIHUA11",
     "315100": "WorldG151",
     "3100008": "ISLAND1001005",
-    "1360004": "1360004",
     "90021": "NG0020",
+    "100105": "WORLD202A",
     "40050": "LINKPREHEAT14-2",
     "40019": "LINKPREHEAT12-1",
-    "40105": "AIRICHANG5",
+    "190110": "W2015B",
     "2036005": "2036005",
-    "50010": "LUCK99901",
-    "90026": "NG0025",
     "190026": "W1133",
-    "90011": "NG0011",
+    "90026": "NG0025",
+    "2000065": "LINGHANGYUANTANXIN14",
+    "100106": "WORLD202B",
     "190096": "W1116",
     "1868003": "1868003",
     "2036004": "2036004",
@@ -1038007,144 +1041570,142 @@
     "2036006": "2036006",
     "3120014": "ISLAND_STORYNPC_PATH_15",
     "190029": "W1136",
-    "190095": "W1112",
-    "312200": "WorldG122",
     "40036": "LINKPREHEAT29",
     "50011": "LUCK19902",
+    "3120010": "ISLAND_STORYNPC_PATH_11",
+    "40020": "LINKPREHEAT13-1",
     "3120004": "ISLAND_STORYNPC_PATH_5",
-    "3120006": "ISLAND_STORYNPC_PATH_7",
-    "3120000": "ISLAND_STORYNPC_PATH_1",
     "100030": "WORLD106D",
+    "3120000": "ISLAND_STORYNPC_PATH_1",
+    "40127": "AIGUANQIA7",
+    "2000060": "LINGHANGYUANTANXIN9",
     "2000011": "LINGHANGYUANYANGCHENGJIHUA12",
-    "90010": "NG0010",
+    "40105": "AIRICHANG5",
     "190094": "W1103",
-    "100105": "WORLD202A",
+    "40012": "LINKPREHEAT5-1",
     "2000004": "LINGHANGYUANYANGCHENGJIHUA5",
-    "91006": "SYG006",
+    "300021": "WorldG002_1",
     "2000036": "LINGHANGYUANYANGCHENGJIHUA37",
     "2078005": "2078005",
     "2066005": "2066005",
     "40129": "AIGUANQIA9",
     "2066002": "2066002",
-    "2000060": "LINGHANGYUANTANXIN9",
-    "90024": "NG0023",
-    "40020": "LINKPREHEAT13-1",
     "190028": "W1135",
-    "3120010": "ISLAND_STORYNPC_PATH_11",
+    "3120006": "ISLAND_STORYNPC_PATH_7",
+    "90024": "NG0023",
+    "312200": "WorldG122",
+    "190095": "W1112",
     "91007": "Yumia_atelier",
     "2000035": "LINGHANGYUANYANGCHENGJIHUA36",
     "3130010": "ISLANDSIDE00111",
     "3130008": "ISLANDSIDE00109",
     "3130006": "ISLANDSIDE00107",
-    "2000065": "LINGHANGYUANTANXIN14",
+    "50010": "LUCK99901",
     "190092": "W1032",
     "2000040": "LINGHANGYUANYANGCHENGJIHUA41",
     "1956004": "1956004",
     "2000041": "LINGHANGYUANYANGCHENGJIHUA42",
     "1956002": "1956002",
-    "2000020": "LINGHANGYUANYANGCHENGJIHUA21",
-    "90023": "NG0022",
-    "100211": "WORLD304C",
     "2400001": "JUUS_GUIDE01",
-    "2000108": "LINGYANGZHEYANGCHENGJIHUA27",
+    "2000020": "LINGHANGYUANYANGCHENGJIHUA21",
     "100029": "WORLD106C",
     "40113": "AIJINGHUA3",
     "3100014": "ISLAND1001010",
     "40144": "AIGUANQIA24",
     "190145": "WTask3600",
+    "3100024": "ISLAND1001015_3",
+    "3100020": "ISLAND1001014",
     "90025": "NG0024",
     "40052": "LINKPREHEAT16-2",
     "1886004": "1886004",
     "40021": "LINKPREHEAT14-1",
     "1886003": "1886003",
     "1886001": "1886001",
-    "2000126": "LINGYANGZHEYANGCHENGJIHUA45",
-    "1878001": "1878001",
     "190030": "W1137",
-    "2000125": "LINGYANGZHEYANGCHENGJIHUA44",
+    "1878003": "1878003",
+    "1878001": "1878001",
+    "1878004": "1878004",
     "1856003": "1856003",
-    "190090": "W1025",
-    "100106": "WORLD202B",
-    "1926002": "1926002",
+    "40102": "AIRICHANG2",
     "190146": "WTask3700",
-    "2100026": "tb2_2",
+    "190090": "W1025",
+    "1926002": "1926002",
+    "3100062": "ISLAND1001031_7",
     "90014": "NG0014",
     "100038": "WORLD109B",
-    "3100062": "ISLAND1001031_7",
-    "100114": "WORLD205C",
+    "2100012": "tb_12",
+    "90023": "NG0022",
     "2000006": "LINGHANGYUANYANGCHENGJIHUA7",
-    "3100092": "ISLAND1001031_7_1",
-    "318100": "WorldG181",
     "40035": "LINKPREHEAT28",
     "190031": "W1138",
-    "300021": "WorldG002_1",
-    "3100086": "ISLAND1001044",
+    "3100092": "ISLAND1001031_7_1",
+    "318100": "WorldG181",
     "90053": "CHAPTER_AUTO_WORLD_GUIDE",
     "100028": "WORLD106B",
-    "91005": "SYG005",
+    "300051": "WorldG005",
     "190147": "WTask6100",
+    "3100086": "ISLAND1001044",
+    "91005": "SYG005",
     "3100084": "ISLAND1001042",
-    "2000085": "LINGYANGZHEYANGCHENGJIHUA4",
-    "2000116": "LINGYANGZHEYANGCHENGJIHUA35",
     "1360006": "1360006",
-    "2000012": "LINGHANGYUANYANGCHENGJIHUA13",
+    "2000117": "LINGYANGZHEYANGCHENGJIHUA36",
     "1360005": "1360005",
-    "90027": "NG0026",
-    "2000013": "LINGHANGYUANYANGCHENGJIHUA14",
+    "100202": "GWORLD300A",
+    "2000012": "LINGHANGYUANYANGCHENGJIHUA13",
     "190032": "W1141",
     "1360007": "1360007",
-    "190110": "W2015B",
-    "2000148": "LINGYANGZHELAIFANGJISHI9",
-    "100306": "WORLD402B",
+    "40112": "AIJINGHUA2",
+    "2000013": "LINGHANGYUANYANGCHENGJIHUA14",
+    "2000100": "LINGYANGZHEYANGCHENGJIHUA19",
     "2000015": "LINGHANGYUANYANGCHENGJIHUA16",
     "190148": "W400004",
-    "100201": "WORLD300A",
+    "2000164": "TANSUOZHEXINZHIXUYU1",
     "2400002": "JIUXINHUORECESHIZHONG1",
     "313000": "WorldG130",
     "3100080": "ISLAND1001038",
     "3100070": "ISLAND1001034_2",
-    "51003": "51003",
-    "40125": "AIGUANQIA5",
+    "90010": "NG0010",
+    "90035": "NG0034",
     "100035": "WORLD108B",
-    "2000111": "LINGYANGZHEYANGCHENGJIHUA30",
+    "1886005": "1886005",
     "190104": "W2006",
-    "51002": "51002",
+    "100114": "WORLD205C",
     "90015": "NG0015",
+    "2000002": "LINGHANGYUANYANGCHENGJIHUA3",
     "90043": "NG0041",
-    "90034": "NG0033",
     "90052": "CHAPTER_AUTO_GUIDE",
     "190149": "W300000",
-    "40112": "AIJINGHUA2",
+    "1360004": "1360004",
     "190017": "W1118",
     "1360003": "1360003",
     "100314": "WORLD405C",
-    "40114": "AIJINGHUA4",
+    "190049": "W2034",
     "100403": "WORLD500C",
-    "2000196": "TANSUOZHEYANGCHENGJIHUA23",
-    "190027": "W1134",
+    "2000213": "TANSUOZHEYANGCHENGJIHUA40",
+    "2000107": "LINGYANGZHEYANGCHENGJIHUA26",
+    "100211": "WORLD304C",
     "100305": "WORLD402A",
     "100411": "WORLD504B",
     "100412": "WORLD504C",
     "100414": "WORLD504E",
-    "190121": "W610100",
-    "2100037": "tb2_13",
+    "2100038": "tb2_14",
     "190102": "W2004",
     "1767002": "1767002",
     "190018": "W1120",
+    "190027": "W1134",
+    "2300001": "NEW_MAIL_GUIDE",
     "190084": "W1007",
-    "2200006": "DORM3D_GUIDE_06",
-    "100203": "WORLD300B",
+    "40114": "AIJINGHUA4",
+    "3000002": "ISLAND_GUIDE_2",
     "20001": "CHANGDAO1",
-    "2500004": "HOLIDAY_4",
-    "190043": "W2015",
     "100109": "WORLD203C",
     "100034": "WORLD108A",
-    "190049": "W2034",
+    "3000017": "ISLAND_GUIDE_17",
     "190051": "W2100",
     "40034": "LINKPREHEAT27",
-    "3000015": "ISLAND_GUIDE_15",
-    "3000022": "ISLAND_GUIDE_22",
+    "3000025": "ISLAND_GUIDE_25",
     "90009": "NG009",
+    "51003": "51003",
     "1896001": "1896001",
     "190019": "W1121",
     "1896002": "1896002",
@@ -1038162,11 +1041723,11 @@
     "2100039": "tb2_15",
     "20003": "CHANGDAO3",
     "2100036": "tb2_12",
-    "2000068": "LINGHANGYUANTANXIN17",
+    "3100016": "ISLAND1001011",
     "2100035": "tb2_11",
     "100103": "GWORLD200A",
     "2100033": "tb2_9",
-    "3100018": "ISLAND1001013",
+    "3100022": "ISLAND1001015_1",
     "40128": "AIGUANQIA8",
     "2100031": "tb2_7",
     "190119": "W400003",
@@ -1038181,7 +1041742,7 @@
     "2100021": "tb_21",
     "190128": "WTask020C",
     "2100019": "tb_19",
-    "3100036": "ISLAND1001022",
+    "3100038": "ISLAND1001022_2",
     "2100017": "tb_17",
     "190137": "WTask350C",
     "2100014": "tb_14",
@@ -1038193,16 +1041754,16 @@
     "2100009": "tb_9",
     "190138": "WTask360C",
     "2100006": "tb_9_1",
-    "3100046": "ISLAND1001028",
-    "2100005": "tb_5",
     "3100048": "ISLAND1001028_2",
+    "2100005": "tb_5",
+    "3100050": "ISLAND1001030",
     "2100003": "tb_3",
     "100102": "WORLD200B",
     "2100001": "tb_1",
     "190140": "WTask380C",
     "50012": "LUCK19901",
     "190052": "W2101",
-    "40127": "AIGUANQIA7",
+    "51002": "51002",
     "50005": "LUCK49901",
     "100032": "WORLD107A",
     "300080": "WorldG008",
@@ -1038328,12 +1041889,12 @@
     "190131": "WTask050C",
     "90002": "NG002",
     "190016": "W1117",
-    "300051": "WorldG005",
+    "1719601": "1719601",
     "1719602": "1719602",
     "190132": "WTask300C",
     "40015": "LINKPREHEAT8",
     "40046": "LINKPREHEAT10-2",
-    "190133": "WTask310C",
+    "100306": "WORLD402B",
     "190001": "W1001",
     "40139": "AIGUANQIA19",
     "317000": "WorldG170",
@@ -1038353,7 +1041914,7 @@
     "40107": "AIRICHANG7",
     "100110": "WORLD203D",
     "40138": "AIGUANQIA18",
-    "300110": "WorldG011",
+    "190121": "W610100",
     "190006": "W1042",
     "190122": "W610101",
     "1856004": "1856004",
@@ -1038386,7 +1041947,7 @@
     "1725002": "1725002",
     "314000": "WorldG140",
     "100308": "WORLD404A",
-    "40012": "LINKPREHEAT5-1",
+    "90011": "NG0011",
     "40043": "LINKPREHEAT36",
     "1929004": "1929004",
     "312500": "WorldG125",
@@ -1038595,7 +1042156,7 @@
     "3120007": "ISLAND_STORYNPC_PATH_8",
     "2000050": "LINGHANGYUANHAOGANDU7",
     "3120005": "ISLAND_STORYNPC_PATH_6",
-    "2000049": "LINGHANGYUANHAOGANDU6",
+    "90027": "NG0026",
     "3120011": "ISLAND_STORYNPC_PATH_12",
     "2000048": "LINGHANGYUANHAOGANDU5",
     "3120009": "ISLAND_STORYNPC_PATH_10",
@@ -1038927,7 +1042488,7 @@
     "40009": "LINKPREHEAT2",
     "100418": "WORLD506B",
     "40040": "LINKPREHEAT33",
-    "40102": "AIRICHANG2",
+    "190043": "W2015",
     "40133": "AIGUANQIA13",
     "3000021": "ISLAND_GUIDE_21",
     "3000023": "ISLAND_GUIDE_23",
