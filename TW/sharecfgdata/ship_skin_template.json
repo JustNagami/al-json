@@ -29681,10 +29681,10 @@
     "shop_dynamic_hx": 0,
     "shop_id": 0,
     "shop_offset": [
-      -18,
-      185,
+      -72.3,
+      -272.62,
       0,
-      0.78
+      0.45
     ],
     "shop_type_id": 14,
     "show_skin": "stand",
@@ -36543,9 +36543,9 @@
     "spine_action_offset": false,
     "spine_offset": [
       231,
-      -689.5,
+      -699,
       0,
-      0.33
+      0.4
     ],
     "spine_offset_profile": "",
     "spine_use_live2d": 0,
@@ -200677,7 +200677,7 @@
       33.75,
       -76.33,
       0,
-      0.8
+      0.49
     ],
     "spine_offset_profile": "",
     "spine_use_live2d": 0,
@@ -326302,6 +326302,124 @@
     "voice_actor_2": -1,
     "voice_lang": ""
   },
+  "900565": {
+    "bg": "",
+    "bg_sp": "",
+    "bgm": "",
+    "bound_bone": {
+      "cannon": [
+        [
+          1.17,
+          5,
+          0
+        ]
+      ],
+      "plane": [
+        [
+          -1.02,
+          3.05,
+          0
+        ]
+      ],
+      "torpedo": [
+        [
+          0.04,
+          0.89,
+          0
+        ]
+      ]
+    },
+    "change_skin": "",
+    "desc": "無描述",
+    "double_char": 0,
+    "fx_container": [
+      [
+        0,
+        1.99185,
+        1.15
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.75,
+        -1.299
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "get_showing": "",
+    "group_index": 0,
+    "gyro": 0,
+    "hand_id": 1,
+    "id": 900565,
+    "illustrator": -1,
+    "illustrator2": -1,
+    "l2d_animations": "",
+    "l2d_drag_rate": "",
+    "l2d_ignore_drag": 0,
+    "l2d_para_range": "",
+    "l2d_se": "",
+    "l2d_voice_calibrate": "",
+    "lip_smoothing": 0,
+    "lip_sync_gain": 0,
+    "live2d_offset": [
+      0,
+      0,
+      0
+    ],
+    "live2d_offset_profile": "",
+    "lover_hand": "hand_1_02",
+    "lover_kiss": "lip03",
+    "main_UI_FX": "",
+    "name": "克里蒙梭·META",
+    "no_showing": "0",
+    "painting": "npckelaimengsuo_alter",
+    "part_scale": "",
+    "prefab": "npckelaimengsuo_alter",
+    "purchase_offset": "",
+    "rarity_bg": "",
+    "ship_group": 900565,
+    "ship_l2d_id": "",
+    "shop_dynamic_hx": 0,
+    "shop_id": 0,
+    "shop_offset": "",
+    "shop_type_id": 0,
+    "show_skin": "stand",
+    "skeleton_default_skin": "",
+    "skin_type": -1,
+    "smoke": [
+      [
+        70,
+        [
+          [
+            "smokebig",
+            [
+              -0.62,
+              2.54,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    "special_effects": "",
+    "spine_action_offset": false,
+    "spine_offset": "",
+    "spine_offset_profile": "",
+    "spine_use_live2d": 0,
+    "tag": [],
+    "time": "",
+    "voice_actor": -1,
+    "voice_actor_2": -1,
+    "voice_lang": ""
+  },
   "901010": {
     "bg": "",
     "bg_sp": "",
@@ -374099,6 +374217,7 @@
     900562,
     900563,
     900564,
+    900565,
     1101010,
     1101011,
     1101012,
@@ -379251,6 +379370,9 @@
     "900564": [
       900564
     ],
+    "900565": [
+      900565
+    ],
     "910000": [
       910000
     ],
@@ -380877,6 +380999,7 @@
       900562,
       900563,
       900564,
+      900565,
       1101010,
       1102010,
       1199010,

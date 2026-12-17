@@ -174165,7 +174165,7 @@
   "65112": {
     "album_config": "",
     "combination_display": [],
-    "display": "參與「世界巡遊 春季贈禮」獲得的點數，累計一定程度可以領取獎勵，活動結束後將會消失",
+    "display": "參與「世界巡遊 冬日贈禮」獲得的點數，累計一定程度可以領取獎勵，活動結束後將會消失",
     "display_icon": [],
     "drop_arg": "",
     "drop_gold_max": 0,
@@ -174174,9 +174174,9 @@
     "id": 65112,
     "index": [],
     "is_world": 0,
-    "link_id": 7305,
+    "link_id": 7308,
     "max_num": 0,
-    "name": "春季巡遊點數",
+    "name": "冬日巡遊點數",
     "order": 0,
     "price": [],
     "rarity": 2,
@@ -175830,6 +175830,56 @@
     "time_limit": 0,
     "type": 98,
     "virtual_type": 0
+  },
+  "65563": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "用於「換裝商店」內購買所有冬日返場換裝時享有300鑽石優惠\n有效期至：2026年12月24日24時",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/skin_300_school",
+    "id": 65563,
+    "index": [],
+    "is_world": 0,
+    "link_id": 51693,
+    "max_num": 0,
+    "name": "換裝折扣券（冬日）",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": 1,
+    "time_limit": 0,
+    "type": 0,
+    "virtual_type": 13
+  },
+  "65564": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "用於「換裝商店」內購買所有冬日返場與常駐換裝時享有180鑽石優惠\n有效期至：2027年01月06日 23:59:59",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/skin_180_blackfriday",
+    "id": 65564,
+    "index": [],
+    "is_world": 0,
+    "link_id": 51697,
+    "max_num": 0,
+    "name": "換裝折扣券（世界巡遊 冬日贈禮）",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": 1,
+    "time_limit": 0,
+    "type": 0,
+    "virtual_type": 13
   },
   "65570": {
     "album_config": [
@@ -186927,6 +186977,31 @@
     "type": 98,
     "virtual_type": 0
   },
+  "67021": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "用於頭像框活動兌換，活動結束後將會消失",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/xunliandianshu_261210",
+    "id": 67021,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "訓練點數",
+    "order": 0,
+    "price": [],
+    "rarity": 2,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
   "68081": {
     "album_config": "",
     "combination_display": [],
@@ -190143,6 +190218,31 @@
     "time_limit": 0,
     "type": 98,
     "virtual_type": 0
+  },
+  "69986": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "用于「换装商店」内购买所有冬日返场与常驻换装时享有180钻石优惠\n有效期至：2027年1月6日 23:59:59",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/skin_180_blackfriday",
+    "id": 69986,
+    "index": [],
+    "is_world": 0,
+    "link_id": 50681,
+    "max_num": 0,
+    "name": "換裝折扣券（歸航獻禮）",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": 1,
+    "time_limit": 0,
+    "type": 0,
+    "virtual_type": 13
   },
   "70000": {
     "album_config": "",
@@ -198093,6 +198193,163 @@
     "drop_oil_max": 0,
     "icon": "Props/clothIcon",
     "id": 86231,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "隨機換裝",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
+  "86232": {
+    "album_config": "",
+    "combination_display": [
+      [
+        818011,
+        1250
+      ],
+      [
+        499063,
+        1250
+      ],
+      [
+        503021,
+        1250
+      ],
+      [
+        9600141,
+        1250
+      ],
+      [
+        299052,
+        1250
+      ],
+      [
+        105174,
+        1250
+      ],
+      [
+        201355,
+        1250
+      ],
+      [
+        206023,
+        1250
+      ]
+    ],
+    "display": "不会被看到",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/clothIcon",
+    "id": 86232,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "随机换装",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
+  "86233": {
+    "album_config": "",
+    "combination_display": [
+      [
+        305103,
+        850
+      ],
+      [
+        199033,
+        840
+      ],
+      [
+        405071,
+        840
+      ],
+      [
+        303117,
+        840
+      ],
+      [
+        307161,
+        840
+      ],
+      [
+        806011,
+        830
+      ],
+      [
+        305161,
+        830
+      ],
+      [
+        207055,
+        830
+      ],
+      [
+        499092,
+        830
+      ],
+      [
+        805032,
+        830
+      ],
+      [
+        307085,
+        820
+      ],
+      [
+        137061,
+        820
+      ]
+    ],
+    "display": "不会被看到",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/clothIcon",
+    "id": 86233,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "随机换装",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
+  "86234": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "從如下換裝中隨機獲得1件未擁有的換裝(如果所有換裝都已擁有，則會轉化為獲得1080鑽石) \n各換裝機率均等，包含換裝如下：埃米爾•貝爾坦換裝 藍色海岸;\n敦克爾克換裝 “甜蜜”夏日;\n大鳳換裝 毒蘋果;\n火奴魯魯換裝 盛夏的「災難」;\n火奴魯魯換裝 兩人的夏日祭;\n吸血鬼換裝 夜姬的正裝?;\n威嚴換裝 囚牢裡的危險兔;\n雷諾換裝 bunny·reno！;\n北卡羅來納換裝 秘密的換裝練習？;\n阿貝克隆比換裝 壞壞兔的惡作劇！;\n歐根親王換裝 Final Lap;\n企業換裝 Wind Catcher;\n羅恩換裝 蒼翠的安眠曲;\n大鳳換裝 放學後的甜蜜時光;\n樫野換裝 絆倒的迷糊女僕;\n布雷默頓換裝 悠然放鬆時光;\n應瑞換裝 松戲梅·其上;\n肇和換裝 松戲梅·其下;\n魯普雷希特親王換裝 騰龍戲春？;\n埃吉爾換裝 金龍騰祥雲;\n易北換裝 清純的＂反派小姐＂？;\n庫斯克換裝 霧中雪狼;\n威嚴換裝 野兔和蒸汽房;\n雷根斯堡換裝 暗之龍，光之岸;\n哥里加換裝 辦公室的「隔閡」;\n初月換裝 八月戀夏;\n雲仙換裝 嬉水碧海;\n烏爾里希·馮·胡滕換裝 一騎絕塵;\n關島換裝 魅力舞台;\n拉菲II換裝 睡意滿滿忙碌DAY;\n克里夫蘭換裝 休息室的意外邂逅？;\n阿爾比恩換裝 香氣來朱閣;\n安克拉治換裝 舟畔共明月;\n英仙座換裝 慵懶的春光;\n蘇維埃聯盟換裝 天幕危機;\n德文郡換裝 紅月下的惡魔;\n可畏換裝 值日生的春心萌動;\n亞爾薩斯換裝 盛夏的聖蹟;\n莫加多爾換裝 靜謐一隅的燥熱;\n聖路易斯換裝 郵輪上的誘人午後;\n史特拉斯堡換裝 賽場上的電子妖精;\n霞飛換裝 祝福的起步衝刺;\n弗里茨·魯梅換裝 Schwarzes Kaninchen;\n俾斯麥換裝 未完成的聖誕驚喜;\n埃吉爾換裝 私密閒暇時;\n信濃換裝 幻夢奇術;\n拿坡里換裝 Dreamy Night;\n納希莫夫海軍上將換裝 聚光燈下的初體驗;\n布雷斯特換裝 良夜春景;\n美因茲換裝 靜謐之所的安逸;\n讓·巴爾換裝 燈映星沉;\n拉斐爾換裝 愛與美的秘密珍藏;\n濟安換裝 異域綺夢;\n莫加多爾換裝 嗅診的照顧天使;\n七省換裝 相依偎的溫度;\n獅換裝 沙灘的慵懶主宰;\n特拉法加換裝 海風與夜語;\n大鳳換裝 綺願良宵;\n君主換裝 海灘享受計劃;\n腓特烈·卡爾換裝 夏日防曬計劃;\n可畏換裝 紀念印記;\n曾克爾將軍換裝 心動審訊練習中;\nZ13換裝 策略性約會進行時;\n吾妻換裝 心向何方的指導課;\n馬塞納換裝 醉甜之泉;\n企業換裝 雨霽於心晴之時;\n近江換裝 逃脫失敗…？;\n淺間換裝 綻放於妖異之夜;\n亞爾薩斯換裝 聖宵之鬼的醉意;\n雲仙換裝 萬船聚懷;\n關島換裝 女忍者的危險綜藝;\n列星頓II換裝 輕飄飄的女僕;\n考彭斯換裝 心動香甜補給中;\n信濃換裝 相融一夢;\n怨仇換裝 杯盞盈芳華;\n興登堡換裝 深閨舞戲;\n名寄換裝 Electric Affection;\nU-2501換裝 水幕後的珍寶;\n天城換裝 碧波綺尾;\n路易九世換裝 微醺的靜謐時光;\n岡依沙瓦號換裝 真我的顯影;",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/clothIcon",
+    "id": 86234,
     "index": [],
     "is_world": 0,
     "link_id": 0,
@@ -273083,6 +273340,8 @@
     65556,
     65561,
     65562,
+    65563,
+    65564,
     65570,
     65571,
     65572,
@@ -273477,6 +273736,7 @@
     67003,
     67004,
     67005,
+    67021,
     68081,
     68691,
     68692,
@@ -273591,6 +273851,7 @@
     69937,
     69938,
     69939,
+    69986,
     70000,
     70001,
     70002,
@@ -273858,6 +274119,9 @@
     86229,
     86230,
     86231,
+    86232,
+    86233,
+    86234,
     86411,
     86412,
     100000,
@@ -275304,6 +275568,8 @@
       65555,
       65556,
       65561,
+      65563,
+      65564,
       65571,
       65572,
       65573,
@@ -275674,6 +275940,7 @@
       68932,
       68933,
       68934,
+      69986,
       70000,
       70001,
       70002,
@@ -276408,6 +276675,7 @@
       67003,
       67004,
       67005,
+      67021,
       68081,
       68691,
       68692,
@@ -276510,6 +276778,9 @@
       86229,
       86230,
       86231,
+      86232,
+      86233,
+      86234,
       86411,
       86412,
       110002,
