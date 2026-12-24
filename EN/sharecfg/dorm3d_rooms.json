@@ -1006,6 +1006,62 @@
     "type": 2,
     "unlock_item": []
   },
+  "23": {
+    "ar_anim": [
+      [
+        10710,
+        [
+          23001
+        ]
+      ]
+    ],
+    "assets_prefix": "Yuekecheng2",
+    "character": [
+      10710
+    ],
+    "character_pay": [],
+    "character_range": [
+      1
+    ],
+    "character_welcome": [
+      [
+        10710,
+        0
+      ]
+    ],
+    "default_zone": [
+      [
+        10710,
+        "Chair"
+      ]
+    ],
+    "furniture_zones": [
+      23001,
+      23002,
+      23003
+    ],
+    "id": 23,
+    "in_map": "floor_3",
+    "invite_banner": "",
+    "invite_cost": "",
+    "invite_icon": "",
+    "invite_mark": "",
+    "is_common": 0,
+    "recall_list": [
+      231,
+      232,
+      233,
+      234
+    ],
+    "resource_name": "Yuekecheng2_DB",
+    "room": "Yorktown",
+    "room_bgm": "story-room-yorktown",
+    "room_des": "",
+    "scene_info": "map_yuekecheng_01|Yuekecheng_DB/Yuekechenghostel",
+    "tag": "",
+    "type": 2,
+    "unlock_item": []
+  },
   "26": {
     "ar_anim": [
       [
@@ -1033,7 +1089,8 @@
     "character": [],
     "character_pay": [
       79902,
-      20707
+      20707,
+      10710
     ],
     "character_range": [
       0,
@@ -1047,6 +1104,10 @@
       [
         20707,
         0
+      ],
+      [
+        10710,
+        0
       ]
     ],
     "default_zone": [
@@ -1057,6 +1118,10 @@
       [
         20707,
         "Relax"
+      ],
+      [
+        10710,
+        "Train"
       ]
     ],
     "furniture_zones": [],
@@ -1074,6 +1139,12 @@
         [
           "banner_carwash2"
         ]
+      ],
+      [
+        10710,
+        [
+          "banner_carwash3"
+        ]
       ]
     ],
     "invite_cost": [
@@ -1084,6 +1155,10 @@
       [
         20707,
         270122
+      ],
+      [
+        10710,
+        270123
       ]
     ],
     "invite_icon": [
@@ -1093,6 +1168,10 @@
       ],
       [
         20707,
+        "dorm3dicon/3Ddrom_invitation"
+      ],
+      [
+        10710,
         "dorm3dicon/3Ddrom_invitation"
       ]
     ],
@@ -1106,6 +1185,13 @@
       ],
       [
         20707,
+        [
+          5,
+          6
+        ]
+      ],
+      [
+        10710,
         [
           5,
           6
@@ -1141,6 +1227,7 @@
     16,
     21,
     22,
+    23,
     26
   ],
   "get_id_list_by_in_map": {
@@ -1160,6 +1247,7 @@
     "floor_3": [
       21,
       22,
+      23,
       26
     ]
   }

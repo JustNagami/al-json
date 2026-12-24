@@ -184671,6 +184671,31 @@
     "type": 98,
     "virtual_type": 0
   },
+  "67023": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "Allows you to rent and equip an available outfit for a ship of your choice for a limited time.",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/skinTicket",
+    "id": 67023,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "Rental Outfit Voucher",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": 1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
   "68081": {
     "album_config": "",
     "combination_display": [],
@@ -185584,6 +185609,31 @@
     "time_limit": 0,
     "type": 0,
     "virtual_type": 1
+  },
+  "68775": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "Collect 7 to obtain a Wish-Fulfilling Card, used to exchange for a Super Rare character.",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/65794",
+    "id": 68775,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "Winter Wishes",
+    "order": 0,
+    "price": [],
+    "rarity": 2,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 0,
+    "virtual_type": 0
   },
   "68800": {
     "album_config": "",
@@ -195259,6 +195309,56 @@
     "drop_oil_max": 0,
     "icon": "Props/clothIcon",
     "id": 86235,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "Random Skin",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
+  "86236": {
+    "album_config": "",
+    "combination_display": [
+      [
+        499111,
+        1500
+      ],
+      [
+        1299011,
+        1500
+      ],
+      [
+        299061,
+        1750
+      ],
+      [
+        399081,
+        1750
+      ],
+      [
+        899051,
+        1750
+      ],
+      [
+        102332,
+        1750
+      ]
+    ],
+    "display": "You will obtain one of the following random skins (duplicate skins will be converted into a corresponding sum of Gems). The available skins are as follows: Admiral Zenker - Fun with…Interrogations? (L2D)\n U-552 - Special Sightseeing Service\n Z13 - Strategic Date Solution (L2D)\n Azuma - Career Counseling for the Groom (L2D)\n Impero - Drunken Drowsy Dreamer\n U-37 - Keeping Peace in the Streets\n Neptune - Officer Bunneptune Is on the Case!\n Chao Ho - Azure Ripples, Shimmering Sun (Dynamic)\n Queen Anne's Revenge - Call of the Creeping Embrace (L2D)\n Pearl - Fallen Angel in the Dark Castle (L2D+)\n Lyme - Corrupting Trap (Dynamic)\n Royal James - The Forbidden Slurp\n Adventure - Master of the Safe House (Dynamic)\n Izumo - Tail-Stirred Cocktail (Dynamic)\n Kronshtadt - Animal Agent (Dynamic)\n Harutsuki - Little Steamy Sprite\n Lexington II - The Fluffiest of Maids (L2D)\n William D. Porter - The Daredevil's Maidly Service\n Cowpens - Milky Ministrations (L2D)\n Clarence K. Bronson - Special Functional Testing\n Pasadena - Surprising Game (Dynamic)\n Birmingham - Briar Maid\n Bismarck Zwei - Bathed in Brightness and Spirit (Dynamic)\n Guichen - Milk and Kisses (Dynamic)\n Otto von Alvensleben - The Clumsy Maid is in a Bind! (Dynamic)\n Kuybyshev - Rainy Day Blues\n Gouden Leeuw - An Intimate Cleaning (L2D+)\n Kansas - Late-Night Leisure (Dynamic)\n Mecklenburg - Branding Witchcraft (L2D+)\n Dmitri Donskoi - Bedside Bunny\n Vittorio Cuniberti - On the Habits of Cats\n Prinz Eugen - Between Tipsiness and a Wager (L2D+)\n Francesco Caracciolo - Confession Under the Spotlight (Dynamic)\n Alberto di Giussano - A Magnificent Mistake\n Ugolino Vivaldi - An Unexpected Catch!\n Fujinami - Secret Fashion Show For You\n Takao - Inner Cultivation (L2D+)\n Shimakaze - The Unmoving Rabbit\n Alabama - Through Your Lens, My Everything (Dynamic)\n Chien Wu - All-Nighter Masterpiece (Dynamic)\n Masséna - Sweetly Intoxicating Spring (L2D)\n Bois Belleau - Steamy Therapy (L2D+)\n Duquesne - Wetness of a Crimson Night\n Le Hardi - Sticky Situation\n Duguay-Trouin - Covetous Bathgoer (Dynamic)\n Noshiro - A Dip in the Moonlight (Dynamic)\n Helena - Basking in the Cypress' Warmth (Dynamic)\n Denver - Steam Dream\n Anchorage - Sweet Evening Milk (L2D+)\n Enterprise - Bathing Under Sunny Skies (L2D) ",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/clothIcon",
+    "id": 86236,
     "index": [],
     "is_world": 0,
     "link_id": 0,
@@ -275236,6 +275336,7 @@
     67009,
     67021,
     67022,
+    67023,
     68081,
     68691,
     68692,
@@ -275267,6 +275368,7 @@
     68772,
     68773,
     68774,
+    68775,
     68800,
     68801,
     68802,
@@ -275604,6 +275706,7 @@
     86230,
     86231,
     86235,
+    86236,
     86400,
     86401,
     86402,
@@ -277453,6 +277556,7 @@
       68772,
       68773,
       68774,
+      68775,
       68800,
       68801,
       68802,
@@ -278245,6 +278349,7 @@
       67006,
       67021,
       67022,
+      67023,
       68081,
       68691,
       68692,
@@ -278342,6 +278447,7 @@
       86230,
       86231,
       86235,
+      86236,
       86400,
       86401,
       86402,

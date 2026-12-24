@@ -429,6 +429,36 @@
     "type_prioritys": "",
     "watch_camera": "Chair"
   },
+  "23001": {
+    "id": 23001,
+    "is_global": 0,
+    "name": "Bedroom",
+    "room_id": 23,
+    "special_action": "",
+    "touch_id": "",
+    "type_prioritys": "",
+    "watch_camera": "Bed"
+  },
+  "23002": {
+    "id": 23002,
+    "is_global": 0,
+    "name": "Piano Room",
+    "room_id": 23,
+    "special_action": "",
+    "touch_id": "",
+    "type_prioritys": "",
+    "watch_camera": "Table"
+  },
+  "23003": {
+    "id": 23003,
+    "is_global": 0,
+    "name": "Living Room",
+    "room_id": 23,
+    "special_action": "",
+    "touch_id": "",
+    "type_prioritys": "",
+    "watch_camera": "Chair"
+  },
   "26001": {
     "id": 26001,
     "is_global": 0,
@@ -494,6 +524,9 @@
     22001,
     22002,
     22003,
+    23001,
+    23002,
+    23003,
     26001,
     26002,
     26003
@@ -552,6 +585,11 @@
       22001,
       22002,
       22003
+    ],
+    "23": [
+      23001,
+      23002,
+      23003
     ],
     "26": [
       26001,

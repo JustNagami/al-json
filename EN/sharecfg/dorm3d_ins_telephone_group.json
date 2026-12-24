@@ -23,6 +23,30 @@
     "type": 1,
     "unlock_desc": "Reach New Jersey Intimacy Lv. 14"
   },
+  "10710301": {
+    "background": "voice_placeholder",
+    "content": [
+      23,
+      230601
+    ],
+    "id": 10710301,
+    "name": "Video Call - Yorktown 1",
+    "ship_group": 10710,
+    "type": 1,
+    "unlock_desc": "Visit Yorktown's private quarters 1 time."
+  },
+  "10710302": {
+    "background": "voice_placeholder",
+    "content": [
+      23,
+      230602
+    ],
+    "id": 10710302,
+    "name": "Video Call - Yorktown 2",
+    "ship_group": 10710,
+    "type": 1,
+    "unlock_desc": "Reach Yorktown Intimacy Lv. 12"
+  },
   "20707301": {
     "background": "voice_placeholder",
     "content": [
@@ -129,12 +153,18 @@
     79902301,
     79902302,
     20707301,
-    20707302
+    20707302,
+    10710301,
+    10710302
   ],
   "get_id_list_by_ship_group": {
     "10517": [
       10517301,
       10517302
+    ],
+    "10710": [
+      10710301,
+      10710302
     ],
     "20707": [
       20707301,

@@ -2334,6 +2334,125 @@
     "name": "Romantic",
     "type_priority": 0
   },
+  "151": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "ship_battle_exp",
+    "desc": "Albion's Wish – Increases EXP gained from Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 151,
+    "max_time": 86400,
+    "name": "Albion's Wish",
+    "type_priority": 0
+  },
+  "152": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "520",
+    "benefit_type": "battle_buff",
+    "desc": "Belfast's Wish – Reduces DMG taken in Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 152,
+    "max_time": 86400,
+    "name": "贝尔法斯特的祈愿",
+    "type_priority": 0
+  },
+  "153": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "dorm_exp",
+    "desc": "Kuybyshev's Wish – Increases EXP gained from the Dorm by 3.0%\nTime Remaining: $1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 153,
+    "max_time": 86400,
+    "name": "Kuybyshev's Wish",
+    "type_priority": 0
+  },
+  "154": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "520",
+    "benefit_type": "battle_buff",
+    "desc": "Regensburg's Wish – Reduces DMG taken in Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 154,
+    "max_time": 86400,
+    "name": "Regensburg's Wish",
+    "type_priority": 0
+  },
+  "155": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "dorm_exp",
+    "desc": "South Dakota's Wish – Increases EXP gained from the Dorm by 3.0%\nTime Remaining: $1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 155,
+    "max_time": 86400,
+    "name": "South Dakota's Wish",
+    "type_priority": 0
+  },
+  "156": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "ship_battle_exp",
+    "desc": "Graf Zeppelin's Wish – Increases EXP gained from Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 156,
+    "max_time": 86400,
+    "name": "Graf Zeppelin's Wish",
+    "type_priority": 0
+  },
+  "157": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "520",
+    "benefit_type": "battle_buff",
+    "desc": "Jeanne d'Arc's Wish – Reduces DMG taken in Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 157,
+    "max_time": 86400,
+    "name": "Jeanne d'Arc's Wish",
+    "type_priority": 0
+  },
   "300001": {
     "act_id": 0,
     "benefit_condition": [
@@ -5499,6 +5618,13 @@
     143,
     144,
     145,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
     300001,
     300002,
     300003,
@@ -5648,6 +5774,9 @@
       116,
       117,
       144,
+      152,
+      154,
+      157,
       300001,
       300002,
       300003,
@@ -5775,6 +5904,8 @@
       123,
       124,
       125,
+      153,
+      155,
       300096,
       300097,
       300098,
@@ -5826,6 +5957,8 @@
       111,
       112,
       113,
+      151,
+      156,
       300061,
       300062,
       300063,

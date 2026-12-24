@@ -64,6 +64,134 @@
     "unlock_text": "Buy skin in Café.",
     "wear_anim": ""
   },
+  "107101": {
+    "animator": "",
+    "head_Icon": "dorm3Dchar/yuekecheng2",
+    "hidden_part": [],
+    "hidden_part_apply_in_timeline": 0,
+    "hx_component": "",
+    "hx_material": [
+      [
+        "dorm3d/character/yuekecheng2_db/res/yuekecheng2_noshoes",
+        "assets/dorm3d/character/yuekecheng2_db/res/yuekecheng2_noshoes/material_hx/cloth_back_yuekecheng2.mat"
+      ],
+      [
+        "dorm3d/character/yuekecheng2_db/res/yuekecheng2_noshoes",
+        "assets/dorm3d/character/yuekecheng2_db/res/yuekecheng2_noshoes/material_hx/cloth_opacity_yuekecheng2.mat"
+      ],
+      [
+        "dorm3d/character/yuekecheng2_db/res/yuekecheng2_noshoes",
+        "assets/dorm3d/character/yuekecheng2_db/res/yuekecheng2_noshoes/material_hx/cloth_yuekecheng2.mat"
+      ]
+    ],
+    "id": 107101,
+    "is_show_change_skin": 1,
+    "model_id": "yuekecheng2_noshoes",
+    "name": "Yorktown's Roomwear",
+    "origin_model": "pre_char_yuekecheng2_mod",
+    "picture": "regular",
+    "remarks": "",
+    "ship_group": 10710,
+    "shop_id": 0,
+    "stocking_geo_path": "",
+    "stocking_pos": "",
+    "switch_anim": "talk_01-start",
+    "tags": [],
+    "type": 1,
+    "unlock": "",
+    "unlock_text": "",
+    "wear_anim": ""
+  },
+  "107102": {
+    "animator": "",
+    "head_Icon": "dorm3Dchar/yuekecheng2",
+    "hidden_part": [],
+    "hidden_part_apply_in_timeline": 0,
+    "hx_component": "",
+    "hx_material": [],
+    "id": 107102,
+    "is_show_change_skin": 0,
+    "model_id": "yuekecheng2_racing",
+    "name": "Yorktown's Race Uniform",
+    "origin_model": "pre_char_yuekecheng2_racing_mod",
+    "picture": "regular",
+    "remarks": "",
+    "ship_group": 10710,
+    "shop_id": 270123,
+    "stocking_geo_path": "",
+    "stocking_pos": "",
+    "switch_anim": "",
+    "tags": [
+      "carwash",
+      "touch"
+    ],
+    "type": 2,
+    "unlock": [
+      5,
+      26,
+      10710
+    ],
+    "unlock_text": "Place Yorktown in the Garage.",
+    "wear_anim": ""
+  },
+  "107103": {
+    "animator": "",
+    "head_Icon": "dorm3Dchar/yuekecheng2",
+    "hidden_part": [],
+    "hidden_part_apply_in_timeline": 0,
+    "hx_component": "",
+    "hx_material": [],
+    "id": 107103,
+    "is_show_change_skin": 1,
+    "model_id": "yuekecheng2_racing_noshoes",
+    "name": "Yorktown's Race Uniform",
+    "origin_model": "pre_char_yuekecheng2_racing_lz_mod",
+    "picture": "regular",
+    "remarks": "",
+    "ship_group": 10710,
+    "shop_id": 270123,
+    "stocking_geo_path": "",
+    "stocking_pos": "",
+    "switch_anim": "peace_01-start",
+    "tags": [],
+    "type": 2,
+    "unlock": [
+      5,
+      26,
+      10710
+    ],
+    "unlock_text": "Place Yorktown in the Garage.",
+    "wear_anim": ""
+  },
+  "107104": {
+    "animator": "",
+    "head_Icon": "dorm3Dchar/yuekecheng2",
+    "hidden_part": [],
+    "hidden_part_apply_in_timeline": 0,
+    "hx_component": "",
+    "hx_material": [],
+    "id": 107104,
+    "is_show_change_skin": 0,
+    "model_id": "yuekecheng2_racing_carwash",
+    "name": "Yorktown's Race Uniform",
+    "origin_model": "pre_char_yuekecheng2_racing_mod",
+    "picture": "regular",
+    "remarks": "",
+    "ship_group": 10710,
+    "shop_id": 0,
+    "stocking_geo_path": "",
+    "stocking_pos": "",
+    "switch_anim": "",
+    "tags": [],
+    "type": 2,
+    "unlock": [
+      5,
+      26,
+      10710
+    ],
+    "unlock_text": "Place Yorktown in the Garage.",
+    "wear_anim": ""
+  },
   "199031": {
     "animator": "",
     "head_Icon": "dorm3Dchar/ankeleiqi",
@@ -370,7 +498,7 @@
   "207074": {
     "animator": "",
     "head_Icon": "dorm3Dchar/yuanchou",
-    "hidden_part": "",
+    "hidden_part": [],
     "hidden_part_apply_in_timeline": 0,
     "hx_component": "",
     "hx_material": [
@@ -732,12 +860,22 @@
     207071,
     207072,
     207073,
-    207074
+    207074,
+    107101,
+    107102,
+    107103,
+    107104
   ],
   "get_id_list_by_ship_group": {
     "10517": [
       105171,
       105173
+    ],
+    "10710": [
+      107101,
+      107102,
+      107103,
+      107104
     ],
     "19903": [
       199031,
