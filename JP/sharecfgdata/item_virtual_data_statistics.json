@@ -186641,6 +186641,31 @@
     "type": 98,
     "virtual_type": 0
   },
+  "67023": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "「試着貸出」対象になった着せ替えを一定時間内使用可能にするチケット。イベント終了（2027.01.06まで）で削除されます",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/skinTicket",
+    "id": 67023,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "試着貸出チケット（2027.01.06まで）",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": 1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
   "68081": {
     "album_config": "",
     "combination_display": [],
@@ -187554,6 +187579,31 @@
     "time_limit": 0,
     "type": 0,
     "virtual_type": 1
+  },
+  "68775": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "7個集めると、SSR艦船と交換できる「願いのカード」を入手可能！",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/65794",
+    "id": 68775,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "冬の願い",
+    "order": 0,
+    "price": [],
+    "rarity": 2,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 0,
+    "virtual_type": 0
   },
   "68800": {
     "album_config": "",
@@ -196414,6 +196464,56 @@
     "drop_oil_max": 0,
     "icon": "Props/clothIcon",
     "id": 86235,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "ランダム衣装",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
+  "86236": {
+    "album_config": "",
+    "combination_display": [
+      [
+        499111,
+        1500
+      ],
+      [
+        1299011,
+        1500
+      ],
+      [
+        299061,
+        1750
+      ],
+      [
+        399081,
+        1750
+      ],
+      [
+        899051,
+        1750
+      ],
+      [
+        102332,
+        1750
+      ]
+    ],
+    "display": "不会被看到",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/clothIcon",
+    "id": 86236,
     "index": [],
     "is_world": 0,
     "link_id": 0,
@@ -275804,6 +275904,7 @@
     67009,
     67021,
     67022,
+    67023,
     68081,
     68691,
     68692,
@@ -275835,6 +275936,7 @@
     68772,
     68773,
     68774,
+    68775,
     68800,
     68801,
     68802,
@@ -276144,6 +276246,7 @@
     86230,
     86231,
     86235,
+    86236,
     86411,
     86412,
     100000,
@@ -277732,6 +277835,7 @@
       67006,
       67021,
       67022,
+      67023,
       68081,
       68691,
       68692,
@@ -277803,6 +277907,7 @@
       86230,
       86231,
       86235,
+      86236,
       86411,
       86412,
       110002,

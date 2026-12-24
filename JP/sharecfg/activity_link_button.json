@@ -503,20 +503,6 @@
     ],
     "type": 16
   },
-  "130": {
-    "group_id": 2,
-    "id": 130,
-    "name": "event_core_3",
-    "order": 1,
-    "param": "BlackSunBCoreActivityUI",
-    "pic": "event_blackfriday2026",
-    "text_pic": "text_event_core2",
-    "time": [
-      "default",
-      50680
-    ],
-    "type": 16
-  },
   "135": {
     "group_id": 3,
     "id": 135,
@@ -530,6 +516,20 @@
       51402
     ],
     "type": 0
+  },
+  "151": {
+    "group_id": 2,
+    "id": 151,
+    "name": "event_core_3",
+    "order": 1,
+    "param": "BlackSunBCoreActivityUI",
+    "pic": "event_core_3_jp",
+    "text_pic": "text_event_core2",
+    "time": [
+      "default",
+      51229
+    ],
+    "type": 16
   },
   "all": [
     1,
@@ -568,8 +568,8 @@
     123,
     125,
     129,
-    130,
-    135
+    135,
+    151
   ],
   "get_id_list_by_name": {
     "event_Atelier": [
@@ -609,7 +609,7 @@
       125
     ],
     "event_core_3": [
-      130
+      151
     ],
     "event_dreamland": [
       103

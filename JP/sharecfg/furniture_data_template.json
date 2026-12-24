@@ -124681,6 +124681,193 @@
     "themeId": 0,
     "type": 11
   },
+  "100092": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 0,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "くるくる～くるくる～くるくる～饅頭カップピョ！",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      [
+        "char1",
+        1
+      ],
+      [
+        "char2",
+        -1
+      ]
+    ],
+    "gain_by": "",
+    "icon": "nvpuchabeiicon",
+    "id": 100092,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "くるくる饅頭カップ",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      5,
+      9
+    ],
+    "spine": [
+      [
+        "nvpuchabeiB",
+        "normal"
+      ],
+      [
+        "nvpuchabeiT"
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "sit1",
+            null,
+            "sit"
+          ]
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          [
+            "sit1"
+          ],
+          [
+            "sit2"
+          ]
+        ]
+      ],
+      [],
+      [
+        0,
+        0
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": [
+      [
+        [],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "tag": 6,
+    "themeId": 0,
+    "type": 7
+  },
+  "100093": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 0,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "さらさら流れるお湯で、疲れをぜんぶ流しちゃおう～",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      "char",
+      1
+    ],
+    "gain_by": "",
+    "icon": "shuiliuwenquanicon",
+    "id": 100093,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "ゆったり岩風呂",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      6,
+      6
+    ],
+    "spine": [
+      [
+        "shuiliuwenquanB",
+        "normal"
+      ],
+      [
+        "shuiliuwenquanT"
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "wash"
+          ]
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          27.6,
+          92.9
+        ],
+        [
+          296,
+          277
+        ],
+        "chuanmo/shuiliuwenquan_mask"
+      ],
+      [
+        -28,
+        -91
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 6,
+    "themeId": 0,
+    "type": 7
+  },
   "200001": {
     "advice": 0,
     "belong": 1,
@@ -173375,6 +173562,8 @@
     100089,
     100091,
     100090,
+    100092,
+    100093,
     200001,
     200002,
     200003,
@@ -180264,6 +180453,8 @@
       100089,
       100091,
       100090,
+      100092,
+      100093,
       31101,
       54104,
       54105
@@ -180888,6 +181079,8 @@
       100089,
       100091,
       100090,
+      100092,
+      100093,
       200001,
       200002,
       200003,
@@ -188239,7 +188432,9 @@
       100082,
       100084,
       100085,
-      100088
+      100088,
+      100092,
+      100093
     ],
     [
       15119,

@@ -44,6 +44,36 @@
     "sculpture": "xinzexi_4",
     "ship_group": 10517
   },
+  "10710201": {
+    "background": "ins_199032_bg",
+    "discuss": [
+      31,
+      32
+    ],
+    "group_id": 1,
+    "id": 10710201,
+    "message": "yuekechengII_1",
+    "name": "Yorktown",
+    "npc_discuss": "",
+    "picture": "Ins_107101",
+    "sculpture": "yuekechengII",
+    "ship_group": 10710
+  },
+  "10710202": {
+    "background": "ins_199032_bg",
+    "discuss": [
+      33,
+      34
+    ],
+    "group_id": 1,
+    "id": 10710202,
+    "message": "yuekechengII_2",
+    "name": "Yorktown",
+    "npc_discuss": "",
+    "picture": "Ins_107102",
+    "sculpture": "yuekechengII",
+    "ship_group": 10710
+  },
   "19903201": {
     "background": "ins_199031_bg",
     "discuss": [
@@ -239,13 +269,19 @@
     79902201,
     79902202,
     20707201,
-    20707202
+    20707202,
+    10710201,
+    10710202
   ],
   "get_id_list_by_ship_group": {
     "10517": [
       10517201,
       10517202,
       10517203
+    ],
+    "10710": [
+      10710201,
+      10710202
     ],
     "19903": [
       19903201,

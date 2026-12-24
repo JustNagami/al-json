@@ -602,6 +602,87 @@
     "type": 3,
     "zone_id": 22003
   },
+  "2230101": {
+    "default_furniture": 2301,
+    "furniture_name": "pre_db_yuekecheng01_bedroom01_0",
+    "id": 2230101,
+    "name": "恬梦软床",
+    "room_id": 23,
+    "type": 4,
+    "zone_id": 23001
+  },
+  "2230102": {
+    "default_furniture": 0,
+    "furniture_name": "pre_db_ykc_telephone01",
+    "id": 2230102,
+    "name": "专线电话",
+    "room_id": 23,
+    "type": 3,
+    "zone_id": 23001
+  },
+  "2230103": {
+    "default_furniture": 0,
+    "furniture_name": "pre_db_ykc_decoration02",
+    "id": 2230103,
+    "name": "书架帆船",
+    "room_id": 23,
+    "type": 3,
+    "zone_id": 23001
+  },
+  "2230104": {
+    "default_furniture": 0,
+    "furniture_name": "pre_db_yuekecheng_cornerward01",
+    "id": 2230104,
+    "name": "风华私藏",
+    "room_id": 23,
+    "type": 4,
+    "zone_id": 23001
+  },
+  "2230201": {
+    "default_furniture": 2302,
+    "furniture_name": "pre_db_yuekecheng_pianoroom01_0",
+    "id": 2230201,
+    "name": "清韵钢琴",
+    "room_id": 23,
+    "type": 6,
+    "zone_id": 23002
+  },
+  "2230202": {
+    "default_furniture": 0,
+    "furniture_name": "pre_db_ykc_electrical01",
+    "id": 2230202,
+    "name": "悠扬音箱",
+    "room_id": 23,
+    "type": 3,
+    "zone_id": 23002
+  },
+  "2230301": {
+    "default_furniture": 2303,
+    "furniture_name": "pre_db_yuekecheng_living01_0",
+    "id": 2230301,
+    "name": "会客软座",
+    "room_id": 23,
+    "type": 5,
+    "zone_id": 23003
+  },
+  "2230302": {
+    "default_furniture": 0,
+    "furniture_name": "pre_db_ykc_decoration03",
+    "id": 2230302,
+    "name": "静候沙漏",
+    "room_id": 23,
+    "type": 3,
+    "zone_id": 23003
+  },
+  "2230303": {
+    "default_furniture": 0,
+    "furniture_name": "pre_db_ykc_decoration01",
+    "id": 2230303,
+    "name": "展翼金鹰",
+    "room_id": 23,
+    "type": 3,
+    "zone_id": 23003
+  },
   "all": [
     100101,
     100102,
@@ -669,7 +750,16 @@
     2220202,
     2220301,
     2220302,
-    2220303
+    2220303,
+    2230101,
+    2230102,
+    2230103,
+    2230104,
+    2230201,
+    2230202,
+    2230301,
+    2230302,
+    2230303
   ],
   "get_id_list_by_room_id": {
     "1": [
@@ -756,6 +846,17 @@
       2220301,
       2220302,
       2220303
+    ],
+    "23": [
+      2230101,
+      2230102,
+      2230103,
+      2230104,
+      2230201,
+      2230202,
+      2230301,
+      2230302,
+      2230303
     ]
   },
   "get_id_list_by_zone_id": {
@@ -877,6 +978,21 @@
       2220301,
       2220302,
       2220303
+    ],
+    "23001": [
+      2230101,
+      2230102,
+      2230103,
+      2230104
+    ],
+    "23002": [
+      2230201,
+      2230202
+    ],
+    "23003": [
+      2230301,
+      2230302,
+      2230303
     ]
   }
 }

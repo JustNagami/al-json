@@ -999,6 +999,11 @@
     "default_bgm": "story-room-nakhimov",
     "special_bgm": ""
   },
+  "DormTaskThreePage": {
+    "bgm": "story-room-yorktown",
+    "default_bgm": "story-room-yorktown",
+    "special_bgm": ""
+  },
   "DreamSignPage": {
     "bgm": "story-richang-quiet",
     "default_bgm": "story-richang-quiet",
@@ -1734,6 +1739,11 @@
     "default_bgm": "theme-akagi-inside",
     "special_bgm": ""
   },
+  "MainBuySkinGiveGiftCorePage": {
+    "bgm": "story-jazznight-party-pv",
+    "default_bgm": "story-jazznight-party-pv",
+    "special_bgm": ""
+  },
   "MakeTeaPtPage": {
     "bgm": "theme-yixian-soft-loop",
     "default_bgm": "theme-yixian-soft-loop",
@@ -1987,7 +1997,84 @@
   "NewMainScene": {
     "bgm": "main",
     "default_bgm": "main",
-    "special_bgm": ""
+    "special_bgm": [
+      [
+        1,
+        0,
+        [
+          [
+            [
+              [
+                2026,
+                12,
+                24
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                2026,
+                12,
+                31
+              ],
+              [
+                23,
+                59,
+                59
+              ]
+            ]
+          ],
+          [
+            [
+              "always",
+              "main-christmas"
+            ]
+          ]
+        ]
+      ],
+      [
+        1,
+        0,
+        [
+          [
+            [
+              [
+                2027,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                2027,
+                1,
+                7
+              ],
+              [
+                23,
+                59,
+                59
+              ]
+            ]
+          ],
+          [
+            [
+              "always",
+              "newyear2"
+            ]
+          ]
+        ]
+      ]
+    ]
   },
   "NewMeixiV4MainPage": {
     "bgm": "hunhe-eagle",

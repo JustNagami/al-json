@@ -1,4 +1,24 @@
 {
+  "10710": {
+    "character_prefab": "dorm3d/character/yuekecheng2_db/prefabs/yuekecheng2_racing_carwash",
+    "end_timeline": {
+      "enter": "white",
+      "exit": "black",
+      "hideUI": false,
+      "sceneAB": "dorm3d/character/yuekecheng2_db/timeline/xiche_10710_jszs/xiche_10710_jszs_scene",
+      "sceneName": "XiChe_10710_JSZS"
+    },
+    "group_id": 10710,
+    "non_decal_colliders": [
+      "Head Collider"
+    ],
+    "pos": [
+      10,
+      11,
+      12
+    ],
+    "pos_phase2": 13
+  },
   "20707": {
     "character_prefab": "dorm3d/character/yuanchou_db/prefabs/yuanchou_racing_carwash",
     "end_timeline": {
@@ -41,6 +61,7 @@
   },
   "all": [
     79902,
-    20707
+    20707,
+    10710
   ]
 }
