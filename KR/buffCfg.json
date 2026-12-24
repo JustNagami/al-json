@@ -1014481,6 +1014481,2507 @@
       }
     ]
   },
+  "buff_201960": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 监听耐久转阶段",
+    "time": 0,
+    "stack": 1,
+    "id": 201960,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onAttach",
+          "onHPRatioUpdate"
+        ],
+        "arg_list": {
+          "quota": 1,
+          "target": "TargetSelf",
+          "hpUpperBound": 0.7,
+          "skill_id": 295031,
+          "hpLowerBound": 0.4001
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onAttach",
+          "onHPRatioUpdate"
+        ],
+        "arg_list": {
+          "hpUpperBound": 0.4,
+          "target": "TargetSelf",
+          "skill_id": 295032,
+          "quota": 1
+        }
+      }
+    ]
+  },
+  "buff_201961": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201962
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onRemove"
+        ],
+        "arg_list": {
+          "buff_id": 201964
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 总BUFF",
+    "time": 6.4,
+    "stack": 1,
+    "id": 201961,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201962": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 损失耐久时获得印记",
+    "time": 0,
+    "stack": 1,
+    "id": 201962,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCount",
+        "trigger": [
+          "onHPRatioUpdate"
+        ],
+        "arg_list": {
+          "countType": 201962,
+          "keep": true,
+          "countTarget": 1,
+          "maxHPRatio": 0.25
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onBattleBuffCount"
+        ],
+        "arg_list": {
+          "buff_id": 201963,
+          "target": "TargetSelf",
+          "countType": 201962
+        }
+      }
+    ]
+  },
+  "buff_201963": {
+    "time": 0,
+    "name": "2026信标BOSS 可怖meta 高速咏唱印记",
+    "init_effect": "",
+    "picture": "",
+    "stack": 99,
+    "id": 201963,
+    "last_effect": "kebu_alter_sign",
+    "last_effect_stack_text": {
+      "node": "scale/stack/text"
+    },
+    "effect_list": [
+      {
+        "type": "BattleBuffAddTag",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "tag": "instant"
+        }
+      }
+    ]
+  },
+  "buff_201964": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201965
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onUpdate"
+        ],
+        "arg_list": {
+          "buff_id": 201965,
+          "time": 10
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onUpdate"
+        ],
+        "arg_list": {
+          "buff_id": 295034,
+          "quota": 1,
+          "time": 58
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱循环",
+    "time": 65,
+    "stack": 1,
+    "id": 201964,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201965": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201966,
+          "maxTargetNumber": 0,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "instant"
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "minTargetNumber": 1,
+          "buff_id": 201970,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "instant"
+          ]
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 常规咏唱",
+    "time": 3,
+    "stack": 1,
+    "id": 201965,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201966": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201967
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onWeaponSuccess"
+        ],
+        "arg_list": {
+          "buff_id": 201968
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onWeaonInterrupt"
+        ],
+        "arg_list": {
+          "buff_id": 201963
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 无印记进行咏唱",
+    "time": 8,
+    "stack": 1,
+    "id": 201966,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201967": {
+    "effect_list": [],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987201
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987202
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987203
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987204
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987205
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987206
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987207
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987208
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987209
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987210
+          }
+        }
+      ]
+    },
+    "11": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987211
+          }
+        }
+      ]
+    },
+    "12": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987212
+          }
+        }
+      ]
+    },
+    "13": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987213
+          }
+        }
+      ]
+    },
+    "14": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987214
+          }
+        }
+      ]
+    },
+    "15": {
+      "effect_list": [
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987215
+          }
+        }
+      ]
+    },
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱蓄力",
+    "time": 8,
+    "stack": 1,
+    "id": 201967,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201968": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201969
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201974,
+          "maxTargetNumber": 0,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "phase4"
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "minTargetNumber": 1,
+          "buff_id": 201975,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "phase4"
+          ]
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱成功",
+    "time": 0.1,
+    "stack": 1,
+    "id": 201968,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201969": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱成功后自身永久增伤",
+    "time": 0,
+    "stack": 99,
+    "id": 201969,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttr",
+        "trigger": [
+          "onAttach",
+          "onStack",
+          "onRemove"
+        ],
+        "arg_list": {
+          "number": 0.05,
+          "attr": "damageRatioBullet"
+        }
+      }
+    ]
+  },
+  "buff_201970": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201968
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "skill_id": 201961,
+          "target": "TargetSelf"
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 有印记时消耗印记瞬发",
+    "time": 3,
+    "stack": 1,
+    "id": 201970,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201971": {
+    "effect_list": [],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987100
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987105
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987100
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987105
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987100
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987105
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987101
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987106
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987101
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987106
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987101
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987106
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987102
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987107
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987102
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987107
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987102
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987107
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987103
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987108
+          }
+        }
+      ]
+    },
+    "11": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987103
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987108
+          }
+        }
+      ]
+    },
+    "12": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987103
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987108
+          }
+        }
+      ]
+    },
+    "13": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987104
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987109
+          }
+        }
+      ]
+    },
+    "14": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987104
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987109
+          }
+        }
+      ]
+    },
+    "15": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201971,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987104
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987109
+          }
+        }
+      ]
+    },
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱蓄力",
+    "time": 4.8,
+    "stack": 1,
+    "id": 201971,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201972": {
+    "effect_list": [],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987110
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987115
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987110
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987115
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987110
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987115
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987111
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987116
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987111
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987116
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987111
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987116
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987112
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987117
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987112
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987117
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987112
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987117
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987113
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987118
+          }
+        }
+      ]
+    },
+    "11": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987113
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987118
+          }
+        }
+      ]
+    },
+    "12": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987113
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987118
+          }
+        }
+      ]
+    },
+    "13": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987114
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987119
+          }
+        }
+      ]
+    },
+    "14": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987114
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987119
+          }
+        }
+      ]
+    },
+    "15": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201972,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987114
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987119
+          }
+        }
+      ]
+    },
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱蓄力",
+    "time": 4.8,
+    "stack": 1,
+    "id": 201972,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201973": {
+    "effect_list": [],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987120
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987125
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987120
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987125
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987120
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987125
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987121
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987126
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987121
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987126
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987121
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987126
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987122
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987127
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987122
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987127
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987122
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987127
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987123
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987128
+          }
+        }
+      ]
+    },
+    "11": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987123
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987128
+          }
+        }
+      ]
+    },
+    "12": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987123
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987128
+          }
+        }
+      ]
+    },
+    "13": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987124
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987129
+          }
+        }
+      ]
+    },
+    "14": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987124
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987129
+          }
+        }
+      ]
+    },
+    "15": {
+      "effect_list": [
+        {
+          "type": "BattleBuffCastSkill",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "skill_id": 201973,
+            "target": "TargetSelf"
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987124
+          }
+        },
+        {
+          "type": "BattleBuffNewWeapon",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "weapon_id": 2987129
+          }
+        }
+      ]
+    },
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱蓄力",
+    "time": 4.8,
+    "stack": 1,
+    "id": 201973,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201974": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "minTargetNumber": 1,
+          "buff_id": 201971,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "phase1"
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "minTargetNumber": 1,
+          "buff_id": 201972,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "phase2"
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "minTargetNumber": 1,
+          "buff_id": 201973,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "phase3"
+          ]
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱成功（最后一次之前）",
+    "time": 0.1,
+    "stack": 1,
+    "id": 201974,
+    "picture": "",
+    "last_effect": ""
+  },
+  "buff_201975": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱成功（最后一次）",
+    "time": 10,
+    "stack": 1,
+    "id": 201975,
+    "picture": "",
+    "last_effect": "Bodongquan02",
+    "effect_list": [
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "skill_id": 201974,
+          "target": "TargetSelf"
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201980,
+          "target": "TargetHarmFarthest"
+        }
+      }
+    ]
+  },
+  "buff_201976": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 终幕审判",
+    "time": 0,
+    "stack": 1,
+    "id": 201976,
+    "picture": "",
+    "last_effect": "kebu_alter_heiri",
+    "effect_list": [
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "skill_id": 201976,
+          "target": "TargetSelf"
+        }
+      },
+      {
+        "type": "BattleBuffCease",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": []
+      },
+      {
+        "type": "BattleBuffStun",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": []
+      },
+      {
+        "type": "BattleBuffAddTag",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "tag": "stuned"
+        }
+      }
+    ]
+  },
+  "buff_201977": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 火之奥秘 燃烧",
+    "time": 8.1,
+    "stack": 1,
+    "id": 201977,
+    "picture": "",
+    "last_effect": "zhuoshao",
+    "effect_list": [
+      {
+        "type": "BattleBuffDOT",
+        "trigger": [
+          "onUpdate"
+        ],
+        "arg_list": {
+          "k": 0.3,
+          "attr": "cannonPower",
+          "time": 2,
+          "cloakExpose": 36,
+          "exposeGroup": 1,
+          "dotType": 1,
+          "number": 5
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "skill_id": 60,
+          "target": "TargetSelf"
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onRemove"
+        ],
+        "arg_list": {
+          "skill_id": 61,
+          "target": "TargetSelf"
+        }
+      }
+    ]
+  },
+  "buff_201978": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 冰之奥秘 减速",
+    "time": 4,
+    "stack": 1,
+    "id": 201978,
+    "picture": "",
+    "last_effect": "dh_lengdongfeidan_dongjie",
+    "effect_list": [
+      {
+        "type": "BattleBuffFixVelocity",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "add": 0,
+          "mul": -6000
+        }
+      }
+    ]
+  },
+  "buff_201979": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 雷之奥秘 破甲",
+    "time": 5,
+    "picture": "",
+    "desc": "",
+    "stack": 10,
+    "id": 201979,
+    "last_effect": "Pojia02",
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttr",
+        "trigger": [
+          "onAttach",
+          "onStack",
+          "onRemove"
+        ],
+        "arg_list": {
+          "number": 0.1,
+          "attr": "injureRatio"
+        }
+      }
+    ]
+  },
+  "buff_201980": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 咏唱成功（最后一次）",
+    "time": 3,
+    "stack": 1,
+    "id": 201975,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "buff_id": 201976,
+          "target": "TargetPlayerVanguardFleet"
+        }
+      }
+    ]
+  },
   "buff_205001": {
     "time": 0,
     "name": "通用 章节判断标记",
@@ -1015590,6 +1018091,90 @@
         "arg_list": {
           "target": "TargetSelf",
           "value": 0
+        }
+      }
+    ]
+  },
+  "buff_295031": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 阶段标记",
+    "time": 0,
+    "stack": 1,
+    "id": 295031,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffAddTag",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "tag": "phase1"
+        }
+      }
+    ]
+  },
+  "buff_295032": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 阶段标记",
+    "time": 0,
+    "stack": 1,
+    "id": 295032,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffAddTag",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "tag": "phase2"
+        }
+      }
+    ]
+  },
+  "buff_295033": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 阶段标记",
+    "time": 0,
+    "stack": 1,
+    "id": 295033,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffAddTag",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "tag": "phase3"
+        }
+      }
+    ]
+  },
+  "buff_295034": {
+    "init_effect": "",
+    "name": "2026信标BOSS 可怖meta 阶段标记",
+    "time": 0,
+    "stack": 1,
+    "id": 295034,
+    "picture": "",
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffAddTag",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "tag": "phase4"
         }
       }
     ]
@@ -1131404,6 +1133989,2303 @@
         "arg_list": {
           "number": -0.06,
           "attr": "injureRatio"
+        }
+      }
+    ]
+  },
+  "buff_802440": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onStartGame"
+        ],
+        "pop": [],
+        "arg_list": {
+          "buff_id": 802441,
+          "target": "TargetSelf"
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onBulletHit"
+        ],
+        "arg_list": {
+          "buff_id": 802442,
+          "index": [
+            1
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onTorpedoWeaponFire"
+        ],
+        "arg_list": {
+          "target": "TargetSelf",
+          "minTargetNumber": 1,
+          "skill_id": 802444,
+          "check_target": [
+            "TargetSelf",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "LTMCombo"
+          ]
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802440,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802440,
+    "last_effect": ""
+  },
+  "buff_802441": {
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802441,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802440,
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onUpdate"
+        ],
+        "arg_list": {
+          "skill_id": 802443,
+          "target": "TargetSelf",
+          "time": 10
+        }
+      }
+    ]
+  },
+  "buff_802442": {
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "picture": "",
+    "desc": "",
+    "stack": 15,
+    "id": 802442,
+    "icon": 802440,
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCount",
+        "trigger": [
+          "onAttach",
+          "onStack"
+        ],
+        "arg_list": {
+          "countTarget": 15,
+          "countType": 802442
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onBattleBuffCount"
+        ],
+        "arg_list": {
+          "skill_id": 802445,
+          "countType": 802442,
+          "maxTargetNumber": 0,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetAllHarm",
+            "TargetShipTag"
+          ],
+          "ship_tag_list": [
+            "LTMCombo"
+          ]
+        }
+      }
+    ]
+  },
+  "buff_802450": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onStartGame"
+        ],
+        "pop": [],
+        "arg_list": {
+          "buff_id": 802451,
+          "target": "TargetSelf"
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onUpdate"
+        ],
+        "arg_list": {
+          "buff_id": 802452,
+          "target": "TargetSelf",
+          "time": 10
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802450,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802450,
+    "last_effect": ""
+  },
+  "buff_802451": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttrRatio",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "number": 500,
+          "attr": "cannonPower"
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 500,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 610,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 720,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 830,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 940,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 1050,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 1160,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 1270,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 1380,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": 1500,
+            "attr": "cannonPower"
+          }
+        }
+      ]
+    },
+    "time": 0,
+    "name": "",
+    "init_effect": "jinengchufared",
+    "id": 802451,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802450,
+    "last_effect": ""
+  },
+  "buff_802452": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttrRatio",
+        "trigger": [
+          "onAttach",
+          "onStack"
+        ],
+        "arg_list": {
+          "number": 150,
+          "attr": "cannonPower"
+        }
+      },
+      {
+        "type": "BattleBuffCount",
+        "trigger": [
+          "onAttach",
+          "onStack"
+        ],
+        "arg_list": {
+          "countTarget": 3,
+          "countType": 802452
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onBattleBuffCount"
+        ],
+        "arg_list": {
+          "buff_id": 802453,
+          "target": "TargetSelf",
+          "countType": 802452
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 150,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 180,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 210,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 250,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 280,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 310,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 350,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 390,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 430,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 500,
+            "attr": "cannonPower"
+          }
+        },
+        {
+          "type": "BattleBuffCount",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "countTarget": 3,
+            "countType": 802452
+          }
+        },
+        {
+          "type": "BattleBuffAddBuff",
+          "trigger": [
+            "onBattleBuffCount"
+          ],
+          "arg_list": {
+            "buff_id": 802453,
+            "target": "TargetSelf",
+            "countType": 802452
+          }
+        }
+      ]
+    },
+    "time": 0,
+    "name": "",
+    "init_effect": "jinengchufared",
+    "id": 802452,
+    "picture": "",
+    "desc": "",
+    "stack": 3,
+    "color": "red",
+    "icon": 802450,
+    "last_effect": ""
+  },
+  "buff_802453": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBulletAttr",
+        "trigger": [
+          "onBulletCreate"
+        ],
+        "arg_list": {
+          "number": 0.1,
+          "attr": "cri"
+        }
+      },
+      {
+        "type": "BattleBuffAddAttr",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "number": -0.1,
+          "attr": "injureRatio"
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.1,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.1,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.111,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.111,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.122,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.122,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.133,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.133,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.144,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.144,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.155,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.155,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.166,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.166,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.177,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.177,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.188,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.188,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddBulletAttr",
+          "trigger": [
+            "onBulletCreate"
+          ],
+          "arg_list": {
+            "number": 0.2,
+            "attr": "cri"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttr",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "number": -0.2,
+            "attr": "injureRatio"
+          }
+        }
+      ]
+    },
+    "time": 0,
+    "name": "",
+    "init_effect": "jinengchufared",
+    "id": 802453,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802450,
+    "last_effect": ""
+  },
+  "buff_802460": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onStartGame"
+        ],
+        "pop": [],
+        "arg_list": {
+          "buff_id": 802461,
+          "target": "TargetSelf"
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onStartGame"
+        ],
+        "arg_list": {
+          "minTargetNumber": 1,
+          "buff_id": 802462,
+          "isBuffStackByCheckTarget": true,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetPlayerMainFleet"
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onStartGame"
+        ],
+        "arg_list": {
+          "minTargetNumber": 1,
+          "buff_id": 802463,
+          "isBuffStackByCheckTarget": true,
+          "target": "TargetSelf",
+          "check_target": [
+            "TargetPlayerVanguardFleet"
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffAddBuff",
+        "trigger": [
+          "onStartGame"
+        ],
+        "arg_list": {
+          "buff_id": 802464,
+          "target": "TargetSelf",
+          "minTargetNumber": 3,
+          "check_target": [
+            "TargetPlayerVanguardFleet"
+          ]
+        }
+      }
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802460,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802460,
+    "last_effect": ""
+  },
+  "buff_802461": {
+    "effect_list": [
+      {
+        "type": "BattleBuffFixVelocity",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "add": 1,
+          "mul": 0
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 1,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 1,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 2,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 2,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 3,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 3,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 4,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 5,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 6,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffFixVelocity",
+          "trigger": [
+            "onAttach",
+            "onRemove"
+          ],
+          "arg_list": {
+            "add": 7,
+            "mul": 0
+          }
+        }
+      ]
+    },
+    "time": 0,
+    "name": "",
+    "init_effect": "jinengchufared",
+    "id": 802461,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802460,
+    "last_effect": ""
+  },
+  "buff_802462": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttrRatio",
+        "trigger": [
+          "onAttach",
+          "onStack"
+        ],
+        "arg_list": {
+          "number": 120,
+          "attr": "attackRating"
+        }
+      },
+      {
+        "type": "BattleBuffAddAttrRatio",
+        "trigger": [
+          "onAttach",
+          "onStack"
+        ],
+        "arg_list": {
+          "number": 120,
+          "attr": "loadSpeed"
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 120,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 120,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 140,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 140,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 160,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 160,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 180,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 180,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 200,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 200,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 220,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 220,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 240,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 240,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 260,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 260,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 280,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 280,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 300,
+            "attr": "attackRating"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 300,
+            "attr": "loadSpeed"
+          }
+        }
+      ]
+    },
+    "time": 0,
+    "name": "",
+    "init_effect": "jinengchufared",
+    "id": 802462,
+    "picture": "",
+    "desc": "",
+    "stack": 3,
+    "color": "red",
+    "icon": 802460,
+    "last_effect": ""
+  },
+  "buff_802463": {
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttrRatio",
+        "trigger": [
+          "onAttach",
+          "onStack"
+        ],
+        "arg_list": {
+          "number": 120,
+          "attr": "dodgeRate"
+        }
+      },
+      {
+        "type": "BattleBuffAddAttrRatio",
+        "trigger": [
+          "onAttach",
+          "onStack"
+        ],
+        "arg_list": {
+          "number": 120,
+          "attr": "antiAirPower"
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 120,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 120,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 140,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 140,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 160,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 160,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 180,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 180,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 200,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 200,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 220,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 220,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 240,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 240,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 260,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 260,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 280,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 280,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 300,
+            "attr": "dodgeRate"
+          }
+        },
+        {
+          "type": "BattleBuffAddAttrRatio",
+          "trigger": [
+            "onAttach",
+            "onStack"
+          ],
+          "arg_list": {
+            "number": 300,
+            "attr": "antiAirPower"
+          }
+        }
+      ]
+    },
+    "time": 0,
+    "name": "",
+    "init_effect": "jinengchufared",
+    "id": 802463,
+    "picture": "",
+    "desc": "",
+    "stack": 3,
+    "color": "red",
+    "icon": 802460,
+    "last_effect": ""
+  },
+  "buff_802464": {
+    "effect_list": [
+      {
+        "type": "BattleBuffHP",
+        "trigger": [
+          "onAttach"
+        ],
+        "arg_list": {
+          "maxHPRatio": 0.01
+        }
+      }
+    ],
+    "1": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.01
+          }
+        }
+      ]
+    },
+    "2": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.014
+          }
+        }
+      ]
+    },
+    "3": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.018
+          }
+        }
+      ]
+    },
+    "4": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.022
+          }
+        }
+      ]
+    },
+    "5": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.026
+          }
+        }
+      ]
+    },
+    "6": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.03
+          }
+        }
+      ]
+    },
+    "7": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.035
+          }
+        }
+      ]
+    },
+    "8": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.04
+          }
+        }
+      ]
+    },
+    "9": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.045
+          }
+        }
+      ]
+    },
+    "10": {
+      "effect_list": [
+        {
+          "type": "BattleBuffHP",
+          "trigger": [
+            "onAttach"
+          ],
+          "arg_list": {
+            "maxHPRatio": 0.05
+          }
+        }
+      ]
+    },
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802464,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "yellow",
+    "icon": 802460,
+    "last_effect": ""
+  },
+  "buff_802471": {
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802471,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802470,
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCount",
+        "trigger": [
+          "onFire"
+        ],
+        "arg_list": {
+          "countTarget": 12,
+          "countType": 802471,
+          "index": [
+            1
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onBattleBuffCount"
+        ],
+        "arg_list": {
+          "skill_id": 802471,
+          "target": "TargetSelf",
+          "countType": 802471
+        }
+      }
+    ]
+  },
+  "buff_802472": {
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802472,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802470,
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCount",
+        "trigger": [
+          "onFire"
+        ],
+        "arg_list": {
+          "gunnerBonus": true,
+          "countTarget": 8,
+          "countType": 802472,
+          "index": [
+            1
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onBattleBuffCount"
+        ],
+        "arg_list": {
+          "skill_id": 802472,
+          "target": "TargetSelf",
+          "countType": 802472
+        }
+      }
+    ]
+  },
+  "buff_802475": {
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802475,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802470,
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onStartGame"
+        ],
+        "arg_list": {
+          "skill_id": 802475,
+          "dungeonTypeList": [
+            98,
+            99
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffCount",
+        "trigger": [
+          "onFire"
+        ],
+        "arg_list": {
+          "countTarget": 12,
+          "countType": 802475,
+          "index": [
+            1
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onBattleBuffCount"
+        ],
+        "arg_list": {
+          "skill_id": 802471,
+          "target": "TargetSelf",
+          "countType": 802475
+        }
+      }
+    ]
+  },
+  "buff_802476": {
+    "name": "",
+    "init_effect": "jinengchufared",
+    "time": 0,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "id": 802476,
+    "icon": 802471,
+    "last_effect": "",
+    "blink": [
+      1,
+      0,
+      0,
+      0.3,
+      0.3
+    ],
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttr",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "number": 0.03,
+          "attr": "damageRatioBullet"
+        }
+      }
+    ]
+  },
+  "buff_802477": {
+    "time": 0,
+    "name": "",
+    "init_effect": "",
+    "id": 802477,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "color": "red",
+    "icon": 802470,
+    "last_effect": "",
+    "effect_list": [
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onStartGame"
+        ],
+        "arg_list": {
+          "skill_id": 802477,
+          "dungeonTypeList": [
+            98,
+            99
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffCount",
+        "trigger": [
+          "onFire"
+        ],
+        "arg_list": {
+          "gunnerBonus": true,
+          "countTarget": 8,
+          "countType": 802477,
+          "index": [
+            1
+          ]
+        }
+      },
+      {
+        "type": "BattleBuffCastSkill",
+        "trigger": [
+          "onBattleBuffCount"
+        ],
+        "arg_list": {
+          "skill_id": 802472,
+          "target": "TargetSelf",
+          "countType": 802477
+        }
+      }
+    ]
+  },
+  "buff_802478": {
+    "name": "",
+    "init_effect": "jinengchufared",
+    "time": 0,
+    "picture": "",
+    "desc": "",
+    "stack": 1,
+    "id": 802478,
+    "icon": 802472,
+    "last_effect": "",
+    "blink": [
+      1,
+      0,
+      0,
+      0.3,
+      0.3
+    ],
+    "effect_list": [
+      {
+        "type": "BattleBuffAddAttr",
+        "trigger": [
+          "onAttach",
+          "onRemove"
+        ],
+        "arg_list": {
+          "number": 0.08,
+          "attr": "damageRatioBullet"
         }
       }
     ]

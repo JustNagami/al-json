@@ -339512,6 +339512,4926 @@
     ],
     "fleet_prefab": []
   },
+  "296361": {
+    "id": 296361,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295361,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987000,
+                      2987005
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987010,
+                      2987015
+                    ],
+                    "removeWeapon": [
+                      2987000,
+                      2987005
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987010,
+                      2987015
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987000,
+                      2987005,
+                      2987010,
+                      2987015
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987020,
+                      2987025
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987030
+                    ],
+                    "removeWeapon": [
+                      2987020,
+                      2987025
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987030,
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987020,
+                      2987025,
+                      2987030,
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987040,
+                      2987045
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987040,
+                      2987045
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987050,
+                      2987055
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987060
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987065
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987060
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987050,
+                      2987055,
+                      2987065
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296362": {
+    "id": 296362,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295362,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987000,
+                      2987005
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987010,
+                      2987015
+                    ],
+                    "removeWeapon": [
+                      2987000,
+                      2987005
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987010,
+                      2987015
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987000,
+                      2987005,
+                      2987010,
+                      2987015
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987020,
+                      2987025
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987030
+                    ],
+                    "removeWeapon": [
+                      2987020,
+                      2987025
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987030,
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987020,
+                      2987025,
+                      2987030,
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987040,
+                      2987045
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987040,
+                      2987045
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987050,
+                      2987055
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987060
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987065
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987060
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987050,
+                      2987055,
+                      2987065
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296363": {
+    "id": 296363,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295363,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987000,
+                      2987005
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987010,
+                      2987015
+                    ],
+                    "removeWeapon": [
+                      2987000,
+                      2987005
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987010,
+                      2987015
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987000,
+                      2987005,
+                      2987010,
+                      2987015
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987020,
+                      2987025
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987030
+                    ],
+                    "removeWeapon": [
+                      2987020,
+                      2987025
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987030,
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987020,
+                      2987025,
+                      2987030,
+                      2987035
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987040,
+                      2987045
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987040,
+                      2987045
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987050,
+                      2987055
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987060
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987065
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987060
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987050,
+                      2987055,
+                      2987065
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296364": {
+    "id": 296364,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295364,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987001,
+                      2987006
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987011,
+                      2987016
+                    ],
+                    "removeWeapon": [
+                      2987001,
+                      2987006
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987011,
+                      2987016
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987001,
+                      2987006,
+                      2987011,
+                      2987016
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987021,
+                      2987026
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987031
+                    ],
+                    "removeWeapon": [
+                      2987021,
+                      2987026
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987031,
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987021,
+                      2987026,
+                      2987031,
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987041,
+                      2987046
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987041,
+                      2987046
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987051,
+                      2987056
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987061
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987066
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987061
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987051,
+                      2987056,
+                      2987066
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296365": {
+    "id": 296365,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295365,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987001,
+                      2987006
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987011,
+                      2987016
+                    ],
+                    "removeWeapon": [
+                      2987001,
+                      2987006
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987011,
+                      2987016
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987001,
+                      2987006,
+                      2987011,
+                      2987016
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987021,
+                      2987026
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987031
+                    ],
+                    "removeWeapon": [
+                      2987021,
+                      2987026
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987031,
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987021,
+                      2987026,
+                      2987031,
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987041,
+                      2987046
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987041,
+                      2987046
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987051,
+                      2987056
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987061
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987066
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987061
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987051,
+                      2987056,
+                      2987066
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296366": {
+    "id": 296366,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295366,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987001,
+                      2987006
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987011,
+                      2987016
+                    ],
+                    "removeWeapon": [
+                      2987001,
+                      2987006
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987011,
+                      2987016
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987001,
+                      2987006,
+                      2987011,
+                      2987016
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987021,
+                      2987026
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987031
+                    ],
+                    "removeWeapon": [
+                      2987021,
+                      2987026
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987031,
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987021,
+                      2987026,
+                      2987031,
+                      2987036
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987041,
+                      2987046
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987041,
+                      2987046
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987051,
+                      2987056
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987061
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987066
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987061
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987051,
+                      2987056,
+                      2987066
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296367": {
+    "id": 296367,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295367,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987002,
+                      2987007
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987012,
+                      2987017
+                    ],
+                    "removeWeapon": [
+                      2987002,
+                      2987007
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987012,
+                      2987017
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987002,
+                      2987007,
+                      2987012,
+                      2987017
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987022,
+                      2987027
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987032
+                    ],
+                    "removeWeapon": [
+                      2987022,
+                      2987027
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987032,
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987022,
+                      2987027,
+                      2987032,
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987042,
+                      2987047
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987042,
+                      2987047
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987052,
+                      2987057
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987062
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987067
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987062
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987052,
+                      2987057,
+                      2987067
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296368": {
+    "id": 296368,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295368,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987002,
+                      2987007
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987012,
+                      2987017
+                    ],
+                    "removeWeapon": [
+                      2987002,
+                      2987007
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987012,
+                      2987017
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987002,
+                      2987007,
+                      2987012,
+                      2987017
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987022,
+                      2987027
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987032
+                    ],
+                    "removeWeapon": [
+                      2987022,
+                      2987027
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987032,
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987022,
+                      2987027,
+                      2987032,
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987042,
+                      2987047
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987042,
+                      2987047
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987052,
+                      2987057
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987062
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987067
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987062
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987052,
+                      2987057,
+                      2987067
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296369": {
+    "id": 296369,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295369,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987002,
+                      2987007
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987012,
+                      2987017
+                    ],
+                    "removeWeapon": [
+                      2987002,
+                      2987007
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987012,
+                      2987017
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987002,
+                      2987007,
+                      2987012,
+                      2987017
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987022,
+                      2987027
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987032
+                    ],
+                    "removeWeapon": [
+                      2987022,
+                      2987027
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987032,
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987022,
+                      2987027,
+                      2987032,
+                      2987037
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987042,
+                      2987047
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987042,
+                      2987047
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987052,
+                      2987057
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987062
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987067
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987062
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987052,
+                      2987057,
+                      2987067
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296370": {
+    "id": 296370,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295370,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987003,
+                      2987008
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987013,
+                      2987018
+                    ],
+                    "removeWeapon": [
+                      2987003,
+                      2987008
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987013,
+                      2987018
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987003,
+                      2987008,
+                      2987013,
+                      2987018
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987023,
+                      2987028
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987033
+                    ],
+                    "removeWeapon": [
+                      2987023,
+                      2987028
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987033,
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987023,
+                      2987028,
+                      2987033,
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987043,
+                      2987048
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987043,
+                      2987048
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987053,
+                      2987058
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987063
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987068
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987063
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987053,
+                      2987058,
+                      2987068
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296371": {
+    "id": 296371,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295371,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987003,
+                      2987008
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987013,
+                      2987018
+                    ],
+                    "removeWeapon": [
+                      2987003,
+                      2987008
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987013,
+                      2987018
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987003,
+                      2987008,
+                      2987013,
+                      2987018
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987023,
+                      2987028
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987033
+                    ],
+                    "removeWeapon": [
+                      2987023,
+                      2987028
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987033,
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987023,
+                      2987028,
+                      2987033,
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987043,
+                      2987048
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987043,
+                      2987048
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987053,
+                      2987058
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987063
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987068
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987063
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987053,
+                      2987058,
+                      2987068
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296372": {
+    "id": 296372,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295372,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987003,
+                      2987008
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987013,
+                      2987018
+                    ],
+                    "removeWeapon": [
+                      2987003,
+                      2987008
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987013,
+                      2987018
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987003,
+                      2987008,
+                      2987013,
+                      2987018
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987023,
+                      2987028
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987033
+                    ],
+                    "removeWeapon": [
+                      2987023,
+                      2987028
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987033,
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987023,
+                      2987028,
+                      2987033,
+                      2987038
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987043,
+                      2987048
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987043,
+                      2987048
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987053,
+                      2987058
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987063
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987068
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987063
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987053,
+                      2987058,
+                      2987068
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296373": {
+    "id": 296373,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295373,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987004,
+                      2987009
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987014,
+                      2987019
+                    ],
+                    "removeWeapon": [
+                      2987004,
+                      2987009
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987014,
+                      2987019
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987004,
+                      2987009,
+                      2987014,
+                      2987019
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987024,
+                      2987029
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987034
+                    ],
+                    "removeWeapon": [
+                      2987024,
+                      2987029
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987034,
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987024,
+                      2987029,
+                      2987034,
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987044,
+                      2987049
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987044,
+                      2987049
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987054,
+                      2987059
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987064
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987069
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987064
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987054,
+                      2987059,
+                      2987069
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296374": {
+    "id": 296374,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295374,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987004,
+                      2987009
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987014,
+                      2987019
+                    ],
+                    "removeWeapon": [
+                      2987004,
+                      2987009
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987014,
+                      2987019
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987004,
+                      2987009,
+                      2987014,
+                      2987019
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987024,
+                      2987029
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987034
+                    ],
+                    "removeWeapon": [
+                      2987024,
+                      2987029
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987034,
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987024,
+                      2987029,
+                      2987034,
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987044,
+                      2987049
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987044,
+                      2987049
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987054,
+                      2987059
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987064
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987069
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987064
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987054,
+                      2987059,
+                      2987069
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
+  "296375": {
+    "id": 296375,
+    "stages": [
+      {
+        "timeCount": 80,
+        "totalArea": [
+          -80,
+          20,
+          150,
+          70
+        ],
+        "playerArea": [
+          -80,
+          20,
+          42,
+          68
+        ],
+        "fleetCorrdinate": [
+          -80,
+          0,
+          75
+        ],
+        "stageBuff": [
+          {
+            "id": 295010,
+            "level": 1
+          }
+        ],
+        "waves": [
+          {
+            "triggerType": 1,
+            "waveIndex": 100,
+            "preWaves": [],
+            "triggerParams": {
+              "timeout": 0.5
+            }
+          },
+          {
+            "triggerType": 0,
+            "key": true,
+            "waveIndex": 101,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295375,
+                "sickness": 0.5,
+                "delay": 0.2,
+                "corrdinate": [
+                  -10,
+                  0,
+                  55
+                ],
+                "buffList": [],
+                "bossData": {
+                  "hpBarNum": 100,
+                  "icon": ""
+                },
+                "phase": [
+                  {
+                    "switchType": 1,
+                    "switchTo": 1,
+                    "index": 0,
+                    "switchParam": 0.5,
+                    "setAI": 20006
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 1,
+                    "switchParam": 0.5,
+                    "addBuff": [
+                      201960,
+                      295031
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 3,
+                    "index": 2,
+                    "switchParam": 12,
+                    "addWeapon": [
+                      2987004,
+                      2987009
+                    ]
+                  },
+                  {
+                    "switchParam": 12,
+                    "switchTo": 4,
+                    "index": 3,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987014,
+                      2987019
+                    ],
+                    "removeWeapon": [
+                      2987004,
+                      2987009
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 2,
+                    "index": 4,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987014,
+                      2987019
+                    ]
+                  },
+                  {
+                    "switchTo": 12,
+                    "switchParam": 2,
+                    "index": 11,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295031
+                    ],
+                    "addBuff": [
+                      295032
+                    ],
+                    "removeWeapon": [
+                      2987004,
+                      2987009,
+                      2987014,
+                      2987019
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 13,
+                    "index": 12,
+                    "switchParam": 9,
+                    "addWeapon": [
+                      2987024,
+                      2987029
+                    ]
+                  },
+                  {
+                    "switchParam": 1,
+                    "switchTo": 14,
+                    "index": 13,
+                    "switchType": 1,
+                    "addWeapon": [
+                      2987034
+                    ],
+                    "removeWeapon": [
+                      2987024,
+                      2987029
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 15,
+                    "index": 14,
+                    "switchParam": 14,
+                    "addWeapon": [
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 12,
+                    "index": 15,
+                    "switchParam": 1,
+                    "removeWeapon": [
+                      2987034,
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchTo": 22,
+                    "switchParam": 2,
+                    "index": 21,
+                    "switchType": 1,
+                    "removeBuff": [
+                      295032
+                    ],
+                    "addBuff": [
+                      295033
+                    ],
+                    "removeWeapon": [
+                      2987024,
+                      2987029,
+                      2987034,
+                      2987039
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 23,
+                    "index": 22,
+                    "switchParam": 8,
+                    "addWeapon": [
+                      2987044,
+                      2987049
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 24,
+                    "index": 23,
+                    "switchParam": 1.5,
+                    "removeWeapon": [
+                      2987044,
+                      2987049
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 25,
+                    "index": 24,
+                    "switchParam": 3,
+                    "addWeapon": [
+                      2987054,
+                      2987059
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 26,
+                    "index": 25,
+                    "switchParam": 2,
+                    "addWeapon": [
+                      2987064
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 27,
+                    "index": 26,
+                    "switchParam": 11,
+                    "addWeapon": [
+                      2987069
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 28,
+                    "index": 27,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987064
+                    ]
+                  },
+                  {
+                    "switchType": 1,
+                    "switchTo": 22,
+                    "index": 28,
+                    "switchParam": 2,
+                    "removeWeapon": [
+                      2987054,
+                      2987059,
+                      2987069
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "triggerType": 0,
+            "waveIndex": 2001,
+            "conditionType": 1,
+            "preWaves": [
+              100
+            ],
+            "triggerParam": [],
+            "spawn": [
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  83
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  70
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -25,
+                  0,
+                  42
+                ],
+                "buffList": []
+              },
+              {
+                "monsterTemplateID": 295996,
+                "delay": 0,
+                "corrdinate": [
+                  -12,
+                  0,
+                  29
+                ],
+                "buffList": []
+              }
+            ]
+          },
+          {
+            "triggerType": 8,
+            "key": true,
+            "waveIndex": 900,
+            "preWaves": [
+              101
+            ],
+            "triggerParams": []
+          }
+        ]
+      }
+    ],
+    "fleet_prefab": []
+  },
   "300001": {
     "map_id": 10001,
     "id": 300001,
