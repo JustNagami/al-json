@@ -2532,16 +2532,45 @@
     "world_id": ""
   },
   "99": {
+    "bgm": "theme-lefantasque-dream",
+    "chapter": 5,
+    "column": 63,
+    "description": "「你好呀，我故事的主角~現在正式認識一下，我是空想，你是誰呢？」",
+    "icon": "InterludeOne_6",
+    "id": 99,
+    "link_event": [
+      100
+    ],
+    "memory_id": [
+      1,
+      388
+    ],
+    "memory_lock": 0,
+    "name": "致我的主角",
+    "row": 0,
+    "shipnation": [
+      97,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9
+    ],
+    "sort": 1,
+    "world_id": ""
+  },
+  "100": {
     "bgm": "",
     "chapter": 0,
-    "column": 63,
-    "description": "敬請期待",
+    "column": 64,
+    "description": "敬请期待",
     "icon": "",
-    "id": 99,
+    "id": 100,
     "link_event": "",
     "memory_id": "",
     "memory_lock": 1,
-    "name": "敬請期待",
+    "name": "敬请期待",
     "row": 0,
     "shipnation": 0,
     "sort": 0,
@@ -2646,6 +2675,7 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ]
 }

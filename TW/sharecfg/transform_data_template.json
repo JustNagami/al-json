@@ -39800,6 +39800,459 @@
     ],
     "use_ship": 0
   },
+  "30501": {
+    "condition_id": [],
+    "descrip": "耐久+70",
+    "edit_trans": [],
+    "effect": [
+      {
+        "durability": 70
+      }
+    ],
+    "gear_score": [
+      10
+    ],
+    "icon": "hp_1",
+    "id": 30501,
+    "level_limit": 1,
+    "max_level": 1,
+    "name": "艦體改良I",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 2,
+    "use_gold": 400,
+    "use_item": [
+      [
+        [
+          18011,
+          2
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30502": {
+    "condition_id": [
+      30501
+    ],
+    "descrip": "裝填+5",
+    "edit_trans": [],
+    "effect": [
+      {
+        "reload": 5
+      }
+    ],
+    "gear_score": [
+      10
+    ],
+    "icon": "rl_1",
+    "id": 30502,
+    "level_limit": 5,
+    "max_level": 1,
+    "name": "裝填強化I",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 2,
+    "use_gold": 600,
+    "use_item": [
+      [
+        [
+          18011,
+          3
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30503": {
+    "condition_id": [
+      30501
+    ],
+    "descrip": "防空炮武器效率+5%",
+    "edit_trans": [],
+    "effect": [
+      {
+        "equipment_proficiency_3": 0.05
+      }
+    ],
+    "gear_score": [
+      15
+    ],
+    "icon": "aaup_1",
+    "id": 30503,
+    "level_limit": 20,
+    "max_level": 1,
+    "name": "防空炮改良I",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 3,
+    "use_gold": 800,
+    "use_item": [
+      [
+        [
+          18011,
+          3
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30504": {
+    "condition_id": [
+      30503
+    ],
+    "descrip": "防空+15",
+    "edit_trans": [],
+    "effect": [
+      {
+        "antiaircraft": 15
+      }
+    ],
+    "gear_score": [
+      15
+    ],
+    "icon": "aa_1",
+    "id": 30504,
+    "level_limit": 25,
+    "max_level": 1,
+    "name": "防空強化I",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 3,
+    "use_gold": 1000,
+    "use_item": [
+      [
+        [
+          18011,
+          5
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30505": {
+    "condition_id": [
+      30503
+    ],
+    "descrip": "主炮武器效率+5%",
+    "edit_trans": [],
+    "effect": [
+      {
+        "equipment_proficiency_1": 0.05
+      }
+    ],
+    "gear_score": [
+      20
+    ],
+    "icon": "mgup_1",
+    "id": 30505,
+    "level_limit": 35,
+    "max_level": 1,
+    "name": "主炮改良I",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 4,
+    "use_gold": 1200,
+    "use_item": [
+      [
+        [
+          18012,
+          3
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30506": {
+    "condition_id": [
+      30502,
+      30505
+    ],
+    "descrip": "炮擊+10",
+    "edit_trans": [],
+    "effect": [
+      {
+        "cannon": 10
+      }
+    ],
+    "gear_score": [
+      20
+    ],
+    "icon": "cn_1",
+    "id": 30506,
+    "level_limit": 40,
+    "max_level": 1,
+    "name": "炮擊強化I",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 4,
+    "use_gold": 1500,
+    "use_item": [
+      [
+        [
+          18012,
+          2
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30507": {
+    "condition_id": [
+      30505
+    ],
+    "descrip": "耐久+70/耐久+100",
+    "edit_trans": [],
+    "effect": [
+      {
+        "durability": 70
+      },
+      {
+        "durability": 100
+      }
+    ],
+    "gear_score": [
+      10,
+      15
+    ],
+    "icon": "hp_2",
+    "id": 30507,
+    "level_limit": 50,
+    "max_level": 2,
+    "name": "艦體改良II",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 4,
+    "use_gold": 1800,
+    "use_item": [
+      [
+        [
+          18012,
+          2
+        ]
+      ],
+      [
+        [
+          18012,
+          3
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30508": {
+    "condition_id": [
+      30507
+    ],
+    "descrip": "命中+5",
+    "edit_trans": [],
+    "effect": [
+      {
+        "hit": 5
+      }
+    ],
+    "gear_score": [
+      25
+    ],
+    "icon": "hit_1",
+    "id": 30508,
+    "level_limit": 55,
+    "max_level": 1,
+    "name": "命中強化I",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 4,
+    "use_gold": 2000,
+    "use_item": [
+      [
+        [
+          18012,
+          3
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30509": {
+    "condition_id": [
+      30507
+    ],
+    "descrip": "防空炮武器效率+5%/防空炮武器效率+5%",
+    "edit_trans": [],
+    "effect": [
+      {
+        "equipment_proficiency_3": 0.05
+      },
+      {
+        "equipment_proficiency_3": 0.05
+      }
+    ],
+    "gear_score": [
+      10,
+      20
+    ],
+    "icon": "Aaup_2",
+    "id": 30509,
+    "level_limit": 70,
+    "max_level": 2,
+    "name": "防空炮改良II",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 5,
+    "use_gold": 2500,
+    "use_item": [
+      [
+        [
+          18013,
+          1
+        ]
+      ],
+      [
+        [
+          18013,
+          1
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30510": {
+    "condition_id": [
+      30504,
+      30509
+    ],
+    "descrip": "防空+15/防空+25",
+    "edit_trans": [],
+    "effect": [
+      {
+        "antiaircraft": 15
+      },
+      {
+        "antiaircraft": 25
+      }
+    ],
+    "gear_score": [
+      10,
+      20
+    ],
+    "icon": "Aa_2",
+    "id": 30510,
+    "level_limit": 75,
+    "max_level": 2,
+    "name": "防空強化II",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 0,
+    "star_limit": 5,
+    "use_gold": 3000,
+    "use_item": [
+      [
+        [
+          18013,
+          1
+        ],
+        [
+          17033,
+          5
+        ]
+      ],
+      [
+        [
+          18013,
+          2
+        ],
+        [
+          17033,
+          15
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
+  "30511": {
+    "condition_id": [
+      30509,
+      30510
+    ],
+    "descrip": "近代改造完成，命中+10，防空+35",
+    "edit_trans": [],
+    "effect": [
+      {
+        "antiaircraft": 35,
+        "hit": 10
+      }
+    ],
+    "gear_score": [
+      50
+    ],
+    "icon": "mt_yellow",
+    "id": 30511,
+    "level_limit": 85,
+    "max_level": 1,
+    "name": "近代化改造",
+    "ship_id": [],
+    "skill_id": 0,
+    "skin_id": 102139,
+    "star_limit": 5,
+    "use_gold": 4000,
+    "use_item": [
+      [
+        [
+          18013,
+          3
+        ]
+      ]
+    ],
+    "use_ship": 1
+  },
+  "30512": {
+    "condition_id": [
+      30508,
+      30511
+    ],
+    "descrip": "習得技能【LuckyHandle】",
+    "edit_trans": [],
+    "effect": [
+      {
+        "skill_id": 153130
+      }
+    ],
+    "gear_score": [
+      30
+    ],
+    "icon": "skill_red",
+    "id": 30512,
+    "level_limit": 90,
+    "max_level": 1,
+    "name": "戰術啟發",
+    "ship_id": [],
+    "skill_id": 153130,
+    "skin_id": 0,
+    "star_limit": 5,
+    "use_gold": 3000,
+    "use_item": [
+      [
+        [
+          18013,
+          2
+        ],
+        [
+          17003,
+          50
+        ]
+      ]
+    ],
+    "use_ship": 0
+  },
   "30801": {
     "condition_id": [],
     "descrip": "",
@@ -48726,6 +49179,18 @@
     30110,
     30111,
     30112,
+    30501,
+    30502,
+    30503,
+    30504,
+    30505,
+    30506,
+    30507,
+    30508,
+    30509,
+    30510,
+    30511,
+    30512,
     30801,
     30802,
     30803,

@@ -13109,6 +13109,28 @@
     "pt_level": 24,
     "pt_upgrage": 32
   },
+  "80110": {
+    "add_get_attr": 9,
+    "add_get_shiptype": [
+      1,
+      20,
+      21
+    ],
+    "add_get_value": 1,
+    "add_level_attr": 2,
+    "add_level_shiptype": [
+      1,
+      20,
+      21
+    ],
+    "add_level_value": 1,
+    "class": 80101,
+    "id": 80110,
+    "max_star": 6,
+    "pt_get": 32,
+    "pt_level": 50,
+    "pt_upgrage": 66
+  },
   "80201": {
     "add_get_attr": 3,
     "add_get_shiptype": [
@@ -13180,6 +13202,24 @@
     "pt_get": 10,
     "pt_level": 14,
     "pt_upgrage": 20
+  },
+  "80205": {
+    "add_get_attr": 1,
+    "add_get_shiptype": [
+      2
+    ],
+    "add_get_value": 2,
+    "add_level_attr": 2,
+    "add_level_shiptype": [
+      2
+    ],
+    "add_level_value": 1,
+    "class": 80206,
+    "id": 80205,
+    "max_star": 6,
+    "pt_get": 18,
+    "pt_level": 28,
+    "pt_upgrage": 38
   },
   "80301": {
     "add_get_attr": 1,
@@ -13328,6 +13368,28 @@
     "add_level_value": 1,
     "class": 80504,
     "id": 80503,
+    "max_star": 6,
+    "pt_get": 56,
+    "pt_level": 86,
+    "pt_upgrage": 114
+  },
+  "80504": {
+    "add_get_attr": 1,
+    "add_get_shiptype": [
+      4,
+      5,
+      10
+    ],
+    "add_get_value": 2,
+    "add_level_attr": 2,
+    "add_level_shiptype": [
+      4,
+      5,
+      10
+    ],
+    "add_level_value": 1,
+    "class": 80504,
+    "id": 80504,
     "max_star": 6,
     "pt_get": 56,
     "pt_level": 86,
@@ -13777,6 +13839,50 @@
     "pt_get": 22,
     "pt_level": 32,
     "pt_upgrage": 44
+  },
+  "90115": {
+    "add_get_attr": 1,
+    "add_get_shiptype": [
+      1,
+      20,
+      21
+    ],
+    "add_get_value": 1,
+    "add_level_attr": 2,
+    "add_level_shiptype": [
+      1,
+      20,
+      21
+    ],
+    "add_level_value": 1,
+    "class": 90104,
+    "id": 90115,
+    "max_star": 5,
+    "pt_get": 16,
+    "pt_level": 24,
+    "pt_upgrage": 32
+  },
+  "90116": {
+    "add_get_attr": 1,
+    "add_get_shiptype": [
+      1,
+      20,
+      21
+    ],
+    "add_get_value": 1,
+    "add_level_attr": 2,
+    "add_level_shiptype": [
+      1,
+      20,
+      21
+    ],
+    "add_level_value": 1,
+    "class": 90104,
+    "id": 90116,
+    "max_star": 5,
+    "pt_get": 16,
+    "pt_level": 24,
+    "pt_upgrage": 32
   },
   "90201": {
     "add_get_attr": 1,
@@ -15522,6 +15628,28 @@
     "pt_level": 36,
     "pt_upgrage": 48
   },
+  "970511": {
+    "add_get_attr": 1,
+    "add_get_shiptype": [
+      4,
+      5,
+      10
+    ],
+    "add_get_value": 1,
+    "add_level_attr": 2,
+    "add_level_shiptype": [
+      4,
+      5,
+      10
+    ],
+    "add_level_value": 2,
+    "class": 970511,
+    "id": 970511,
+    "max_star": 6,
+    "pt_get": 24,
+    "pt_level": 36,
+    "pt_upgrage": 48
+  },
   "970601": {
     "add_get_attr": 12,
     "add_get_shiptype": [
@@ -16490,10 +16618,12 @@
     80106,
     80107,
     80108,
+    80110,
     80201,
     80202,
     80203,
     80204,
+    80205,
     89904,
     89905,
     80301,
@@ -16503,6 +16633,7 @@
     80501,
     80502,
     80503,
+    80504,
     80601,
     80602,
     80701,
@@ -16522,6 +16653,8 @@
     90111,
     90113,
     90114,
+    90115,
+    90116,
     90201,
     90202,
     90301,
@@ -16605,6 +16738,7 @@
     970508,
     970509,
     970510,
+    970511,
     970601,
     970602,
     970603,

@@ -5507,6 +5507,29 @@
     "tech_id": 0,
     "type": 8
   },
+  "50385": {
+    "bt": "",
+    "capacityCost": 20,
+    "describe": "造型簡潔的跑步機，隨時隨地都能跑上幾步，揮灑汗水。",
+    "hierarchy": 5,
+    "icon": "furniture_50385",
+    "id": 50385,
+    "interact_point": [
+      34
+    ],
+    "jump_page": [],
+    "model": "island/item/05/50385/prefab/pre_item_05_50385",
+    "name": "KEEP跑步機",
+    "prosperity": 0,
+    "rarity": 4,
+    "setNum": 999,
+    "size": [
+      2,
+      2
+    ],
+    "tech_id": 0,
+    "type": 3
+  },
   "all": [
     1,
     2,
@@ -5724,6 +5747,7 @@
     50377,
     50380,
     50381,
-    50382
+    50382,
+    50385
   ]
 }

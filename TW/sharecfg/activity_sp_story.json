@@ -11238,6 +11238,724 @@
       "完成DAY7任務"
     ]
   },
+  "601": {
+    "change_background": "bg_zhuiluo_2",
+    "change_bgm": "story-darkplan",
+    "change_prefab": "",
+    "id": 601,
+    "label_key": "",
+    "lock": "",
+    "name": "EPS-1 第一幕",
+    "pre_event": "",
+    "story": "ZHIWODEZHUJUE1",
+    "story_type": 1,
+    "unlock_conditions": ""
+  },
+  "602": {
+    "change_background": "bg_story_shengmixieer_2",
+    "change_bgm": "theme-normandy",
+    "change_prefab": "",
+    "id": 602,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        601
+      ]
+    ],
+    "name": "EP1-1 聖鳶神光",
+    "pre_event": [
+      601
+    ],
+    "story": "ZHIWODEZHUJUE2",
+    "story_type": 1,
+    "unlock_conditions": "完成EPS-1"
+  },
+  "603": {
+    "change_background": "star_level_bg_504",
+    "change_bgm": "theme-lion",
+    "change_prefab": "",
+    "id": 603,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        602
+      ]
+    ],
+    "name": "EP2-1 輝翼起航",
+    "pre_event": [
+      601
+    ],
+    "story": "ZHIWODEZHUJUE3",
+    "story_type": 1,
+    "unlock_conditions": "完成EP1-1"
+  },
+  "604": {
+    "change_background": "star_level_bg_538",
+    "change_bgm": "battle-holyiris",
+    "change_prefab": "",
+    "id": 604,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        603
+      ]
+    ],
+    "name": "EP1-2 異狀頻出",
+    "pre_event": [
+      602
+    ],
+    "story": "2086001",
+    "story_type": 2,
+    "unlock_conditions": "完成EP2-1"
+  },
+  "605": {
+    "change_background": "star_level_bg_538",
+    "change_bgm": "theme-lion",
+    "change_prefab": "",
+    "id": 605,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        604
+      ]
+    ],
+    "name": "EP2-2 怪異組合",
+    "pre_event": [
+      603
+    ],
+    "story": "2086002",
+    "story_type": 2,
+    "unlock_conditions": "完成EP1-2"
+  },
+  "606": {
+    "change_background": "bg_firedust_5",
+    "change_bgm": "theme-vichy-church",
+    "change_prefab": "",
+    "id": 606,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        605
+      ]
+    ],
+    "name": "EPS-2 黑日輻射",
+    "pre_event": [
+      604,
+      605
+    ],
+    "story": "ZHIWODEZHUJUE6",
+    "story_type": 1,
+    "unlock_conditions": "完成EP2-2"
+  },
+  "607": {
+    "change_background": "star_level_bg_706",
+    "change_bgm": "theme-themagicianI",
+    "change_prefab": "",
+    "id": 607,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        606
+      ]
+    ],
+    "name": "EPS-3 校園捷徑",
+    "pre_event": [
+      606
+    ],
+    "story": "ZHIWODEZHUJUE7",
+    "story_type": 1,
+    "unlock_conditions": "完成EPS-2"
+  },
+  "608": {
+    "change_background": "bg_yuhui_2",
+    "change_bgm": "story-ironblood-strong",
+    "change_prefab": "",
+    "id": 608,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        607
+      ]
+    ],
+    "name": "EPS-4 第一根纜繩",
+    "pre_event": [
+      607
+    ],
+    "story": "ZHIWODEZHUJUE8",
+    "story_type": 1,
+    "unlock_conditions": "完成EPS-3"
+  },
+  "609": {
+    "change_background": "bg_camelot_3",
+    "change_bgm": "battle-camelot",
+    "change_prefab": "",
+    "id": 609,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        608
+      ]
+    ],
+    "name": "EPS-5 永日聯結",
+    "pre_event": [
+      608
+    ],
+    "story": "ZHIWODEZHUJUE9",
+    "story_type": 1,
+    "unlock_conditions": "完成EPS-4"
+  },
+  "610": {
+    "change_background": "bg_holyiris_1",
+    "change_bgm": "theme-normandy",
+    "change_prefab": "",
+    "id": 610,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        609
+      ]
+    ],
+    "name": "EP3-1 先征服再調查",
+    "pre_event": [
+      609
+    ],
+    "story": "ZHIWODEZHUJUE10",
+    "story_type": 1,
+    "unlock_conditions": "完成EPS-5"
+  },
+  "611": {
+    "change_background": "bg_holyiris_1",
+    "change_bgm": "story-royalnavy-serious",
+    "change_prefab": "",
+    "id": 611,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        610
+      ]
+    ],
+    "name": "EP4-1 多層映射",
+    "pre_event": [
+      609
+    ],
+    "story": "ZHIWODEZHUJUE11",
+    "story_type": 1,
+    "unlock_conditions": "完成EP3-1"
+  },
+  "612": {
+    "change_background": "star_level_bg_538",
+    "change_bgm": "theme-arbitrator-tower",
+    "change_prefab": "",
+    "id": 612,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        611
+      ]
+    ],
+    "name": "EP3-2 箱庭彼端",
+    "pre_event": [
+      610
+    ],
+    "story": "2086003",
+    "story_type": 2,
+    "unlock_conditions": "完成EP4-1"
+  },
+  "613": {
+    "change_background": "bg_port_chongdong",
+    "change_bgm": "story-commander-up",
+    "change_prefab": "",
+    "id": 613,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        612
+      ]
+    ],
+    "name": "EP4-2 戰書",
+    "pre_event": [
+      611
+    ],
+    "story": "ZHIWODEZHUJUE13",
+    "story_type": 1,
+    "unlock_conditions": "完成EP3-2"
+  },
+  "614": {
+    "change_background": "bg_holyiris_1",
+    "change_bgm": "theme-normandy",
+    "change_prefab": "",
+    "id": 614,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        613
+      ]
+    ],
+    "name": "EP5-1 蓄勢重整",
+    "pre_event": [
+      612,
+      613
+    ],
+    "story": "ZHIWODEZHUJUE14",
+    "story_type": 1,
+    "unlock_conditions": "完成EP4-2"
+  },
+  "615": {
+    "change_background": "bg_holyiris_2",
+    "change_bgm": "theme-elizabeth-andmeta",
+    "change_prefab": "",
+    "id": 615,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        614
+      ]
+    ],
+    "name": "EP5-2 交會點",
+    "pre_event": [
+      614
+    ],
+    "story": "ZHIWODEZHUJUE15",
+    "story_type": 1,
+    "unlock_conditions": "完成EP5-1"
+  },
+  "616": {
+    "change_background": "bg_yuhui_2",
+    "change_bgm": "story-richang-partynight",
+    "change_prefab": "",
+    "id": 616,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        615
+      ]
+    ],
+    "name": "EP5-3 抵抗軍的強援",
+    "pre_event": [
+      615
+    ],
+    "story": "ZHIWODEZHUJUE16",
+    "story_type": 1,
+    "unlock_conditions": "完成EP5-2"
+  },
+  "617": {
+    "change_background": "star_level_bg_504",
+    "change_bgm": "theme-lefantasque-dream",
+    "change_prefab": "",
+    "id": 617,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        616
+      ]
+    ],
+    "name": "EP6-1 游魚與飛鳥",
+    "pre_event": [
+      616
+    ],
+    "story": "ZHIWODEZHUJUE17",
+    "story_type": 1,
+    "unlock_conditions": "完成EP5-3"
+  },
+  "618": {
+    "change_background": "bg_holyiris_cg_1",
+    "change_bgm": "battle-shenguang-holy",
+    "change_prefab": "",
+    "id": 618,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        617
+      ]
+    ],
+    "name": "EP6-2 地獄領主",
+    "pre_event": [
+      616
+    ],
+    "story": "2086004",
+    "story_type": 2,
+    "unlock_conditions": "完成EP6-1"
+  },
+  "619": {
+    "change_background": "bg_zhuiluo_2",
+    "change_bgm": "story-shenguang-holy",
+    "change_prefab": "",
+    "id": 619,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        618
+      ]
+    ],
+    "name": "EP6-3 噬罪修女",
+    "pre_event": [
+      617
+    ],
+    "story": "2086005",
+    "story_type": 2,
+    "unlock_conditions": "完成EP6-2"
+  },
+  "620": {
+    "change_background": "star_level_bg_538",
+    "change_bgm": "battle-shenguang-holy",
+    "change_prefab": "",
+    "id": 620,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        619
+      ]
+    ],
+    "name": "EP6-4 命運懸絲",
+    "pre_event": [
+      618
+    ],
+    "story": "ZHIWODEZHUJUE20",
+    "story_type": 1,
+    "unlock_conditions": "完成EP6-3"
+  },
+  "621": {
+    "change_background": "bg_port_chongdong",
+    "change_bgm": "battle-eagleunion",
+    "change_prefab": "",
+    "id": 621,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        620
+      ]
+    ],
+    "name": "EPS-6 微光化薪火",
+    "pre_event": [
+      619,
+      620
+    ],
+    "story": "ZHIWODEZHUJUE21",
+    "story_type": 1,
+    "unlock_conditions": "完成EP6-4"
+  },
+  "622": {
+    "change_background": "star_level_bg_504",
+    "change_bgm": "theme-normandy",
+    "change_prefab": "",
+    "id": 622,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        621
+      ]
+    ],
+    "name": "EP7-1 各有進展",
+    "pre_event": [
+      621
+    ],
+    "story": "ZHIWODEZHUJUE22",
+    "story_type": 1,
+    "unlock_conditions": "完成EPS-6"
+  },
+  "623": {
+    "change_background": "star_level_bg_595",
+    "change_bgm": "theme-shallowoftheworld",
+    "change_prefab": "",
+    "id": 623,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        622
+      ]
+    ],
+    "name": "EP7-2 安蒂克絲式戰術",
+    "pre_event": [
+      622
+    ],
+    "story": "ZHIWODEZHUJUE23",
+    "story_type": 1,
+    "unlock_conditions": "完成EP7-1"
+  },
+  "624": {
+    "change_background": "bg_holyiris_4",
+    "change_bgm": "story-antix-past",
+    "change_prefab": "",
+    "id": 624,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        623
+      ]
+    ],
+    "name": "EP7-3 R型擬態物",
+    "pre_event": [
+      623
+    ],
+    "story": "2086006",
+    "story_type": 2,
+    "unlock_conditions": "完成EP7-2"
+  },
+  "625": {
+    "change_background": "star_level_bg_555",
+    "change_bgm": "story-whiterichard-chasing",
+    "change_prefab": "",
+    "id": 625,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        624
+      ]
+    ],
+    "name": "EP8-1 赴約",
+    "pre_event": [
+      624
+    ],
+    "story": "ZHIWODEZHUJUE25",
+    "story_type": 1,
+    "unlock_conditions": "完成EP7-3"
+  },
+  "626": {
+    "change_background": "bg_holyiris_4",
+    "change_bgm": "theme-maxiImmelmann-ironbloodmeta",
+    "change_prefab": "",
+    "id": 626,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        625
+      ]
+    ],
+    "name": "EP8-2 名字所包含的",
+    "pre_event": [
+      625
+    ],
+    "story": "2086007",
+    "story_type": 2,
+    "unlock_conditions": "完成EP8-1"
+  },
+  "627": {
+    "change_background": "star_level_bg_521",
+    "change_bgm": "battle-eagleunion",
+    "change_prefab": "",
+    "id": 627,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        626
+      ]
+    ],
+    "name": "EPS-7 三度相遇",
+    "pre_event": [
+      625
+    ],
+    "story": "ZHIWODEZHUJUE27",
+    "story_type": 1,
+    "unlock_conditions": "完成EP8-2"
+  },
+  "628": {
+    "change_background": "bg_holyiris_cg_3",
+    "change_bgm": "battle-shenguang-freely",
+    "change_prefab": "",
+    "id": 628,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        627
+      ]
+    ],
+    "name": "EP8-3 問名證心",
+    "pre_event": [
+      626,
+      627
+    ],
+    "story": "ZHIWODEZHUJUE28",
+    "story_type": 1,
+    "unlock_conditions": "完成EPS-7"
+  },
+  "629": {
+    "change_background": "star_level_bg_108",
+    "change_bgm": "theme-lefantasque-dream",
+    "change_prefab": "",
+    "id": 629,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        628
+      ]
+    ],
+    "name": "EP9-1 空庭繪夢",
+    "pre_event": [
+      628
+    ],
+    "story": "ZHIWODEZHUJUE29",
+    "story_type": 1,
+    "unlock_conditions": "完成EP8-3"
+  },
+  "630": {
+    "change_background": "bg_holyiris_5",
+    "change_bgm": "battle-eagleunion",
+    "change_prefab": "",
+    "id": 630,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        629
+      ]
+    ],
+    "name": "EP9-2 歸正",
+    "pre_event": [
+      628
+    ],
+    "story": "ZHIWODEZHUJUE30",
+    "story_type": 1,
+    "unlock_conditions": "完成EP9-1"
+  },
+  "631": {
+    "change_background": "bg_holyiris_4",
+    "change_bgm": "battle-holyiris-union",
+    "change_prefab": "",
+    "id": 631,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        630
+      ]
+    ],
+    "name": "EP9-3 花燼",
+    "pre_event": [
+      629
+    ],
+    "story": "ZHIWODEZHUJUE31",
+    "story_type": 1,
+    "unlock_conditions": "完成EP9-2"
+  },
+  "632": {
+    "change_background": "bg_holyiris_6",
+    "change_bgm": "story-commander-up",
+    "change_prefab": "",
+    "id": 632,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        631
+      ]
+    ],
+    "name": "EP9-4 餘波",
+    "pre_event": [
+      630
+    ],
+    "story": "ZHIWODEZHUJUE32",
+    "story_type": 1,
+    "unlock_conditions": "完成EP9-3"
+  },
+  "633": {
+    "change_background": "star_level_bg_306",
+    "change_bgm": "battle-starcity-rhythm",
+    "change_prefab": "",
+    "id": 633,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        632
+      ]
+    ],
+    "name": "EP9-5 尾聲",
+    "pre_event": [
+      631,
+      632
+    ],
+    "story": "ZHIWODEZHUJUE33",
+    "story_type": 1,
+    "unlock_conditions": "完成EP9-4"
+  },
+  "634": {
+    "change_background": "star_level_bg_581",
+    "change_bgm": "theme-dawnproject",
+    "change_prefab": "",
+    "id": 634,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        633
+      ]
+    ],
+    "name": "EX-1 第二幕·黑行",
+    "pre_event": [
+      633
+    ],
+    "story": "ZHIWODEZHUJUE34",
+    "story_type": 1,
+    "unlock_conditions": "完成EP9-5"
+  },
+  "635": {
+    "change_background": "star_level_bg_492",
+    "change_bgm": "story-amahara-stage1",
+    "change_prefab": "",
+    "id": 635,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        634
+      ]
+    ],
+    "name": "EX-2 第二幕·白行",
+    "pre_event": [
+      634
+    ],
+    "story": "ZHIWODEZHUJUE35",
+    "story_type": 1,
+    "unlock_conditions": "完成EX-1"
+  },
+  "636": {
+    "change_background": "bg_holyiris_3",
+    "change_bgm": "theme-normandy",
+    "change_prefab": "",
+    "id": 636,
+    "label_key": "",
+    "lock": [
+      [
+        4,
+        635
+      ]
+    ],
+    "name": "EX-3 預兆",
+    "pre_event": [
+      635
+    ],
+    "story": "ZHIWODEZHUJUE36",
+    "story_type": 1,
+    "unlock_conditions": "完成EX-2"
+  },
   "all": [
     1,
     2,
@@ -11780,6 +12498,42 @@
     594,
     595,
     596,
-    597
+    597,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616,
+    617,
+    618,
+    619,
+    620,
+    621,
+    622,
+    623,
+    624,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636
   ]
 }
