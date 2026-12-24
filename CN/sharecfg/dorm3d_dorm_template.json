@@ -4,8 +4,16 @@
     "bind_room": 11,
     "default_appellation": "指挥官",
     "id": 10517,
-    "name": "新泽西",
+    "name": "{namecode:199}",
     "skin_model": 105171
+  },
+  "10710": {
+    "asset_name": "yuekecheng2_DB",
+    "bind_room": 23,
+    "default_appellation": "指挥官",
+    "id": 10710,
+    "name": "约克城",
+    "skin_model": 107101
   },
   "19903": {
     "asset_name": "Ankeleiqi_DB",
@@ -36,7 +44,7 @@
     "bind_room": 2,
     "default_appellation": "指挥官",
     "id": 30221,
-    "name": "能代",
+    "name": "{namecode:50}",
     "skin_model": 302211
   },
   "30707": {
@@ -44,7 +52,7 @@
     "bind_room": 12,
     "default_appellation": "指挥官大人 ",
     "id": 30707,
-    "name": "大凤",
+    "name": "{namecode:97}",
     "skin_model": 307071
   },
   "49905": {
@@ -52,7 +60,7 @@
     "bind_room": 14,
     "default_appellation": "指挥官",
     "id": 49905,
-    "name": "埃吉尔",
+    "name": "{namecode:480}",
     "skin_model": 499051
   },
   "79902": {
@@ -71,6 +79,7 @@
     30707,
     49905,
     79902,
-    20707
+    20707,
+    10710
   ]
 }

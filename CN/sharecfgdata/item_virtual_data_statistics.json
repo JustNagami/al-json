@@ -187363,6 +187363,31 @@
     "type": 98,
     "virtual_type": 0
   },
+  "67023": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "用于「限时体验商店」兑换角色限时换装",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/skinTicket",
+    "id": 67023,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "换装体验券",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": 1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
   "68081": {
     "album_config": "",
     "combination_display": [],
@@ -188276,6 +188301,31 @@
     "time_limit": 0,
     "type": 0,
     "virtual_type": 1
+  },
+  "68775": {
+    "album_config": "",
+    "combination_display": [],
+    "display": "收集7次后，可以得到「心愿卡」",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/65794",
+    "id": 68775,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "冬日的心愿",
+    "order": 0,
+    "price": [],
+    "rarity": 2,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 0,
+    "virtual_type": 0
   },
   "68800": {
     "album_config": "",
@@ -197371,6 +197421,56 @@
     "drop_oil_max": 0,
     "icon": "Props/clothIcon",
     "id": 86235,
+    "index": [],
+    "is_world": 0,
+    "link_id": 0,
+    "max_num": 0,
+    "name": "随机换装",
+    "order": 0,
+    "price": [],
+    "rarity": 4,
+    "replace_item": 0,
+    "shiptrans_id": [],
+    "shop_id": -1,
+    "time_limit": 0,
+    "type": 98,
+    "virtual_type": 0
+  },
+  "86236": {
+    "album_config": "",
+    "combination_display": [
+      [
+        499111,
+        1500
+      ],
+      [
+        1299011,
+        1500
+      ],
+      [
+        299061,
+        1750
+      ],
+      [
+        399081,
+        1750
+      ],
+      [
+        899051,
+        1750
+      ],
+      [
+        102332,
+        1750
+      ]
+    ],
+    "display": "不会被看到",
+    "display_icon": [],
+    "drop_arg": "",
+    "drop_gold_max": 0,
+    "drop_oil_max": 0,
+    "icon": "Props/clothIcon",
+    "id": 86236,
     "index": [],
     "is_world": 0,
     "link_id": 0,
@@ -276031,6 +276131,7 @@
     67009,
     67021,
     67022,
+    67023,
     68081,
     68691,
     68692,
@@ -276062,6 +276163,7 @@
     68772,
     68773,
     68774,
+    68775,
     68800,
     68801,
     68802,
@@ -276375,6 +276477,7 @@
     86233,
     86234,
     86235,
+    86236,
     86411,
     86412,
     100000,
@@ -278229,6 +278332,7 @@
       68772,
       68773,
       68774,
+      68775,
       68800,
       68801,
       68802,
@@ -279010,6 +279114,7 @@
       67006,
       67021,
       67022,
+      67023,
       68081,
       68691,
       68692,
@@ -279084,6 +279189,7 @@
       86233,
       86234,
       86235,
+      86236,
       86411,
       86412,
       110002,

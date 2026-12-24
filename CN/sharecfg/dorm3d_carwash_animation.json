@@ -7,6 +7,7 @@
       "Pelvis Collider",
       ""
     ],
+    "extra_item": "",
     "gun_type": [
       3
     ],
@@ -25,6 +26,7 @@
       "Spine2 Collider",
       "Spine1 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1
     ],
@@ -42,6 +44,7 @@
       "R Thigh1 Collider",
       "R Thigh2 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       2
     ],
@@ -56,6 +59,7 @@
     "collider": [
       "Head Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2
@@ -80,6 +84,7 @@
       "Spine1 Collider",
       "Spine Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1
     ],
@@ -99,6 +104,7 @@
       "Spine Collider",
       "L Thigh1 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       2
     ],
@@ -116,6 +122,7 @@
       "R Calf1 Collider",
       "R Calf2 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2
@@ -135,6 +142,7 @@
       "Spine1 Collider",
       "Spine Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       3
     ],
@@ -153,6 +161,7 @@
       "Spine2 Collider",
       "Spine1 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2,
@@ -169,6 +178,7 @@
     "collider": [
       "R Hand Collider"
     ],
+    "extra_item": "",
     "gun_type": [],
     "hidden_reaction": "",
     "id": 10,
@@ -181,6 +191,7 @@
     "collider": [
       "LeftChestAssistA01"
     ],
+    "extra_item": "",
     "gun_type": [],
     "hidden_reaction": "",
     "id": 11,
@@ -198,6 +209,7 @@
       "L Thigh1 Collider",
       "L Thigh2 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2,
@@ -214,6 +226,7 @@
     "collider": [
       "Head Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2
@@ -234,6 +247,7 @@
     "collider": [
       "Pelvis Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       3
@@ -253,6 +267,7 @@
       "Spine2 Collider",
       "Spine1 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2,
@@ -274,6 +289,7 @@
     "collider": [
       "Head Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2,
@@ -297,6 +313,7 @@
       "Spine1 Collider",
       "Spine Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       3
@@ -315,6 +332,7 @@
       "Spine2 Collider",
       "RightChestAssistA01"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       3
@@ -331,6 +349,7 @@
       "R Forearm Collider",
       "R UpperArm Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       3
@@ -350,6 +369,7 @@
       "R Calf2 Collider",
       "R UpperArm Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2,
@@ -369,6 +389,7 @@
       "Spine2 Collider",
       "Spine1 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       3
@@ -384,6 +405,7 @@
     "collider": [
       "R Thigh1 Collider"
     ],
+    "extra_item": "",
     "gun_type": [],
     "hidden_reaction": "",
     "id": 110,
@@ -397,6 +419,7 @@
       "Spine Collider",
       "Pelvis Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       3
@@ -419,6 +442,7 @@
       "L Calf2 Collider",
       "L Calf1 Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2,
@@ -435,6 +459,7 @@
     "collider": [
       "Head Collider"
     ],
+    "extra_item": "",
     "gun_type": [
       1,
       2,
@@ -447,6 +472,250 @@
       "sceneName": "XiChe_20707_TSZS-2"
     },
     "id": 199,
+    "mood_value_plus": -10
+  },
+  "301": {
+    "anim": "",
+    "anim_l": "XC1_idle_fb01_L",
+    "anim_r": "XC1_idle_fb01_R",
+    "collider": [
+      "Pelvis Collider"
+    ],
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC1_idle_fb01_L-bu",
+      "XC1_idle_fb01_R-bu"
+    ],
+    "gun_type": [
+      1,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 301,
+    "mood_value_plus": 10
+  },
+  "302": {
+    "anim": "",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "RightChestAssistA01",
+      "R UpperArm Collider",
+      "Spine3 Collider",
+      "Spine2 Collider",
+      "Spine1 Collider"
+    ],
+    "extra_item": "",
+    "gun_type": [
+      1,
+      2,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 302,
+    "mood_value_plus": 11
+  },
+  "303": {
+    "anim": "XC1_idle_fb02",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "L Thigh1 Collider",
+      "L Thigh2 Collider",
+      "R Thigh1 Collider",
+      "R Thigh2 Collider"
+    ],
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC1_idle_fb02-bu"
+    ],
+    "gun_type": [
+      2
+    ],
+    "hidden_reaction": "",
+    "id": 303,
+    "mood_value_plus": 9
+  },
+  "304": {
+    "anim": "",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "Head Collider"
+    ],
+    "extra_item": "",
+    "gun_type": [
+      1,
+      2,
+      3
+    ],
+    "hidden_reaction": {
+      "enter": "white",
+      "exit": "black",
+      "sceneAB": "dorm3d/character/yuekecheng2_db/timeline/xiche_10710_tszs-1/xiche_10710_tszs-1_scene",
+      "sceneName": "XiChe_10710_TSZS-1"
+    },
+    "id": 304,
+    "mood_value_plus": -10
+  },
+  "305": {
+    "anim": "XC2_idle_fb01",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "Pelvis Collider",
+      "Spine1 Collider",
+      "Spine Collider"
+    ],
+    "extra_item": "",
+    "gun_type": [
+      1,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 305,
+    "mood_value_plus": 10
+  },
+  "306": {
+    "anim": "XC2_idle_fb02",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "LeftChestAssistA01",
+      "Spine3 Collider",
+      "Spine2 Collider",
+      "RightChestAssistA01"
+    ],
+    "extra_item": "",
+    "gun_type": [
+      1,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 306,
+    "mood_value_plus": 10
+  },
+  "307": {
+    "anim": "XC2_idle_fb03",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "R Forearm Collider",
+      "R UpperArm Collider"
+    ],
+    "extra_item": "",
+    "gun_type": [
+      1,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 307,
+    "mood_value_plus": 10
+  },
+  "308": {
+    "anim": "XC2_idle_fb04",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "R Thigh1 Collider",
+      "R Thigh2 Collider",
+      "R Calf1 Collider",
+      "R Calf2 Collider",
+      "R UpperArm Collider"
+    ],
+    "extra_item": "",
+    "gun_type": [
+      1,
+      2,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 308,
+    "mood_value_plus": 11
+  },
+  "311": {
+    "anim": "XC3_idle_fb01-CW",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "Spine Collider",
+      "Pelvis Collider"
+    ],
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC3_idle_fb01-CW-bu"
+    ],
+    "gun_type": [
+      1,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 311,
+    "mood_value_plus": 8
+  },
+  "312": {
+    "anim": "XC3_idle_fb02-CW",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "R Thigh1 Collider",
+      "R Thigh2 Collider",
+      "L Thigh1 Collider",
+      "L Thigh2 Collider",
+      "R Calf2 Collider",
+      "R Calf1 Collider",
+      "L Calf2 Collider",
+      "L Calf1 Collider"
+    ],
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC3_idle_fb02-CW-bu"
+    ],
+    "gun_type": [
+      1,
+      2,
+      3
+    ],
+    "hidden_reaction": "",
+    "id": 312,
+    "mood_value_plus": 8
+  },
+  "320": {
+    "anim": "XC3_idle_fb03_CN",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "R Thigh1 Collider"
+    ],
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC3_idle_fb03_CN-bu"
+    ],
+    "gun_type": [],
+    "hidden_reaction": "",
+    "id": 320,
+    "mood_value_plus": 0
+  },
+  "399": {
+    "anim": "",
+    "anim_l": "",
+    "anim_r": "",
+    "collider": [
+      "Head Collider"
+    ],
+    "extra_item": "",
+    "gun_type": [
+      1,
+      2,
+      3
+    ],
+    "hidden_reaction": {
+      "enter": "white",
+      "exit": "black",
+      "sceneAB": "dorm3d/character/yuekecheng2_db/timeline/xiche_10710_tszs-2/xiche_10710_tszs-2_scene",
+      "sceneName": "XiChe_10710_TSZS-2"
+    },
+    "id": 399,
     "mood_value_plus": -10
   },
   "all": [
@@ -474,6 +743,18 @@
     110,
     111,
     112,
-    199
+    199,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    311,
+    312,
+    320,
+    399
   ]
 }

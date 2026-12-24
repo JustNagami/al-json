@@ -39,6 +39,10 @@
       [
         20707,
         220301
+      ],
+      [
+        10710,
+        230301
       ]
     ],
     "ship_group_id": 0,
@@ -92,6 +96,12 @@
         [
           "banner_yuanchou"
         ]
+      ],
+      [
+        10710,
+        [
+          "banner_yuekecheng"
+        ]
       ]
     ],
     "unlock_dialogue_id": 0,
@@ -137,6 +147,10 @@
       [
         20707,
         220302
+      ],
+      [
+        10710,
+        230302
       ]
     ],
     "ship_group_id": 0,
@@ -196,6 +210,12 @@
         [
           "banner_yuanchou"
         ]
+      ],
+      [
+        10710,
+        [
+          "banner_yuekecheng"
+        ]
       ]
     ],
     "unlock_dialogue_id": 0,
@@ -241,6 +261,10 @@
       [
         20707,
         220303
+      ],
+      [
+        10710,
+        230303
       ]
     ],
     "ship_group_id": 0,
@@ -296,6 +320,12 @@
         20707,
         [
           "banner_yuanchou"
+        ]
+      ],
+      [
+        10710,
+        [
+          "banner_yuekecheng"
         ]
       ]
     ],
@@ -365,6 +395,89 @@
     "unlock_tips": [
       4
     ]
+  },
+  "1071001": {
+    "display": "按摩仪与精油组成的居家套装，忙碌一天后，正好享受放松。\n今天，也轮到她接受你的照顾了。 ",
+    "favor_trigger_id": 1004,
+    "hide_if_not_owned": 0,
+    "icon": "dorm3dicon/3Ddrom_yuekecheng_FancyGift1",
+    "id": 1071001,
+    "name": "温养按摩套装",
+    "rarity": 4,
+    "reply_dialogue_id": [
+      [
+        10710,
+        230304
+      ]
+    ],
+    "ship_group_id": 10710,
+    "shop_id": [
+      260901
+    ],
+    "time": "always",
+    "unlock_banners": [
+      [
+        10710,
+        [
+          "banner_gift1071001"
+        ]
+      ]
+    ],
+    "unlock_dialogue_id": 230541,
+    "unlock_tips": [
+      4
+    ]
+  },
+  "1071061": {
+    "display": "以蝴蝶为造型的精致胸针，金属蝶翼间点缀着珍珠与蓝宝石，搭配外套或礼服都很合适。 ",
+    "favor_trigger_id": 1099,
+    "hide_if_not_owned": 1,
+    "icon": "dorm3dicon/3Ddrom_yuekecheng_FancyGift9",
+    "id": 1071061,
+    "name": "蝴蝶胸针",
+    "rarity": 4,
+    "reply_dialogue_id": [
+      [
+        10710,
+        230302
+      ]
+    ],
+    "ship_group_id": 10710,
+    "shop_id": [],
+    "time": [
+      [
+        [
+          2026,
+          12,
+          24
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2027,
+          1,
+          21
+        ],
+        [
+          12,
+          0,
+          0
+        ]
+      ]
+    ],
+    "unlock_banners": [
+      [
+        10710,
+        []
+      ]
+    ],
+    "unlock_dialogue_id": 0,
+    "unlock_tips": []
   },
   "1990301": {
     "display": "绽放着绚丽色彩的可爱画板，仿佛将整个世界浓缩其中，用它绘制的每一笔都交织着纯洁与童真。",
@@ -875,7 +988,9 @@
     7990201,
     7990261,
     2070701,
-    2070761
+    2070761,
+    1071001,
+    1071061
   ],
   "get_id_list_by_ship_group_id": {
     "0": [
@@ -886,6 +1001,10 @@
     "10517": [
       1051701,
       1051702
+    ],
+    "10710": [
+      1071001,
+      1071061
     ],
     "19903": [
       1990301,
