@@ -80111,6 +80111,7 @@
   },
   "29903590": {
     "action_trigger": {
+      "max_reset": 1,
       "type": 7
     },
     "action_trigger_active": "",
@@ -80144,7 +80145,7 @@
     "parts_data": "",
     "range": [
       0,
-      999
+      3
     ],
     "range_abs": 1,
     "react_condition": "",
@@ -80163,6 +80164,7 @@
   },
   "29903591": {
     "action_trigger": {
+      "max_reset": 1,
       "type": 7
     },
     "action_trigger_active": "",
@@ -80196,7 +80198,7 @@
     "parts_data": "",
     "range": [
       0,
-      999
+      3
     ],
     "range_abs": 1,
     "react_condition": "",
@@ -101257,8 +101259,6 @@
   },
   "30510301": {
     "action_trigger": {
-      "circle": true,
-      "target": 1,
       "type": 2
     },
     "action_trigger_active": "",
@@ -101281,7 +101281,7 @@
     "parts_data": "",
     "range": [
       0,
-      999
+      4
     ],
     "range_abs": 1,
     "react_condition": "",
@@ -101300,6 +101300,7 @@
   },
   "30510302": {
     "action_trigger": {
+      "max_reset": 1,
       "type": 7
     },
     "action_trigger_active": "",
@@ -101333,7 +101334,7 @@
     "parts_data": "",
     "range": [
       0,
-      999
+      4
     ],
     "range_abs": 1,
     "react_condition": {
@@ -165505,7 +165506,7 @@
     "parts_data": "",
     "range": [
       0,
-      999
+      3
     ],
     "range_abs": 1,
     "react_condition": "",
@@ -168467,6 +168468,7 @@
   },
   "49911177": {
     "action_trigger": {
+      "max_reset": 1,
       "type": 7
     },
     "action_trigger_active": "",
@@ -168500,7 +168502,7 @@
     "parts_data": "",
     "range": [
       0,
-      999
+      3
     ],
     "range_abs": 1,
     "react_condition": "",
@@ -232019,9 +232021,17 @@
         [
           1,
           [
+            "TouchDrag18",
+            "TouchDrag19"
+          ],
+          0.5
+        ],
+        [
+          1,
+          [
             "TouchDrag16"
           ],
-          0.2
+          -0.5
         ],
         [
           2,
@@ -232033,7 +232043,7 @@
       ],
       "type": 2
     },
-    "mode": 2,
+    "mode": 1,
     "offset_circle": "",
     "offset_x": 0,
     "offset_y": 0,
