@@ -209,6 +209,11 @@
     "item_name": "FurnitureSlots/2220202/pre_db_yuanchou01_chamber02(Clone)/pre_db_yc_table01/all/bone_all/bone_yc_cup_01/bone_yc_cup_02/bone_yc_cup_03/vfx_bomb03",
     "room_id": 22
   },
+  "5001": {
+    "id": 5001,
+    "item_name": "FurnitureSlots/2230104/pre_db_yuekecheng_cornerward01(Clone)/pre_db_ykc_wardrobe01",
+    "room_id": 23
+  },
   "all": [
     2001,
     2002,
@@ -251,7 +256,8 @@
     4004,
     4005,
     4006,
-    4007
+    4007,
+    5001
   ],
   "get_id_list_by_room_id": {
     "1": [
@@ -315,6 +321,9 @@
       4005,
       4006,
       4007
+    ],
+    "23": [
+      5001
     ]
   }
 }

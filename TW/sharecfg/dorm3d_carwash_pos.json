@@ -2,6 +2,7 @@
   "1": {
     "car_idle_anim": "",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       1,
       2,
@@ -19,6 +20,7 @@
   "2": {
     "car_idle_anim": "",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       5,
       6,
@@ -37,6 +39,7 @@
   "3": {
     "car_idle_anim": "",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       9,
       12,
@@ -53,6 +56,7 @@
   "4": {
     "car_idle_anim": "",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       10,
       11
@@ -68,6 +72,7 @@
   "5": {
     "car_idle_anim": "XC1_idle_car",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       101,
       102,
@@ -84,6 +89,7 @@
   "6": {
     "car_idle_anim": "XC2_idle_car",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       105,
       106,
@@ -102,6 +108,7 @@
   "7": {
     "car_idle_anim": "XC3_idle_car",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       111,
       112,
@@ -118,6 +125,7 @@
   "8": {
     "car_idle_anim": "XC4_idle_car",
     "car_touch_anim": "",
+    "extra_item": "",
     "fury_anim": [
       110
     ],
@@ -129,6 +137,84 @@
     "phase2_glass_effect": 0,
     "pos": "yc_3"
   },
+  "10": {
+    "car_idle_anim": "XC1_idle_car",
+    "car_touch_anim": "",
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC1_idle-bu"
+    ],
+    "fury_anim": [
+      301,
+      302,
+      303,
+      304
+    ],
+    "hit_reaction_layer": "idle1",
+    "id": 10,
+    "idle_anim": "XC1_idle",
+    "mood_value": 0,
+    "phase2_camera": "",
+    "phase2_glass_effect": 0,
+    "pos": "ykc_1"
+  },
+  "11": {
+    "car_idle_anim": "XC1_idle_car",
+    "car_touch_anim": "",
+    "extra_item": "",
+    "fury_anim": [
+      305,
+      306,
+      307,
+      308,
+      399
+    ],
+    "hit_reaction_layer": "idle1",
+    "id": 11,
+    "idle_anim": "XC2_idle",
+    "mood_value": 30,
+    "phase2_camera": "",
+    "phase2_glass_effect": 0,
+    "pos": "ykc_2"
+  },
+  "12": {
+    "car_idle_anim": "XC1_idle_car",
+    "car_touch_anim": "",
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC3_idle-bu"
+    ],
+    "fury_anim": [
+      311,
+      312,
+      304
+    ],
+    "hit_reaction_layer": "idle1",
+    "id": 12,
+    "idle_anim": "XC3_idle",
+    "mood_value": 60,
+    "phase2_camera": "",
+    "phase2_glass_effect": 0,
+    "pos": "ykc_3"
+  },
+  "13": {
+    "car_idle_anim": "XC1_idle_car",
+    "car_touch_anim": "",
+    "extra_item": [
+      "dorm3d/furniture/prefabs/pay_carwash/pre_db_cloth_xc",
+      "XC3_idle-bu"
+    ],
+    "fury_anim": [
+      320
+    ],
+    "hit_reaction_layer": "",
+    "id": 13,
+    "idle_anim": "XC3_idle",
+    "mood_value": 100,
+    "phase2_camera": "InsideCarCamera_nx",
+    "phase2_glass_effect": 0,
+    "pos": "ykc_3"
+  },
   "all": [
     1,
     2,
@@ -137,6 +223,10 @@
     5,
     6,
     7,
-    8
+    8,
+    10,
+    11,
+    12,
+    13
   ]
 }

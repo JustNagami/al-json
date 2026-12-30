@@ -2278,6 +2278,125 @@
     "name": "緣分",
     "type_priority": 0
   },
+  "151": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "ship_battle_exp",
+    "desc": "阿爾比恩的心願——主線、困難、活動、作戰檔案關卡中，角色經驗獲得提高3%\n剩餘時間:$1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 151,
+    "max_time": 86400,
+    "name": "阿爾比恩的心願",
+    "type_priority": 0
+  },
+  "152": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "520",
+    "benefit_type": "battle_buff",
+    "desc": "貝爾法斯特的心願——主線、困難、活動、作戰檔案關卡中，受到的傷害減少3%\n剩餘時間:$1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 152,
+    "max_time": 86400,
+    "name": "貝爾法斯特的心願",
+    "type_priority": 0
+  },
+  "153": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "dorm_exp",
+    "desc": "古比雪夫的心願——後宅經驗加成提高3%\n剩餘時間:$1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 153,
+    "max_time": 86400,
+    "name": "古比雪夫的心願",
+    "type_priority": 0
+  },
+  "154": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "520",
+    "benefit_type": "battle_buff",
+    "desc": "{namecode:516}的心願——主線、困難、活動、戰鬥檔案關卡中，受到的傷害減少3%\n剩餘時間:$1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 154,
+    "max_time": 86400,
+    "name": "{namecode:516}的心願",
+    "type_priority": 0
+  },
+  "155": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "dorm_exp",
+    "desc": "南達科他的心願——後宅經驗加成提高3%\n剩餘時間:$1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 155,
+    "max_time": 86400,
+    "name": "南達科他的心願",
+    "type_priority": 0
+  },
+  "156": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "3",
+    "benefit_type": "ship_battle_exp",
+    "desc": "{namecode:437}的心願——主線、困難、活動、作戰檔案關卡中，角色經驗獲得提高3%\n剩餘時間:$1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 156,
+    "max_time": 86400,
+    "name": "{namecode:437}的心願",
+    "type_priority": 0
+  },
+  "157": {
+    "act_id": 0,
+    "benefit_condition": [
+      "activity",
+      51707,
+      0
+    ],
+    "benefit_effect": "520",
+    "benefit_type": "battle_buff",
+    "desc": "聖女貞德的心願——主線、困難、活動、作戰檔案關卡中，受到的傷害減少3%\n剩餘時間:$1",
+    "hide": 0,
+    "icon": "Props/jianchuanxinyuan",
+    "id": 157,
+    "max_time": 86400,
+    "name": "聖女貞德的心願",
+    "type_priority": 0
+  },
   "300001": {
     "act_id": 0,
     "benefit_condition": [
@@ -5439,6 +5558,13 @@
     143,
     144,
     145,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
     300001,
     300002,
     300003,
@@ -5588,6 +5714,9 @@
       116,
       117,
       144,
+      152,
+      154,
+      157,
       300001,
       300002,
       300003,
@@ -5710,6 +5839,8 @@
       123,
       124,
       125,
+      153,
+      155,
       300096,
       300097,
       300098,
@@ -5760,6 +5891,8 @@
       111,
       112,
       113,
+      151,
+      156,
       300061,
       300062,
       300063,

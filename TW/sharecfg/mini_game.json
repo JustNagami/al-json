@@ -3325,6 +3325,37 @@
     "type": 2,
     "view_name": "CrossRoadGameView"
   },
+  "90": {
+    "config_csv": "",
+    "config_csv_key": "",
+    "config_data": [
+      0,
+      [
+        151,
+        155,
+        153,
+        154,
+        152,
+        157,
+        156
+      ],
+      1
+    ],
+    "game_room": 0,
+    "hub_id": 81,
+    "id": 90,
+    "is_ranking": 0,
+    "mediator_name": "MiniHubMediator",
+    "name": "2026神社舰娘许愿",
+    "request_data": 1,
+    "simple_config_data": [
+      8,
+      68775,
+      1
+    ],
+    "type": 5,
+    "view_name": "WinterFestival2026ShrineView"
+  },
   "91": {
     "config_csv": "",
     "config_csv_key": "",
@@ -3377,6 +3408,32 @@
     },
     "type": 2,
     "view_name": "CarRacingGameView"
+  },
+  "92": {
+    "config_csv": "",
+    "config_csv_key": "",
+    "config_data": [
+      5,
+      [
+        143,
+        144,
+        145
+      ],
+      2
+    ],
+    "game_room": 0,
+    "hub_id": 81,
+    "id": 92,
+    "is_ranking": 0,
+    "mediator_name": "MiniHubMediator",
+    "name": "2026神社指挥官许愿",
+    "request_data": 1,
+    "simple_config_data": {
+      "shipGameID": 90,
+      "target": 100000
+    },
+    "type": 3,
+    "view_name": "WinterFestival2026ShrineView"
   },
   "1001": {
     "config_csv": "",
@@ -4109,6 +4166,8 @@
     88,
     89,
     91,
+    90,
+    92,
     1001,
     1002,
     1003,

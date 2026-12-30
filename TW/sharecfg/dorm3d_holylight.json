@@ -1,4 +1,116 @@
 {
+  "10710101": {
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "base_size": [
+      128,
+      128
+    ],
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "default_threshold": 0.75,
+    "id": 10710101,
+    "invert": 1,
+    "rotation_offset": [
+      0,
+      0,
+      0
+    ],
+    "skin_id": 107101,
+    "target_bone": "all/Bip001/Bip001 Pelvis",
+    "texture": "dorm3dholylight/Eff_smoke_116"
+  },
+  "10710102": {
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "base_size": [
+      128,
+      128
+    ],
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "default_threshold": 0.75,
+    "id": 10710102,
+    "invert": 1,
+    "rotation_offset": [
+      0,
+      0,
+      0
+    ],
+    "skin_id": 107102,
+    "target_bone": "all/Bip001/Bip001 Pelvis",
+    "texture": "dorm3dholylight/Eff_smoke_116"
+  },
+  "10710103": {
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "base_size": [
+      128,
+      128
+    ],
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "default_threshold": 0.75,
+    "id": 10710103,
+    "invert": 1,
+    "rotation_offset": [
+      0,
+      0,
+      0
+    ],
+    "skin_id": 107103,
+    "target_bone": "all/Bip001/Bip001 Pelvis",
+    "texture": "dorm3dholylight/Eff_smoke_116"
+  },
+  "10710104": {
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "base_size": [
+      128,
+      128
+    ],
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "default_threshold": 0.75,
+    "id": 10710104,
+    "invert": 1,
+    "rotation_offset": [
+      0,
+      0,
+      0
+    ],
+    "skin_id": 107104,
+    "target_bone": "all/Bip001/Bip001 Pelvis",
+    "texture": "dorm3dholylight/Eff_smoke_116"
+  },
   "19903101": {
     "axis": [
       1,
@@ -376,9 +488,25 @@
     20707101,
     20707102,
     20707103,
-    20707104
+    20707104,
+    10710101,
+    10710102,
+    10710103,
+    10710104
   ],
   "get_id_list_by_skin_id": {
+    "107101": [
+      10710101
+    ],
+    "107102": [
+      10710102
+    ],
+    "107103": [
+      10710103
+    ],
+    "107104": [
+      10710104
+    ],
     "199031": [
       19903101
     ],
