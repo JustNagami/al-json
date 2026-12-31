@@ -10154,6 +10154,135 @@
     "themeId": 0,
     "type": 7
   },
+  "355": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      1
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 0,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "강철과 수정으로 만들어진 미니어처. 실험장 SQ-3770에서 거둔 승리를 기념하며…… ――「나의 주인공에게」 이벤트 참가 보상.",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "나의 주인공에게",
+    "icon": "haixiaqundaoxunzhangicon",
+    "id": 355,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 1,
+    "level": 1,
+    "name": "합류점 전역 기념 훈장",
+    "offset": [],
+    "picture": "",
+    "rarity": 5,
+    "size": [
+      3,
+      3
+    ],
+    "spine": [
+      [
+        "haixiaqundaoxunzhang",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 8,
+    "themeId": 0,
+    "type": 7
+  },
+  "356": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "출발하고 싶은 내 마음은 우왕좌왕, 엔진은 쉬고 싶어 우물쭈물.",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      "char",
+      -1
+    ],
+    "gain_by": "",
+    "icon": "guzhangcheicon",
+    "id": 356,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "고장 난 고속열차",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      6,
+      4
+    ],
+    "spine": [
+      [
+        "guzhangcheB",
+        "normal"
+      ],
+      [
+        "guzhangcheT"
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "sit"
+          ]
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          -18.5,
+          117.6
+        ],
+        [
+          400,
+          430
+        ],
+        "chuanmo/kadingcheyaoyaole_mask"
+      ],
+      [
+        33,
+        -117.5
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 6,
+    "themeId": 0,
+    "type": 7
+  },
   "1001": {
     "advice": 0,
     "belong": 0,
@@ -123710,6 +123839,108 @@
     "themeId": 0,
     "type": 11
   },
+  "100092": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 0,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "빙글~빙글~빙글~빙글~ 쥬쥬 찻잔!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      [
+        "char1",
+        1
+      ],
+      [
+        "char2",
+        -1
+      ]
+    ],
+    "gain_by": "",
+    "icon": "nvpuchabeiicon",
+    "id": 100092,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "회전 쥬쥬 찻잔",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      5,
+      9
+    ],
+    "spine": [
+      [
+        "nvpuchabeiB",
+        "normal"
+      ],
+      [
+        "nvpuchabeiT"
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "sit1",
+            null,
+            "sit"
+          ]
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          [
+            "sit1"
+          ],
+          [
+            "sit2"
+          ]
+        ]
+      ],
+      [],
+      [
+        0,
+        0
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": [
+      [
+        [],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "tag": 6,
+    "themeId": 0,
+    "type": 7
+  },
   "200001": {
     "advice": 0,
     "belong": 1,
@@ -170881,6 +171112,1224 @@
     "themeId": 146,
     "type": 2
   },
+  "347001": {
+    "advice": 0,
+    "belong": 0,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "그루브 오버클럭! 전자 음악과 환호성 속에서 마음껏 춤추자!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dibancp2icon",
+    "id": 347001,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 바닥",
+    "offset": [],
+    "picture": "cp2/dibancp2",
+    "rarity": 4,
+    "size": "",
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 4,
+    "themeId": 147,
+    "type": 4
+  },
+  "347002": {
+    "advice": 0,
+    "belong": 0,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "그루브 오버클럭! 전자 음악과 환호성 속에서 마음껏 춤추자!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "qiangbicp2icon",
+    "id": 347002,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "그루브 벽지",
+    "offset": [],
+    "picture": "cp2/qiangbicp2",
+    "rarity": 4,
+    "size": "",
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 3,
+    "themeId": 147,
+    "type": 1
+  },
+  "347101": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "질서는 내게 맡기고 마음껏 몸을 움직여라 쥬쥬!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "baoanjiucp2icon",
+    "id": 347101,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 경비 만쥬",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "baoanjiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347102": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "좋아하는 음료를 즐긴 다음, 댄스 플로어로 컴백!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "bataicp2icon",
+    "id": 347102,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 카운터",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      3,
+      8
+    ],
+    "spine": [
+      [
+        "bataicp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347103": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "저음이 울려 퍼지면 발끝까지 리듬을 타게 돼.",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "beisicp2icon",
+    "id": 347103,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 베이스",
+    "offset": [],
+    "picture": "cp2/beisicp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347104": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 1,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 3,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "거치적거리는 물건은 여기 넣어 두고 신나게 춤추자!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "cunbaoguicp2icon",
+    "id": 347104,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 로커",
+    "offset": [],
+    "picture": "cp2/cunbaoguicp2",
+    "rarity": 3,
+    "size": [
+      7,
+      5
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347105": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 2,
+    "deblocking": 1,
+    "describe": "식물도 그루브에 맞춰 반짝반짝!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dengguanzhiwucp2icon",
+    "id": 347105,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 라이트 플랜트",
+    "offset": [],
+    "picture": "cp2/dengguanzhiwucp2",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347106": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "스크래치를 넣으며 크로스페이더 조절! 점점 달아오르는 댄스 플로어!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "djtaicp2icon",
+    "id": 347106,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 DJ 테이블",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      9,
+      5
+    ],
+    "spine": [
+      [
+        "djtaicp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347107": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "춤추느라 피곤해? 잠깐 앉아서 쉬어.",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "fangyizicp2icon",
+    "id": 347107,
+    "interAction": [
+      [
+        "sit",
+        [
+          -11.5,
+          44.1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    ],
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 체어",
+    "offset": [],
+    "picture": "cp2/fangyizicp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347108": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "레코드판이 한가득! 오늘 밤 플레이리스트는 충분해♪",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "guangpancp2icon",
+    "id": 347108,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 레코드 선반",
+    "offset": [],
+    "picture": "cp2/guangpancp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347109": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "둥! 쿵! 둥둥탁! 탕탕둥둥! 탕탕둑!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "jiazigucp2icon",
+    "id": 347109,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 드럼",
+    "offset": [],
+    "picture": "cp2/jiazigucp2",
+    "rarity": 2,
+    "size": [
+      4,
+      3
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347110": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "줄을 튕겨 오늘 밤의 하이라이트를 만들어 내자!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "jitacp2icon",
+    "id": 347110,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 기타",
+    "offset": [],
+    "picture": "cp2/jitacp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347111": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "빈 캔은 이쪽으로! 댄스 플로어에 버리면 위험하니까 금지!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "lajitongcp2icon",
+    "id": 347111,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 쓰레기통",
+    "offset": [],
+    "picture": "cp2/lajitongcp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347112": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "간판에 불이 들어오면 오늘 밤 파티의 품격이 올라간다!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "nihongdengcp2icon",
+    "id": 347112,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 네온 보드",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      1,
+      4
+    ],
+    "spine": [
+      [
+        "nihongdengcp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347113": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "파티 시그널 연결 완료! 행복도 100% 충전♪",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "saibojiucp2icon",
+    "id": 347113,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 만쥬",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "saibojiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347114": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "한 곡 쉬고 나서, 다음 곡에 또 춤추자!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "shafacp2icon",
+    "id": 347114,
+    "interAction": [
+      [
+        "sit",
+        [
+          20.5,
+          21.7
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 소파",
+    "offset": [],
+    "picture": "cp2/shafacp2",
+    "rarity": 2,
+    "size": [
+      5,
+      2
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347115": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 3,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "우주 스타일 디자인의 수납장. 모양은 이래도 의외로 실용적이다",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "shounaguicp2icon",
+    "id": 347115,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 수납장",
+    "offset": [],
+    "picture": "",
+    "rarity": 3,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "shounaguicp2",
+        "normal",
+        [
+          "action",
+          true
+        ]
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347116": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "도트 수는 떨어뜨려도 되지만, 리듬을 떨어뜨리면 안 된다 쥬쥬!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "xiangsujiucp2icon",
+    "id": 347116,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 도트 만쥬",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      3,
+      1
+    ],
+    "spine": [
+      [
+        "xiangsujiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347117": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 1,
+    "count": 2,
+    "deblocking": 1,
+    "describe": "캔의 활용법을 살짝 바꿨더니, 카운터 의자가 한 개 더 생겼답니다!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "yizicp2icon",
+    "id": 347117,
+    "interAction": [
+      [
+        "sit",
+        [
+          -1.1,
+          65.8
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 캔 의자",
+    "offset": [],
+    "picture": "cp2/yizicp2",
+    "rarity": 1,
+    "size": [
+      1,
+      1
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347118": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "미디어 플레이어가 모티브인 테이블로, 휴식 공간이 제법 그럴싸해진다.",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "zhuozicp2icon",
+    "id": 347118,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 테이블",
+    "offset": [],
+    "picture": "cp2/zhuozicp2",
+    "rarity": 2,
+    "size": [
+      5,
+      2
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347119": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "안 취했다 쥬쥬! 바닥이 조금 흔들리는 것뿐이다 쥬쥬!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "zuijiucp2icon",
+    "id": 347119,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 드렁크 만쥬",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      2,
+      2
+    ],
+    "spine": [
+      [
+        "zuijiucp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 1,
+    "themeId": 147,
+    "type": 2
+  },
+  "347120": {
+    "advice": 0,
+    "belong": 1,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "스테이지 준비 완료! 오늘 밤 파티의 주인공은 바로 너!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      [
+        "char1",
+        1
+      ],
+      [
+        "char2",
+        -1
+      ]
+    ],
+    "gain_by": "",
+    "icon": "wutaicp2icon",
+    "id": 347120,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 1,
+    "name": "그루브 스테이지",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      10,
+      10
+    ],
+    "spine": [
+      [
+        "wutaicp2",
+        "normal"
+      ],
+      [],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "dance"
+          ]
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      [],
+      [
+        0,
+        0
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": [
+      [
+        [],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "tag": 7,
+    "themeId": 147,
+    "type": 2
+  },
+  "347301": {
+    "advice": 0,
+    "belong": 3,
+    "can_rotate": 1,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "댄스 플로어의 경계선에도 반짝임을 더하자.",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dengshicp2icon",
+    "id": 347301,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "그루브 조명",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      6,
+      0
+    ],
+    "spine": [
+      [
+        "dengshicp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347302": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 4,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "문이 열리면, 오늘 밤의 열기가 바로 몸속 깊이 스며든다!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "followBone": [
+      "char",
+      -1
+    ],
+    "gain_by": "",
+    "icon": "diandongmencp2icon",
+    "id": 347302,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "그루브 전동 도어",
+    "offset": [],
+    "picture": "",
+    "rarity": 4,
+    "size": [
+      8,
+      0
+    ],
+    "spine": [
+      [
+        "diandongmencp2B",
+        "normal"
+      ],
+      [
+        "diandongmencp2T"
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          [
+            "walk"
+          ]
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      [],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347303": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "외계에서 온 신호 수신! 설마 참여하려는 건가?",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dianziping1cp2icon",
+    "id": 347303,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "그루브 스크린 1",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      6,
+      0
+    ],
+    "spine": [
+      [
+        "dianziping1cp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347304": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "도트로 그려진 만쥬도 파티에 참여하고 싶다네!",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "dianziping2cp2icon",
+    "id": 347304,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "그루브 스크린 2",
+    "offset": [],
+    "picture": "",
+    "rarity": 2,
+    "size": [
+      4,
+      0
+    ],
+    "spine": [
+      [
+        "dianziping2cp2",
+        "normal"
+      ]
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
+  "347305": {
+    "advice": 0,
+    "belong": 2,
+    "can_rotate": 0,
+    "can_trigger": [
+      0
+    ],
+    "canputon": 0,
+    "canputonGrid": [],
+    "comfortable": 2,
+    "count": 1,
+    "deblocking": 1,
+    "describe": "UFO와 도트 일러스트로 벽에 잔뜩 그루브를 불어넣자.",
+    "dir": 0,
+    "dorm_id": 0,
+    "effect": "",
+    "gain_by": "",
+    "icon": "zhuangshihuacp2icon",
+    "id": 347305,
+    "interAction_group": [],
+    "is_3d_obj": 0,
+    "is_get_time_note": 0,
+    "level": 5,
+    "name": "그루브 벽 장식",
+    "offset": [],
+    "picture": "cp2/zhuangshihuacp2",
+    "rarity": 2,
+    "size": [
+      8,
+      0
+    ],
+    "spine_action_replace": "",
+    "spine_combine_action_replace": "",
+    "spine_extra": "",
+    "tag": 5,
+    "themeId": 147,
+    "type": 6
+  },
   "all": [
     1,
     2,
@@ -171086,6 +172535,8 @@
     351,
     353,
     354,
+    355,
+    356,
     100002,
     100003,
     100004,
@@ -171176,6 +172627,7 @@
     100089,
     100091,
     100090,
+    100092,
     200001,
     200002,
     200003,
@@ -174584,7 +176036,34 @@
     346120,
     346121,
     346122,
-    346123
+    346123,
+    347001,
+    347002,
+    347101,
+    347102,
+    347103,
+    347104,
+    347105,
+    347106,
+    347107,
+    347108,
+    347109,
+    347110,
+    347111,
+    347112,
+    347113,
+    347114,
+    347115,
+    347116,
+    347117,
+    347118,
+    347119,
+    347120,
+    347301,
+    347302,
+    347303,
+    347304,
+    347305
   ],
   "get_id_list_by_tag": [
     [
@@ -176961,7 +178440,26 @@
       346119,
       346120,
       346121,
-      346122
+      346122,
+      347101,
+      347102,
+      347103,
+      347104,
+      347105,
+      347106,
+      347107,
+      347108,
+      347109,
+      347110,
+      347111,
+      347112,
+      347113,
+      347114,
+      347115,
+      347116,
+      347117,
+      347118,
+      347119
     ],
     [
       1108,
@@ -177251,7 +178749,8 @@
       343002,
       344002,
       345002,
-      346002
+      346002,
+      347002
     ],
     [
       1001,
@@ -177384,7 +178883,8 @@
       343001,
       344001,
       345001,
-      346001
+      346001,
+      347001
     ],
     [
       1301,
@@ -177784,7 +179284,12 @@
       344303,
       344304,
       344305,
-      344306
+      344306,
+      347301,
+      347302,
+      347303,
+      347304,
+      347305
     ],
     [
       1,
@@ -177902,6 +179407,7 @@
       349,
       350,
       354,
+      356,
       100002,
       100003,
       100004,
@@ -177992,6 +179498,7 @@
       100089,
       100091,
       100090,
+      100092,
       54104,
       54105
     ],
@@ -178216,7 +179723,8 @@
       343119,
       344119,
       345108,
-      346123
+      346123,
+      347120
     ],
     [
       106,
@@ -178304,7 +179812,8 @@
       347,
       348,
       351,
-      353
+      353,
+      355
     ]
   ],
   "get_id_list_by_themeId": {
@@ -178511,6 +180020,8 @@
       351,
       353,
       354,
+      355,
+      356,
       100002,
       100003,
       100004,
@@ -178601,6 +180112,7 @@
       100089,
       100091,
       100090,
+      100092,
       200001,
       200002,
       200003,
@@ -182272,6 +183784,35 @@
       346121,
       346122,
       346123
+    ],
+    "147": [
+      347001,
+      347002,
+      347101,
+      347102,
+      347103,
+      347104,
+      347105,
+      347106,
+      347107,
+      347108,
+      347109,
+      347110,
+      347111,
+      347112,
+      347113,
+      347114,
+      347115,
+      347116,
+      347117,
+      347118,
+      347119,
+      347120,
+      347301,
+      347302,
+      347303,
+      347304,
+      347305
     ]
   },
   "get_id_list_by_type": [
@@ -182407,7 +183948,8 @@
       343002,
       344002,
       345002,
-      346002
+      346002,
+      347002
     ],
     [
       120,
@@ -184782,7 +186324,27 @@
       346120,
       346121,
       346122,
-      346123
+      346123,
+      347101,
+      347102,
+      347103,
+      347104,
+      347105,
+      347106,
+      347107,
+      347108,
+      347109,
+      347110,
+      347111,
+      347112,
+      347113,
+      347114,
+      347115,
+      347116,
+      347117,
+      347118,
+      347119,
+      347120
     ],
     [
       1108,
@@ -185072,7 +186634,8 @@
       343001,
       344001,
       345001,
-      346001
+      346001,
+      347001
     ],
     [
       1101,
@@ -185628,7 +187191,12 @@
       344303,
       344304,
       344305,
-      344306
+      344306,
+      347301,
+      347302,
+      347303,
+      347304,
+      347305
     ],
     [
       1,
@@ -185808,6 +187376,8 @@
       351,
       353,
       354,
+      355,
+      356,
       100002,
       100004,
       100005,
@@ -185871,7 +187441,8 @@
       100082,
       100084,
       100085,
-      100088
+      100088,
+      100092
     ],
     [
       17121

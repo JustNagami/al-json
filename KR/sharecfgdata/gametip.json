@@ -447,6 +447,9 @@
   "BackYard_collection_be_delete_tip": {
     "tip": "삭제된 테마를 즐겨찾기 목록에서 제거했습니다. "
   },
+  "BlackSunSkinMagazinePage_tip": {
+    "tip": "1/7(목) 점검 후 개방"
+  },
   "BoatAdGame_minigame_help": {
     "tip": {
       "1": {
@@ -471,6 +474,21 @@
         "y": 873
       }
     }
+  },
+  "CarRacingGame_Leave_Text": {
+    "tip": "게임을 종료하면 플레이 진행 상황이 소실됩니다. \n게임을 종료하시겠습니까?"
+  },
+  "CarRacingGame_Pause_Text": {
+    "tip": "게임 재개"
+  },
+  "CarRacingGame_Settlement_This_Text": {
+    "tip": "현재 기록"
+  },
+  "CarRacingGame_Settlement_Time_Text": {
+    "tip": "카메라 자동 추적"
+  },
+  "CarRacingGame_Settlement_best_Text": {
+    "tip": "최고 기록"
   },
   "CurlingGame_tips1": {
     "tip": [
@@ -1113,6 +1131,13 @@
   },
   "Supplement_pay8": {
     "tip": "잔여 $1일"
+  },
+  "UrExchange_Pt_NPC_help": {
+    "tip": [
+      {
+        "info": "「정식 가입」 버튼을 탭하면 UR 교환 티켓을 사용하여 「르 팡타스크」를 정식 가입시킬 수 있습니다. \n「정식 가입」에는 영감을 200장 소모합니다. 또한, 정식 가입이 완료된 「르 팡타스크」를 보유한 상태로「정식 가입」을 탭하면, 1회에 한해 추가로 영감을 300장 소모하여 「르 팡타스크」를 1명 더 추가로 획득할 수 있습니다. \n본 페이지에서 「정식 가입」을 탭하면, 이벤트 상점에서 「르 팡타스크」를 교환한 것과 동일하게 취급됩니다. "
+      }
+    ]
   },
   "UrExchange_Pt_NotEnough": {
     "tip": "Pt 아이템이 부족합니다."
@@ -3267,6 +3292,9 @@
   "battle_text_common_4": {
     "tip": "<color=#f1f102>적이 주는 피해량이 대폭 상승한다. 적탄이 실드를 무시하고 사선 상에 있는 모든 아군 함선에게 피해를 입힌다.</color>"
   },
+  "battle_text_kongxiang_1": {
+    "tip": "전술 시뮬레이션 - 주력함대 장전 가속"
+  },
   "battle_text_lumei_1": {
     "tip": "「따라오라구! 」"
   },
@@ -4439,6 +4467,67 @@
   "card_puzzle_deck": {
     "tip": "덱"
   },
+  "carracing_minigame_help": {
+    "tip": {
+      "1": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help1",
+          "path": ""
+        }
+      },
+      "2": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help2",
+          "path": ""
+        }
+      },
+      "3": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help3",
+          "path": ""
+        }
+      },
+      "4": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help4",
+          "path": ""
+        }
+      },
+      "5": {
+        "icon": {
+          "atlas": "helpbg/carracing_minigame_help5",
+          "path": ""
+        }
+      },
+      "ImageMode": true,
+      "defaultpage": 1,
+      "disableScroll": true,
+      "helpSize": {
+        "x": 1176,
+        "y": 1024
+      },
+      "pageMode": true,
+      "windowPos": {
+        "y": -70
+      },
+      "windowSize": {
+        "x": 1263,
+        "y": 873
+      }
+    }
+  },
+  "carracing_minigame_own_rank": {
+    "tip": "자기 순위"
+  },
+  "carracing_minigame_ranktext": {
+    "tip": "현재 순위"
+  },
+  "carracing_minigame_ranktip": {
+    "tip": "친구와 대함대 멤버에게만 공개"
+  },
+  "carracing_minigame_timetext": {
+    "tip": "클리어 시간"
+  },
   "cartoon_haveno": {
     "tip": "조건에 맞는 만화 없음"
   },
@@ -4509,6 +4598,15 @@
   },
   "cd_normal": {
     "tip": "기본 사속"
+  },
+  "cg_skin_shop_buy_time_out": {
+    "tip": "해당 기념은 판매 기간이 아닙니다."
+  },
+  "cg_skin_title": {
+    "tip": "기념"
+  },
+  "cg_skin_toggle_item": {
+    "tip": "기념"
   },
   "challenge_casual_click_switch": {
     "tip": "현재 모드:일반 모드\n누적 포인트:$1\n모드를 전환하시겠습니까?"
@@ -4703,6 +4801,15 @@
   },
   "chapter_tip_change": {
     "tip": "진형 변경：$1"
+  },
+  "chapter_tip_change_special_ban": {
+    "tip": "진형 변경 조건을 충족하지 못했습니다."
+  },
+  "chapter_tip_change_special_off": {
+    "tip": "진형 변경 조건을 충족하지 않아 $1(으)로 변경되었습니다."
+  },
+  "chapter_tip_change_special_on": {
+    "tip": "특수 진형으로 변경: $1"
   },
   "chapter_tip_use": {
     "tip": "지령 발동：$1"
@@ -8606,10 +8713,10 @@
     "tip": "현재 휴대폰 모델의 메모리가 권장 사양보다 작기 때문에 튕길 위험이 있습니다."
   },
   "easter_egg_complate": {
-    "tip": ""
+    "tip": "수집 진행도 "
   },
   "easter_egg_tips": {
-    "tip": ""
+    "tip": "르 팡타스크가 남긴 로망 흔적을 수집하면 「수호의 마음」 장비 보상으로 교환할 수 있습니다. "
   },
   "eatgame_tips": {
     "tip": [
@@ -9440,6 +9547,9 @@
   "exchange_code_error_20": {
     "tip": "시리얼 코드가 존재하지 않습니다."
   },
+  "exchange_code_outside_valid_period": {
+    "tip": "이 교환 코드는 $1부터 $2까지 사용할 수 있습니다."
+  },
   "exchange_code_skin": {
     "tip": "<color=#FF4A45>해당 스킨을 이미 보유하고 있어, 다이아로 자동 변환됩니다</color>."
   },
@@ -9814,6 +9924,15 @@
     "tip": "특수 비서함만 표시"
   },
   "flagship_display_mode_3": {
+    "tip": "모두 표시"
+  },
+  "flagship_display_mode_cg_1": {
+    "tip": "기념 비표시 "
+  },
+  "flagship_display_mode_cg_2": {
+    "tip": "기념만 표시"
+  },
+  "flagship_display_mode_cg_3": {
     "tip": "모두 표시"
   },
   "flagship_educate_slot_lock_tip": {
@@ -18324,6 +18443,9 @@
   "keep_fate_tip": {
     "tip": "<color=#92fc63>용골편찬</color>에 필요한 강화 유닛 보류 "
   },
+  "kongxiang_activity_end_prompt": {
+    "tip": "스킨 「공상 속 신데렐라」 획득 완료"
+  },
   "l2d_32xbanned_warning": {
     "tip": "현재 기기 환경에서는 L2D 콘텐츠를 정상적으로 표시할 수 없습니다."
   },
@@ -22112,6 +22234,18 @@
   },
   "npc_strength_tip": {
     "tip": "이벤트 종료 시 「정식 획득」 하지 않은 콜라보레이션 캐릭터는 모항에서 사라지게 됩니다. ※강화 및 한계돌파에 사용된 아이템은 반환되지 않습니다. 계속 하시겠습니까?"
+  },
+  "npc_time_over": {
+    "tip": "비서함 슬롯에 설정되어 있던 $1(임시 가입)의 정식 가입 기한이 만료되어\n비서함 슬롯에서 해제되었습니다."
+  },
+  "npc_time_over_and_replace": {
+    "tip": "비서함 슬롯에 설정되어 있던 $1(임시 가입)의 정식 가입 기한이 만료되어\n$2(으)로 변경되었습니다."
+  },
+  "npc_time_skip_btn_txt": {
+    "tip": "이벤트"
+  },
+  "npc_time_tip": {
+    "tip": "임시 가입 캐릭터가 비서함 슬롯에 설정되어 있습니다.\n정식 가입 기한은 $1일 후까지입니다."
   },
   "npc_upgrade_max_level": {
     "tip": "「정식 획득」하지 않은 콜라보레이션 캐릭터는 인식 각성을 진행할 수 없습니다."
